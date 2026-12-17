@@ -1,9 +1,9 @@
 {
     "schemaVersion":  1,
-    "lastCheckedAt":  "2026-12-17T07:48:57.7822588+00:00",
-    "totalCompanies":  60,
+    "lastCheckedAt":  "2026-12-17T07:59:47.7571795+00:00",
+    "totalCompanies":  100,
     "availableCompanies":  47,
-    "unavailableCompanies":  13,
+    "unavailableCompanies":  53,
     "totalBengaluruJobs":  647,
     "companies":  [
                       {
@@ -18,7 +18,7 @@
                           "boardUrl":  "https://job-boards.greenhouse.io/razorpaysoftwareprivatelimited",
                           "status":  "ok",
                           "error":  null,
-                          "checkedAt":  "2026-12-17T07:47:51.3288818+00:00",
+                          "checkedAt":  "2026-12-17T07:58:51.5197929+00:00",
                           "openCount":  18,
                           "jobs":  [
                                        {
@@ -179,7 +179,7 @@
                           "boardUrl":  "https://boards.greenhouse.io/groww",
                           "status":  "ok",
                           "error":  null,
-                          "checkedAt":  "2026-12-17T07:47:54.4176593+00:00",
+                          "checkedAt":  "2026-12-17T07:58:52.8078375+00:00",
                           "openCount":  9,
                           "jobs":  [
                                        {
@@ -268,7 +268,7 @@
                           "boardUrl":  "https://careers.kula.ai/cashfree",
                           "status":  "ok",
                           "error":  null,
-                          "checkedAt":  "2026-12-17T07:47:55.2513096+00:00",
+                          "checkedAt":  "2026-12-17T07:58:53.3861236+00:00",
                           "openCount":  38,
                           "jobs":  [
                                        {
@@ -589,7 +589,7 @@
                           "boardUrl":  "https://careers.kula.ai/slice",
                           "status":  "ok",
                           "error":  null,
-                          "checkedAt":  "2026-12-17T07:48:00.7808914+00:00",
+                          "checkedAt":  "2026-12-17T07:58:58.6110273+00:00",
                           "openCount":  32,
                           "jobs":  [
                                        {
@@ -862,7 +862,7 @@
                           "boardUrl":  "https://careers.kula.ai/acko",
                           "status":  "ok",
                           "error":  null,
-                          "checkedAt":  "2026-12-17T07:48:03.7995872+00:00",
+                          "checkedAt":  "2026-12-17T07:59:02.2472289+00:00",
                           "openCount":  20,
                           "jobs":  [
                                        {
@@ -1039,7 +1039,7 @@
                           "boardUrl":  "https://careers.kula.ai/plumhq",
                           "status":  "ok",
                           "error":  null,
-                          "checkedAt":  "2026-12-17T07:48:06.0162044+00:00",
+                          "checkedAt":  "2026-12-17T07:59:04.2514427+00:00",
                           "openCount":  31,
                           "jobs":  [
                                        {
@@ -1304,7 +1304,7 @@
                           "boardUrl":  "https://careers.kula.ai/digantara",
                           "status":  "ok",
                           "error":  null,
-                          "checkedAt":  "2026-12-17T07:48:09.2014742+00:00",
+                          "checkedAt":  "2026-12-17T07:59:05.9004455+00:00",
                           "openCount":  46,
                           "jobs":  [
                                        {
@@ -1689,7 +1689,7 @@
                           "boardUrl":  "https://careers.kula.ai/appsforbharat",
                           "status":  "ok",
                           "error":  null,
-                          "checkedAt":  "2026-12-17T07:48:11.4304993+00:00",
+                          "checkedAt":  "2026-12-17T07:59:08.3044205+00:00",
                           "openCount":  29,
                           "jobs":  [
                                        {
@@ -1938,7 +1938,7 @@
                           "boardUrl":  "https://careers.kula.ai/clevertap",
                           "status":  "ok",
                           "error":  null,
-                          "checkedAt":  "2026-12-17T07:48:13.2134540+00:00",
+                          "checkedAt":  "2026-12-17T07:59:10.1215069+00:00",
                           "openCount":  3,
                           "jobs":  [
                                        {
@@ -1979,7 +1979,7 @@
                           "boardUrl":  "https://careers.kula.ai/alaan",
                           "status":  "ok",
                           "error":  null,
-                          "checkedAt":  "2026-12-17T07:48:15.0982583+00:00",
+                          "checkedAt":  "2026-12-17T07:59:12.0788879+00:00",
                           "openCount":  28,
                           "jobs":  [
                                        {
@@ -2220,7 +2220,7 @@
                           "boardUrl":  "https://careers.kula.ai/rocketlane",
                           "status":  "ok",
                           "error":  null,
-                          "checkedAt":  "2026-12-17T07:48:16.3522099+00:00",
+                          "checkedAt":  "2026-12-17T07:59:13.5869447+00:00",
                           "openCount":  0,
                           "jobs":  [
 
@@ -2238,7 +2238,7 @@
                           "boardUrl":  "https://jobs.lever.co/hevodata",
                           "status":  "ok",
                           "error":  null,
-                          "checkedAt":  "2026-12-17T07:48:17.8138904+00:00",
+                          "checkedAt":  "2026-12-17T07:59:14.9935824+00:00",
                           "openCount":  32,
                           "jobs":  [
                                        {
@@ -2511,7 +2511,7 @@
                           "boardUrl":  "https://jobs.ashbyhq.com/sarvam",
                           "status":  "ok",
                           "error":  null,
-                          "checkedAt":  "2026-12-17T07:48:26.5138238+00:00",
+                          "checkedAt":  "2026-12-17T07:59:19.0778315+00:00",
                           "openCount":  31,
                           "jobs":  [
                                        {
@@ -2776,7 +2776,7 @@
                           "boardUrl":  "https://boards.greenhouse.io/inmobi",
                           "status":  "ok",
                           "error":  null,
-                          "checkedAt":  "2026-12-17T07:48:27.4802497+00:00",
+                          "checkedAt":  "2026-12-17T07:59:20.2169977+00:00",
                           "openCount":  30,
                           "jobs":  [
                                        {
@@ -3033,7 +3033,7 @@
                           "boardUrl":  "https://boards.greenhouse.io/glance",
                           "status":  "ok",
                           "error":  null,
-                          "checkedAt":  "2026-12-17T07:48:28.1631284+00:00",
+                          "checkedAt":  "2026-12-17T07:59:20.8889672+00:00",
                           "openCount":  12,
                           "jobs":  [
                                        {
@@ -3146,7 +3146,7 @@
                           "boardUrl":  "https://jobs.ashbyhq.com/headout",
                           "status":  "ok",
                           "error":  null,
-                          "checkedAt":  "2026-12-17T07:48:28.7473106+00:00",
+                          "checkedAt":  "2026-12-17T07:59:21.4625656+00:00",
                           "openCount":  7,
                           "jobs":  [
                                        {
@@ -3219,7 +3219,7 @@
                           "boardUrl":  "https://boards.greenhouse.io/commerceiq",
                           "status":  "ok",
                           "error":  null,
-                          "checkedAt":  "2026-12-17T07:48:29.4633889+00:00",
+                          "checkedAt":  "2026-12-17T07:59:22.1554886+00:00",
                           "openCount":  8,
                           "jobs":  [
                                        {
@@ -3300,7 +3300,7 @@
                           "boardUrl":  "https://boards.greenhouse.io/karya",
                           "status":  "ok",
                           "error":  null,
-                          "checkedAt":  "2026-12-17T07:48:30.0272964+00:00",
+                          "checkedAt":  "2026-12-17T07:59:22.7027157+00:00",
                           "openCount":  32,
                           "jobs":  [
                                        {
@@ -3573,7 +3573,7 @@
                           "boardUrl":  "https://jobs.ashbyhq.com/bolna",
                           "status":  "ok",
                           "error":  null,
-                          "checkedAt":  "2026-12-17T07:48:30.7947226+00:00",
+                          "checkedAt":  "2026-12-17T07:59:23.2633195+00:00",
                           "openCount":  10,
                           "jobs":  [
                                        {
@@ -3670,7 +3670,7 @@
                           "boardUrl":  "https://jobs.ashbyhq.com/composio",
                           "status":  "ok",
                           "error":  null,
-                          "checkedAt":  "2026-12-17T07:48:31.7457481+00:00",
+                          "checkedAt":  "2026-12-17T07:59:24.0362597+00:00",
                           "openCount":  4,
                           "jobs":  [
                                        {
@@ -3719,7 +3719,7 @@
                           "boardUrl":  "https://jobs.ashbyhq.com/aiprise",
                           "status":  "ok",
                           "error":  null,
-                          "checkedAt":  "2026-12-17T07:48:32.5611675+00:00",
+                          "checkedAt":  "2026-12-17T07:59:24.4873951+00:00",
                           "openCount":  8,
                           "jobs":  [
                                        {
@@ -3800,7 +3800,7 @@
                           "boardUrl":  "https://jobs.ashbyhq.com/smallest",
                           "status":  "ok",
                           "error":  null,
-                          "checkedAt":  "2026-12-17T07:48:33.3128236+00:00",
+                          "checkedAt":  "2026-12-17T07:59:25.1694364+00:00",
                           "openCount":  1,
                           "jobs":  [
                                        {
@@ -3825,7 +3825,7 @@
                           "boardUrl":  "https://jobs.ashbyhq.com/spotdraft",
                           "status":  "ok",
                           "error":  null,
-                          "checkedAt":  "2026-12-17T07:48:33.9620969+00:00",
+                          "checkedAt":  "2026-12-17T07:59:25.8098659+00:00",
                           "openCount":  7,
                           "jobs":  [
                                        {
@@ -3898,7 +3898,7 @@
                           "boardUrl":  "https://jobs.ashbyhq.com/bureau",
                           "status":  "ok",
                           "error":  null,
-                          "checkedAt":  "2026-12-17T07:48:34.6854578+00:00",
+                          "checkedAt":  "2026-12-17T07:59:26.4496038+00:00",
                           "openCount":  12,
                           "jobs":  [
                                        {
@@ -4011,7 +4011,7 @@
                           "boardUrl":  "https://boards.greenhouse.io/observeai",
                           "status":  "ok",
                           "error":  null,
-                          "checkedAt":  "2026-12-17T07:48:35.1788906+00:00",
+                          "checkedAt":  "2026-12-17T07:59:27.1700886+00:00",
                           "openCount":  4,
                           "jobs":  [
                                        {
@@ -4060,7 +4060,7 @@
                           "boardUrl":  "https://jobs.ashbyhq.com/level-ai",
                           "status":  "ok",
                           "error":  null,
-                          "checkedAt":  "2026-12-17T07:48:35.7269381+00:00",
+                          "checkedAt":  "2026-12-17T07:59:27.7191003+00:00",
                           "openCount":  4,
                           "jobs":  [
                                        {
@@ -4109,7 +4109,7 @@
                           "boardUrl":  "https://jobs.ashbyhq.com/aspora",
                           "status":  "ok",
                           "error":  null,
-                          "checkedAt":  "2026-12-17T07:48:36.4454022+00:00",
+                          "checkedAt":  "2026-12-17T07:59:28.3559285+00:00",
                           "openCount":  4,
                           "jobs":  [
                                        {
@@ -4158,7 +4158,7 @@
                           "boardUrl":  "https://job-boards.greenhouse.io/openfx",
                           "status":  "ok",
                           "error":  null,
-                          "checkedAt":  "2026-12-17T07:48:37.1961734+00:00",
+                          "checkedAt":  "2026-12-17T07:59:28.9924392+00:00",
                           "openCount":  17,
                           "jobs":  [
                                        {
@@ -4311,7 +4311,7 @@
                           "boardUrl":  "https://apply.workable.com/apna/",
                           "status":  "unavailable",
                           "error":  "HTTP 429",
-                          "checkedAt":  "2026-12-17T07:48:37.8129734+00:00",
+                          "checkedAt":  "2026-12-17T07:59:29.6663326+00:00",
                           "openCount":  0,
                           "jobs":  [
 
@@ -4329,7 +4329,7 @@
                           "boardUrl":  "https://transak-inc.breezy.hr/",
                           "status":  "ok",
                           "error":  null,
-                          "checkedAt":  "2026-12-17T07:48:42.5267329+00:00",
+                          "checkedAt":  "2026-12-17T07:59:34.4239584+00:00",
                           "openCount":  1,
                           "jobs":  [
                                        {
@@ -4354,7 +4354,7 @@
                           "boardUrl":  "https://boards.greenhouse.io/zinnov",
                           "status":  "ok",
                           "error":  null,
-                          "checkedAt":  "2026-12-17T07:48:43.3276821+00:00",
+                          "checkedAt":  "2026-12-17T07:59:35.3889108+00:00",
                           "openCount":  12,
                           "jobs":  [
                                        {
@@ -4467,7 +4467,7 @@
                           "boardUrl":  "https://boards.greenhouse.io/meltplan",
                           "status":  "ok",
                           "error":  null,
-                          "checkedAt":  "2026-12-17T07:48:43.9266864+00:00",
+                          "checkedAt":  "2026-12-17T07:59:35.9524212+00:00",
                           "openCount":  2,
                           "jobs":  [
                                        {
@@ -4500,7 +4500,7 @@
                           "boardUrl":  "https://job-boards.greenhouse.io/superapp",
                           "status":  "ok",
                           "error":  null,
-                          "checkedAt":  "2026-12-17T07:48:44.4773515+00:00",
+                          "checkedAt":  "2026-12-17T07:59:36.5303620+00:00",
                           "openCount":  4,
                           "jobs":  [
                                        {
@@ -4549,7 +4549,7 @@
                           "boardUrl":  "https://jobs.ashbyhq.com/Cardboard",
                           "status":  "ok",
                           "error":  null,
-                          "checkedAt":  "2026-12-17T07:48:45.5957218+00:00",
+                          "checkedAt":  "2026-12-17T07:59:37.2340422+00:00",
                           "openCount":  7,
                           "jobs":  [
                                        {
@@ -4622,7 +4622,7 @@
                           "boardUrl":  "https://jobs.ashbyhq.com/Avoca",
                           "status":  "ok",
                           "error":  null,
-                          "checkedAt":  "2026-12-17T07:48:47.4121469+00:00",
+                          "checkedAt":  "2026-12-17T07:59:38.0445257+00:00",
                           "openCount":  1,
                           "jobs":  [
                                        {
@@ -4647,7 +4647,7 @@
                           "boardUrl":  "https://jobs.ashbyhq.com/supa",
                           "status":  "ok",
                           "error":  null,
-                          "checkedAt":  "2026-12-17T07:48:48.4770885+00:00",
+                          "checkedAt":  "2026-12-17T07:59:38.7019476+00:00",
                           "openCount":  2,
                           "jobs":  [
                                        {
@@ -4680,7 +4680,7 @@
                           "boardUrl":  "https://boards.greenhouse.io/instawork",
                           "status":  "ok",
                           "error":  null,
-                          "checkedAt":  "2026-12-17T07:48:49.2758116+00:00",
+                          "checkedAt":  "2026-12-17T07:59:39.3258716+00:00",
                           "openCount":  41,
                           "jobs":  [
                                        {
@@ -5025,7 +5025,7 @@
                           "boardUrl":  "https://jobs.ashbyhq.com/coderabbit",
                           "status":  "ok",
                           "error":  null,
-                          "checkedAt":  "2026-12-17T07:48:49.9258212+00:00",
+                          "checkedAt":  "2026-12-17T07:59:39.9511919+00:00",
                           "openCount":  4,
                           "jobs":  [
                                        {
@@ -5074,7 +5074,7 @@
                           "boardUrl":  "https://jobs.ashbyhq.com/granica",
                           "status":  "ok",
                           "error":  null,
-                          "checkedAt":  "2026-12-17T07:48:51.2269994+00:00",
+                          "checkedAt":  "2026-12-17T07:59:40.5323269+00:00",
                           "openCount":  1,
                           "jobs":  [
                                        {
@@ -5099,7 +5099,7 @@
                           "boardUrl":  "https://jobs.ashbyhq.com/abundant",
                           "status":  "ok",
                           "error":  null,
-                          "checkedAt":  "2026-12-17T07:48:51.9437580+00:00",
+                          "checkedAt":  "2026-12-17T07:59:41.2309237+00:00",
                           "openCount":  1,
                           "jobs":  [
                                        {
@@ -5124,7 +5124,7 @@
                           "boardUrl":  "https://jobs.ashbyhq.com/genera",
                           "status":  "ok",
                           "error":  null,
-                          "checkedAt":  "2026-12-17T07:48:52.6418365+00:00",
+                          "checkedAt":  "2026-12-17T07:59:41.8531810+00:00",
                           "openCount":  1,
                           "jobs":  [
                                        {
@@ -5149,7 +5149,7 @@
                           "boardUrl":  "https://jobs.ashbyhq.com/atlan",
                           "status":  "ok",
                           "error":  null,
-                          "checkedAt":  "2026-12-17T07:48:53.3417828+00:00",
+                          "checkedAt":  "2026-12-17T07:59:42.5452538+00:00",
                           "openCount":  0,
                           "jobs":  [
 
@@ -5167,7 +5167,7 @@
                           "boardUrl":  "https://boards.greenhouse.io/highradius",
                           "status":  "ok",
                           "error":  null,
-                          "checkedAt":  "2026-12-17T07:48:53.7759650+00:00",
+                          "checkedAt":  "2026-12-17T07:59:43.2823993+00:00",
                           "openCount":  0,
                           "jobs":  [
 
@@ -5185,7 +5185,7 @@
                           "boardUrl":  "https://boards.greenhouse.io/mixpanel",
                           "status":  "ok",
                           "error":  null,
-                          "checkedAt":  "2026-12-17T07:48:54.3598399+00:00",
+                          "checkedAt":  "2026-12-17T07:59:43.9224341+00:00",
                           "openCount":  4,
                           "jobs":  [
                                        {
@@ -5234,7 +5234,7 @@
                           "boardUrl":  "https://boards.greenhouse.io/stripe",
                           "status":  "ok",
                           "error":  null,
-                          "checkedAt":  "2026-12-17T07:48:54.9094455+00:00",
+                          "checkedAt":  "2026-12-17T07:59:44.6555208+00:00",
                           "openCount":  48,
                           "jobs":  [
                                        {
@@ -5635,7 +5635,7 @@
                           "boardUrl":  "https://boards.greenhouse.io/6sense",
                           "status":  "ok",
                           "error":  null,
-                          "checkedAt":  "2026-12-17T07:48:55.9234542+00:00",
+                          "checkedAt":  "2026-12-17T07:59:45.7791803+00:00",
                           "openCount":  7,
                           "jobs":  [
                                        {
@@ -5708,7 +5708,7 @@
                           "boardUrl":  "https://job-boards.greenhouse.io/project44",
                           "status":  "ok",
                           "error":  null,
-                          "checkedAt":  "2026-12-17T07:48:56.5430042+00:00",
+                          "checkedAt":  "2026-12-17T07:59:46.4176788+00:00",
                           "openCount":  4,
                           "jobs":  [
                                        {
@@ -5757,7 +5757,7 @@
                           "boardUrl":  "https://boards.greenhouse.io/rubrik",
                           "status":  "ok",
                           "error":  null,
-                          "checkedAt":  "2026-12-17T07:48:57.1084214+00:00",
+                          "checkedAt":  "2026-12-17T07:59:47.0241664+00:00",
                           "openCount":  30,
                           "jobs":  [
                                        {
@@ -6014,7 +6014,7 @@
                           "boardUrl":  "https://www.100ms.live/careers",
                           "status":  "unavailable",
                           "error":  "No open public ATS API verified for automated checks; visit official careers page directly.",
-                          "checkedAt":  "2026-12-17T07:48:57.7532728+00:00",
+                          "checkedAt":  "2026-12-17T07:59:47.6689301+00:00",
                           "openCount":  0,
                           "jobs":  [
 
@@ -6032,7 +6032,7 @@
                           "boardUrl":  "https://agnikul.in/#/careers",
                           "status":  "unavailable",
                           "error":  "No open public ATS API verified for automated checks; visit official careers page directly.",
-                          "checkedAt":  "2026-12-17T07:48:57.7542749+00:00",
+                          "checkedAt":  "2026-12-17T07:59:47.6720948+00:00",
                           "openCount":  0,
                           "jobs":  [
 
@@ -6050,7 +6050,7 @@
                           "boardUrl":  "https://www.appsmith.com/careers",
                           "status":  "unavailable",
                           "error":  "No open public ATS API verified for automated checks; visit official careers page directly.",
-                          "checkedAt":  "2026-12-17T07:48:57.7547803+00:00",
+                          "checkedAt":  "2026-12-17T07:59:47.6743381+00:00",
                           "openCount":  0,
                           "jobs":  [
 
@@ -6068,7 +6068,7 @@
                           "boardUrl":  "https://www.atherenergy.com/careers",
                           "status":  "unavailable",
                           "error":  "No open public ATS API verified for automated checks; visit official careers page directly.",
-                          "checkedAt":  "2026-12-17T07:48:57.7547803+00:00",
+                          "checkedAt":  "2026-12-17T07:59:47.6772090+00:00",
                           "openCount":  0,
                           "jobs":  [
 
@@ -6086,7 +6086,7 @@
                           "boardUrl":  "https://careers.cred.club/",
                           "status":  "unavailable",
                           "error":  "No open public ATS API verified for automated checks; visit official careers page directly.",
-                          "checkedAt":  "2026-12-17T07:48:57.7553115+00:00",
+                          "checkedAt":  "2026-12-17T07:59:47.6799064+00:00",
                           "openCount":  0,
                           "jobs":  [
 
@@ -6104,7 +6104,7 @@
                           "boardUrl":  "https://careers.swiggy.com/",
                           "status":  "unavailable",
                           "error":  "No open public ATS API verified for automated checks; visit official careers page directly.",
-                          "checkedAt":  "2026-12-17T07:48:57.7558394+00:00",
+                          "checkedAt":  "2026-12-17T07:59:47.6813504+00:00",
                           "openCount":  0,
                           "jobs":  [
 
@@ -6122,7 +6122,7 @@
                           "boardUrl":  "https://www.phonepe.com/careers/",
                           "status":  "unavailable",
                           "error":  "No open public ATS API verified for automated checks; visit official careers page directly.",
-                          "checkedAt":  "2026-12-17T07:48:57.7563677+00:00",
+                          "checkedAt":  "2026-12-17T07:59:47.6834383+00:00",
                           "openCount":  0,
                           "jobs":  [
 
@@ -6140,7 +6140,7 @@
                           "boardUrl":  "https://www.meesho.io/jobs",
                           "status":  "unavailable",
                           "error":  "No open public ATS API verified for automated checks; visit official careers page directly.",
-                          "checkedAt":  "2026-12-17T07:48:57.7568947+00:00",
+                          "checkedAt":  "2026-12-17T07:59:47.6848503+00:00",
                           "openCount":  0,
                           "jobs":  [
 
@@ -6158,7 +6158,7 @@
                           "boardUrl":  "https://zerodha.com/careers/",
                           "status":  "unavailable",
                           "error":  "No open public ATS API verified for automated checks; visit official careers page directly.",
-                          "checkedAt":  "2026-12-17T07:48:57.7568947+00:00",
+                          "checkedAt":  "2026-12-17T07:59:47.6856003+00:00",
                           "openCount":  0,
                           "jobs":  [
 
@@ -6176,7 +6176,7 @@
                           "boardUrl":  "https://www.zeptonow.com/careers",
                           "status":  "unavailable",
                           "error":  "No open public ATS API verified for automated checks; visit official careers page directly.",
-                          "checkedAt":  "2026-12-17T07:48:57.7574241+00:00",
+                          "checkedAt":  "2026-12-17T07:59:47.6869289+00:00",
                           "openCount":  0,
                           "jobs":  [
 
@@ -6194,7 +6194,7 @@
                           "boardUrl":  "https://www.postman.com/careers/",
                           "status":  "unavailable",
                           "error":  "No open public ATS API verified for automated checks; visit official careers page directly.",
-                          "checkedAt":  "2026-12-17T07:48:57.7579526+00:00",
+                          "checkedAt":  "2026-12-17T07:59:47.6881682+00:00",
                           "openCount":  0,
                           "jobs":  [
 
@@ -6212,7 +6212,727 @@
                           "boardUrl":  "https://www.licious.in/careers",
                           "status":  "unavailable",
                           "error":  "No open public ATS API verified for automated checks; visit official careers page directly.",
-                          "checkedAt":  "2026-12-17T07:48:57.7584840+00:00",
+                          "checkedAt":  "2026-12-17T07:59:47.6888280+00:00",
+                          "openCount":  0,
+                          "jobs":  [
+
+                                   ]
+                      },
+                      {
+                          "id":  "flipkart",
+                          "name":  "Flipkart",
+                          "domain":  "flipkart.com",
+                          "sector":  "E-Commerce",
+                          "hq":  "Bengaluru",
+                          "ats":  "unverified",
+                          "slug":  "",
+                          "careersUrl":  "https://www.flipkartcareers.com/",
+                          "boardUrl":  "https://www.flipkartcareers.com/",
+                          "status":  "unavailable",
+                          "error":  "No open public ATS API verified for automated checks; visit official careers page directly.",
+                          "checkedAt":  "2026-12-17T07:59:47.6894881+00:00",
+                          "openCount":  0,
+                          "jobs":  [
+
+                                   ]
+                      },
+                      {
+                          "id":  "olaelectric",
+                          "name":  "Ola Electric",
+                          "domain":  "olaelectric.com",
+                          "sector":  "EV \u0026 Mobility",
+                          "hq":  "Bengaluru",
+                          "ats":  "unverified",
+                          "slug":  "",
+                          "careersUrl":  "https://www.olaelectric.com/careers",
+                          "boardUrl":  "https://www.olaelectric.com/careers",
+                          "status":  "unavailable",
+                          "error":  "No open public ATS API verified for automated checks; visit official careers page directly.",
+                          "checkedAt":  "2026-12-17T07:59:47.6908180+00:00",
+                          "openCount":  0,
+                          "jobs":  [
+
+                                   ]
+                      },
+                      {
+                          "id":  "rapido",
+                          "name":  "Rapido",
+                          "domain":  "rapido.bike",
+                          "sector":  "Mobility",
+                          "hq":  "Bengaluru",
+                          "ats":  "unverified",
+                          "slug":  "",
+                          "careersUrl":  "https://www.rapido.bike/Careers",
+                          "boardUrl":  "https://www.rapido.bike/Careers",
+                          "status":  "unavailable",
+                          "error":  "No open public ATS API verified for automated checks; visit official careers page directly.",
+                          "checkedAt":  "2026-12-17T07:59:47.6914065+00:00",
+                          "openCount":  0,
+                          "jobs":  [
+
+                                   ]
+                      },
+                      {
+                          "id":  "yulu",
+                          "name":  "Yulu",
+                          "domain":  "yulu.bike",
+                          "sector":  "EV \u0026 Mobility",
+                          "hq":  "Bengaluru",
+                          "ats":  "unverified",
+                          "slug":  "",
+                          "careersUrl":  "https://www.yulu.bike/careers",
+                          "boardUrl":  "https://www.yulu.bike/careers",
+                          "status":  "unavailable",
+                          "error":  "No open public ATS API verified for automated checks; visit official careers page directly.",
+                          "checkedAt":  "2026-12-17T07:59:47.6920329+00:00",
+                          "openCount":  0,
+                          "jobs":  [
+
+                                   ]
+                      },
+                      {
+                          "id":  "bigbasket",
+                          "name":  "BigBasket",
+                          "domain":  "bigbasket.com",
+                          "sector":  "Grocery \u0026 Delivery",
+                          "hq":  "Bengaluru",
+                          "ats":  "unverified",
+                          "slug":  "",
+                          "careersUrl":  "https://careers.bigbasket.com/",
+                          "boardUrl":  "https://careers.bigbasket.com/",
+                          "status":  "unavailable",
+                          "error":  "No open public ATS API verified for automated checks; visit official careers page directly.",
+                          "checkedAt":  "2026-12-17T07:59:47.6926972+00:00",
+                          "openCount":  0,
+                          "jobs":  [
+
+                                   ]
+                      },
+                      {
+                          "id":  "myntra",
+                          "name":  "Myntra",
+                          "domain":  "myntra.com",
+                          "sector":  "Fashion E-Commerce",
+                          "hq":  "Bengaluru",
+                          "ats":  "unverified",
+                          "slug":  "",
+                          "careersUrl":  "https://careers.myntra.com/",
+                          "boardUrl":  "https://careers.myntra.com/",
+                          "status":  "unavailable",
+                          "error":  "No open public ATS API verified for automated checks; visit official careers page directly.",
+                          "checkedAt":  "2026-12-17T07:59:47.6932845+00:00",
+                          "openCount":  0,
+                          "jobs":  [
+
+                                   ]
+                      },
+                      {
+                          "id":  "udaan",
+                          "name":  "Udaan",
+                          "domain":  "udaan.com",
+                          "sector":  "B2B E-Commerce",
+                          "hq":  "Bengaluru",
+                          "ats":  "unverified",
+                          "slug":  "",
+                          "careersUrl":  "https://udaan.com/careers",
+                          "boardUrl":  "https://udaan.com/careers",
+                          "status":  "unavailable",
+                          "error":  "No open public ATS API verified for automated checks; visit official careers page directly.",
+                          "checkedAt":  "2026-12-17T07:59:47.6938733+00:00",
+                          "openCount":  0,
+                          "jobs":  [
+
+                                   ]
+                      },
+                      {
+                          "id":  "zetwerk",
+                          "name":  "Zetwerk",
+                          "domain":  "zetwerk.com",
+                          "sector":  "Manufacturing Tech",
+                          "hq":  "Bengaluru",
+                          "ats":  "unverified",
+                          "slug":  "",
+                          "careersUrl":  "https://www.zetwerk.com/careers/",
+                          "boardUrl":  "https://www.zetwerk.com/careers/",
+                          "status":  "unavailable",
+                          "error":  "No open public ATS API verified for automated checks; visit official careers page directly.",
+                          "checkedAt":  "2026-12-17T07:59:47.6944607+00:00",
+                          "openCount":  0,
+                          "jobs":  [
+
+                                   ]
+                      },
+                      {
+                          "id":  "sharechat",
+                          "name":  "ShareChat",
+                          "domain":  "sharechat.com",
+                          "sector":  "Social \u0026 Media",
+                          "hq":  "Bengaluru",
+                          "ats":  "unverified",
+                          "slug":  "",
+                          "careersUrl":  "https://sharechat.com/careers",
+                          "boardUrl":  "https://sharechat.com/careers",
+                          "status":  "unavailable",
+                          "error":  "No open public ATS API verified for automated checks; visit official careers page directly.",
+                          "checkedAt":  "2026-12-17T07:59:47.6950591+00:00",
+                          "openCount":  0,
+                          "jobs":  [
+
+                                   ]
+                      },
+                      {
+                          "id":  "cultfit",
+                          "name":  "Cult.fit",
+                          "domain":  "cult.fit",
+                          "sector":  "Health \u0026 Fitness",
+                          "hq":  "Bengaluru",
+                          "ats":  "unverified",
+                          "slug":  "",
+                          "careersUrl":  "https://www.cult.fit/careers",
+                          "boardUrl":  "https://www.cult.fit/careers",
+                          "status":  "unavailable",
+                          "error":  "No open public ATS API verified for automated checks; visit official careers page directly.",
+                          "checkedAt":  "2026-12-17T07:59:47.6957626+00:00",
+                          "openCount":  0,
+                          "jobs":  [
+
+                                   ]
+                      },
+                      {
+                          "id":  "wakefit",
+                          "name":  "Wakefit",
+                          "domain":  "wakefit.co",
+                          "sector":  "D2C Consumer",
+                          "hq":  "Bengaluru",
+                          "ats":  "unverified",
+                          "slug":  "",
+                          "careersUrl":  "https://www.wakefit.co/careers",
+                          "boardUrl":  "https://www.wakefit.co/careers",
+                          "status":  "unavailable",
+                          "error":  "No open public ATS API verified for automated checks; visit official careers page directly.",
+                          "checkedAt":  "2026-12-17T07:59:47.6963843+00:00",
+                          "openCount":  0,
+                          "jobs":  [
+
+                                   ]
+                      },
+                      {
+                          "id":  "porter",
+                          "name":  "Porter",
+                          "domain":  "porter.in",
+                          "sector":  "Logistics Tech",
+                          "hq":  "Bengaluru",
+                          "ats":  "unverified",
+                          "slug":  "",
+                          "careersUrl":  "https://porter.in/careers",
+                          "boardUrl":  "https://porter.in/careers",
+                          "status":  "unavailable",
+                          "error":  "No open public ATS API verified for automated checks; visit official careers page directly.",
+                          "checkedAt":  "2026-12-17T07:59:47.6970216+00:00",
+                          "openCount":  0,
+                          "jobs":  [
+
+                                   ]
+                      },
+                      {
+                          "id":  "shadowfax",
+                          "name":  "Shadowfax",
+                          "domain":  "shadowfax.in",
+                          "sector":  "Logistics Tech",
+                          "hq":  "Bengaluru",
+                          "ats":  "unverified",
+                          "slug":  "",
+                          "careersUrl":  "https://www.shadowfax.in/careers",
+                          "boardUrl":  "https://www.shadowfax.in/careers",
+                          "status":  "unavailable",
+                          "error":  "No open public ATS API verified for automated checks; visit official careers page directly.",
+                          "checkedAt":  "2026-12-17T07:59:47.6976469+00:00",
+                          "openCount":  0,
+                          "jobs":  [
+
+                                   ]
+                      },
+                      {
+                          "id":  "ninjacart",
+                          "name":  "Ninjacart",
+                          "domain":  "ninjacart.in",
+                          "sector":  "AgriTech",
+                          "hq":  "Bengaluru",
+                          "ats":  "unverified",
+                          "slug":  "",
+                          "careersUrl":  "https://ninjacart.in/careers/",
+                          "boardUrl":  "https://ninjacart.in/careers/",
+                          "status":  "unavailable",
+                          "error":  "No open public ATS API verified for automated checks; visit official careers page directly.",
+                          "checkedAt":  "2026-12-17T07:59:47.6983001+00:00",
+                          "openCount":  0,
+                          "jobs":  [
+
+                                   ]
+                      },
+                      {
+                          "id":  "jupiter",
+                          "name":  "Jupiter",
+                          "domain":  "jupiter.money",
+                          "sector":  "Fintech \u0026 Banking",
+                          "hq":  "Bengaluru",
+                          "ats":  "unverified",
+                          "slug":  "",
+                          "careersUrl":  "https://jupiter.money/careers/",
+                          "boardUrl":  "https://jupiter.money/careers/",
+                          "status":  "unavailable",
+                          "error":  "No open public ATS API verified for automated checks; visit official careers page directly.",
+                          "checkedAt":  "2026-12-17T07:59:47.6988737+00:00",
+                          "openCount":  0,
+                          "jobs":  [
+
+                                   ]
+                      },
+                      {
+                          "id":  "fimoney",
+                          "name":  "Fi Money",
+                          "domain":  "fi.money",
+                          "sector":  "Fintech \u0026 Banking",
+                          "hq":  "Bengaluru",
+                          "ats":  "unverified",
+                          "slug":  "",
+                          "careersUrl":  "https://fi.money/careers",
+                          "boardUrl":  "https://fi.money/careers",
+                          "status":  "unavailable",
+                          "error":  "No open public ATS API verified for automated checks; visit official careers page directly.",
+                          "checkedAt":  "2026-12-17T07:59:47.6994307+00:00",
+                          "openCount":  0,
+                          "jobs":  [
+
+                                   ]
+                      },
+                      {
+                          "id":  "jar",
+                          "name":  "Jar",
+                          "domain":  "myjar.app",
+                          "sector":  "Fintech \u0026 Savings",
+                          "hq":  "Bengaluru",
+                          "ats":  "unverified",
+                          "slug":  "",
+                          "careersUrl":  "https://www.myjar.app/careers",
+                          "boardUrl":  "https://www.myjar.app/careers",
+                          "status":  "unavailable",
+                          "error":  "No open public ATS API verified for automated checks; visit official careers page directly.",
+                          "checkedAt":  "2026-12-17T07:59:47.7000763+00:00",
+                          "openCount":  0,
+                          "jobs":  [
+
+                                   ]
+                      },
+                      {
+                          "id":  "navi",
+                          "name":  "Navi",
+                          "domain":  "navi.com",
+                          "sector":  "Fintech",
+                          "hq":  "Bengaluru",
+                          "ats":  "unverified",
+                          "slug":  "",
+                          "careersUrl":  "https://navi.com/careers",
+                          "boardUrl":  "https://navi.com/careers",
+                          "status":  "unavailable",
+                          "error":  "No open public ATS API verified for automated checks; visit official careers page directly.",
+                          "checkedAt":  "2026-12-17T07:59:47.7000763+00:00",
+                          "openCount":  0,
+                          "jobs":  [
+
+                                   ]
+                      },
+                      {
+                          "id":  "juspay",
+                          "name":  "Juspay",
+                          "domain":  "juspay.in",
+                          "sector":  "Fintech Payments",
+                          "hq":  "Bengaluru",
+                          "ats":  "unverified",
+                          "slug":  "",
+                          "careersUrl":  "https://juspay.in/careers",
+                          "boardUrl":  "https://juspay.in/careers",
+                          "status":  "unavailable",
+                          "error":  "No open public ATS API verified for automated checks; visit official careers page directly.",
+                          "checkedAt":  "2026-12-17T07:59:47.7006507+00:00",
+                          "openCount":  0,
+                          "jobs":  [
+
+                                   ]
+                      },
+                      {
+                          "id":  "smallcase",
+                          "name":  "smallcase",
+                          "domain":  "smallcase.com",
+                          "sector":  "WealthTech",
+                          "hq":  "Bengaluru",
+                          "ats":  "unverified",
+                          "slug":  "",
+                          "careersUrl":  "https://www.smallcase.com/careers/",
+                          "boardUrl":  "https://www.smallcase.com/careers/",
+                          "status":  "unavailable",
+                          "error":  "No open public ATS API verified for automated checks; visit official careers page directly.",
+                          "checkedAt":  "2026-12-17T07:59:47.7011955+00:00",
+                          "openCount":  0,
+                          "jobs":  [
+
+                                   ]
+                      },
+                      {
+                          "id":  "setu",
+                          "name":  "Setu",
+                          "domain":  "setu.co",
+                          "sector":  "Fintech API",
+                          "hq":  "Bengaluru",
+                          "ats":  "unverified",
+                          "slug":  "",
+                          "careersUrl":  "https://setu.co/careers",
+                          "boardUrl":  "https://setu.co/careers",
+                          "status":  "unavailable",
+                          "error":  "No open public ATS API verified for automated checks; visit official careers page directly.",
+                          "checkedAt":  "2026-12-17T07:59:47.7017326+00:00",
+                          "openCount":  0,
+                          "jobs":  [
+
+                                   ]
+                      },
+                      {
+                          "id":  "khatabook",
+                          "name":  "Khatabook",
+                          "domain":  "khatabook.com",
+                          "sector":  "MSME Fintech",
+                          "hq":  "Bengaluru",
+                          "ats":  "unverified",
+                          "slug":  "",
+                          "careersUrl":  "https://khatabook.com/careers",
+                          "boardUrl":  "https://khatabook.com/careers",
+                          "status":  "unavailable",
+                          "error":  "No open public ATS API verified for automated checks; visit official careers page directly.",
+                          "checkedAt":  "2026-12-17T07:59:47.7023935+00:00",
+                          "openCount":  0,
+                          "jobs":  [
+
+                                   ]
+                      },
+                      {
+                          "id":  "kreditbee",
+                          "name":  "KreditBee",
+                          "domain":  "kreditbee.in",
+                          "sector":  "Fintech Lending",
+                          "hq":  "Bengaluru",
+                          "ats":  "unverified",
+                          "slug":  "",
+                          "careersUrl":  "https://www.kreditbee.in/careers",
+                          "boardUrl":  "https://www.kreditbee.in/careers",
+                          "status":  "unavailable",
+                          "error":  "No open public ATS API verified for automated checks; visit official careers page directly.",
+                          "checkedAt":  "2026-12-17T07:59:47.7023935+00:00",
+                          "openCount":  0,
+                          "jobs":  [
+
+                                   ]
+                      },
+                      {
+                          "id":  "rupeek",
+                          "name":  "Rupeek",
+                          "domain":  "rupeek.com",
+                          "sector":  "Fintech Lending",
+                          "hq":  "Bengaluru",
+                          "ats":  "unverified",
+                          "slug":  "",
+                          "careersUrl":  "https://rupeek.com/careers",
+                          "boardUrl":  "https://rupeek.com/careers",
+                          "status":  "unavailable",
+                          "error":  "No open public ATS API verified for automated checks; visit official careers page directly.",
+                          "checkedAt":  "2026-12-17T07:59:47.7029647+00:00",
+                          "openCount":  0,
+                          "jobs":  [
+
+                                   ]
+                      },
+                      {
+                          "id":  "dezerv",
+                          "name":  "Dezerv",
+                          "domain":  "dezerv.in",
+                          "sector":  "WealthTech",
+                          "hq":  "Mumbai / Bengaluru",
+                          "ats":  "unverified",
+                          "slug":  "",
+                          "careersUrl":  "https://www.dezerv.in/careers/",
+                          "boardUrl":  "https://www.dezerv.in/careers/",
+                          "status":  "unavailable",
+                          "error":  "No open public ATS API verified for automated checks; visit official careers page directly.",
+                          "checkedAt":  "2026-12-17T07:59:47.7035186+00:00",
+                          "openCount":  0,
+                          "jobs":  [
+
+                                   ]
+                      },
+                      {
+                          "id":  "zeta",
+                          "name":  "Zeta",
+                          "domain":  "zeta.tech",
+                          "sector":  "Banking Tech",
+                          "hq":  "Bengaluru",
+                          "ats":  "unverified",
+                          "slug":  "",
+                          "careersUrl":  "https://www.zeta.tech/careers/",
+                          "boardUrl":  "https://www.zeta.tech/careers/",
+                          "status":  "unavailable",
+                          "error":  "No open public ATS API verified for automated checks; visit official careers page directly.",
+                          "checkedAt":  "2026-12-17T07:59:47.7040770+00:00",
+                          "openCount":  0,
+                          "jobs":  [
+
+                                   ]
+                      },
+                      {
+                          "id":  "sprinto",
+                          "name":  "Sprinto",
+                          "domain":  "sprinto.com",
+                          "sector":  "Security SaaS",
+                          "hq":  "Bengaluru",
+                          "ats":  "unverified",
+                          "slug":  "",
+                          "careersUrl":  "https://sprinto.com/careers/",
+                          "boardUrl":  "https://sprinto.com/careers/",
+                          "status":  "unavailable",
+                          "error":  "No open public ATS API verified for automated checks; visit official careers page directly.",
+                          "checkedAt":  "2026-12-17T07:59:47.7046203+00:00",
+                          "openCount":  0,
+                          "jobs":  [
+
+                                   ]
+                      },
+                      {
+                          "id":  "hasura",
+                          "name":  "Hasura",
+                          "domain":  "hasura.io",
+                          "sector":  "Developer Tools",
+                          "hq":  "Bengaluru",
+                          "ats":  "unverified",
+                          "slug":  "",
+                          "careersUrl":  "https://hasura.io/careers/",
+                          "boardUrl":  "https://hasura.io/careers/",
+                          "status":  "unavailable",
+                          "error":  "No open public ATS API verified for automated checks; visit official careers page directly.",
+                          "checkedAt":  "2026-12-17T07:59:47.7051665+00:00",
+                          "openCount":  0,
+                          "jobs":  [
+
+                                   ]
+                      },
+                      {
+                          "id":  "browserstack",
+                          "name":  "BrowserStack",
+                          "domain":  "browserstack.com",
+                          "sector":  "Developer Tools",
+                          "hq":  "Mumbai / Bengaluru",
+                          "ats":  "unverified",
+                          "slug":  "",
+                          "careersUrl":  "https://www.browserstack.com/careers",
+                          "boardUrl":  "https://www.browserstack.com/careers",
+                          "status":  "unavailable",
+                          "error":  "No open public ATS API verified for automated checks; visit official careers page directly.",
+                          "checkedAt":  "2026-12-17T07:59:47.7057461+00:00",
+                          "openCount":  0,
+                          "jobs":  [
+
+                                   ]
+                      },
+                      {
+                          "id":  "chargebee",
+                          "name":  "Chargebee",
+                          "domain":  "chargebee.com",
+                          "sector":  "Billing SaaS",
+                          "hq":  "Chennai / Bengaluru",
+                          "ats":  "unverified",
+                          "slug":  "",
+                          "careersUrl":  "https://www.chargebee.com/company/careers/",
+                          "boardUrl":  "https://www.chargebee.com/company/careers/",
+                          "status":  "unavailable",
+                          "error":  "No open public ATS API verified for automated checks; visit official careers page directly.",
+                          "checkedAt":  "2026-12-17T07:59:47.7057461+00:00",
+                          "openCount":  0,
+                          "jobs":  [
+
+                                   ]
+                      },
+                      {
+                          "id":  "moengage",
+                          "name":  "MoEngage",
+                          "domain":  "moengage.com",
+                          "sector":  "Martech SaaS",
+                          "hq":  "Bengaluru",
+                          "ats":  "unverified",
+                          "slug":  "",
+                          "careersUrl":  "https://www.moengage.com/careers/",
+                          "boardUrl":  "https://www.moengage.com/careers/",
+                          "status":  "unavailable",
+                          "error":  "No open public ATS API verified for automated checks; visit official careers page directly.",
+                          "checkedAt":  "2026-12-17T07:59:47.7062990+00:00",
+                          "openCount":  0,
+                          "jobs":  [
+
+                                   ]
+                      },
+                      {
+                          "id":  "whatfix",
+                          "name":  "Whatfix",
+                          "domain":  "whatfix.com",
+                          "sector":  "Digital Adoption SaaS",
+                          "hq":  "Bengaluru",
+                          "ats":  "unverified",
+                          "slug":  "",
+                          "careersUrl":  "https://whatfix.com/careers/",
+                          "boardUrl":  "https://whatfix.com/careers/",
+                          "status":  "unavailable",
+                          "error":  "No open public ATS API verified for automated checks; visit official careers page directly.",
+                          "checkedAt":  "2026-12-17T07:59:47.7068722+00:00",
+                          "openCount":  0,
+                          "jobs":  [
+
+                                   ]
+                      },
+                      {
+                          "id":  "amagi",
+                          "name":  "Amagi",
+                          "domain":  "amagi.com",
+                          "sector":  "Media SaaS",
+                          "hq":  "Bengaluru",
+                          "ats":  "unverified",
+                          "slug":  "",
+                          "careersUrl":  "https://www.amagi.com/careers",
+                          "boardUrl":  "https://www.amagi.com/careers",
+                          "status":  "unavailable",
+                          "error":  "No open public ATS API verified for automated checks; visit official careers page directly.",
+                          "checkedAt":  "2026-12-17T07:59:47.7068722+00:00",
+                          "openCount":  0,
+                          "jobs":  [
+
+                                   ]
+                      },
+                      {
+                          "id":  "capillary",
+                          "name":  "Capillary",
+                          "domain":  "capillarytech.com",
+                          "sector":  "Retail SaaS",
+                          "hq":  "Bengaluru",
+                          "ats":  "unverified",
+                          "slug":  "",
+                          "careersUrl":  "https://www.capillarytech.com/careers/",
+                          "boardUrl":  "https://www.capillarytech.com/careers/",
+                          "status":  "unavailable",
+                          "error":  "No open public ATS API verified for automated checks; visit official careers page directly.",
+                          "checkedAt":  "2026-12-17T07:59:47.7068722+00:00",
+                          "openCount":  0,
+                          "jobs":  [
+
+                                   ]
+                      },
+                      {
+                          "id":  "leadsquared",
+                          "name":  "LeadSquared",
+                          "domain":  "leadsquared.com",
+                          "sector":  "CRM SaaS",
+                          "hq":  "Bengaluru",
+                          "ats":  "unverified",
+                          "slug":  "",
+                          "careersUrl":  "https://www.leadsquared.com/careers/",
+                          "boardUrl":  "https://www.leadsquared.com/careers/",
+                          "status":  "unavailable",
+                          "error":  "No open public ATS API verified for automated checks; visit official careers page directly.",
+                          "checkedAt":  "2026-12-17T07:59:47.7078848+00:00",
+                          "openCount":  0,
+                          "jobs":  [
+
+                                   ]
+                      },
+                      {
+                          "id":  "locus",
+                          "name":  "Locus",
+                          "domain":  "locus.sh",
+                          "sector":  "Logistics AI",
+                          "hq":  "Bengaluru",
+                          "ats":  "unverified",
+                          "slug":  "",
+                          "careersUrl":  "https://locus.sh/careers/",
+                          "boardUrl":  "https://locus.sh/careers/",
+                          "status":  "unavailable",
+                          "error":  "No open public ATS API verified for automated checks; visit official careers page directly.",
+                          "checkedAt":  "2026-12-17T07:59:47.7078848+00:00",
+                          "openCount":  0,
+                          "jobs":  [
+
+                                   ]
+                      },
+                      {
+                          "id":  "yellowai",
+                          "name":  "Yellow.ai",
+                          "domain":  "yellow.ai",
+                          "sector":  "Conversational AI",
+                          "hq":  "Bengaluru",
+                          "ats":  "unverified",
+                          "slug":  "",
+                          "careersUrl":  "https://yellow.ai/careers/",
+                          "boardUrl":  "https://yellow.ai/careers/",
+                          "status":  "unavailable",
+                          "error":  "No open public ATS API verified for automated checks; visit official careers page directly.",
+                          "checkedAt":  "2026-12-17T07:59:47.7078848+00:00",
+                          "openCount":  0,
+                          "jobs":  [
+
+                                   ]
+                      },
+                      {
+                          "id":  "exotel",
+                          "name":  "Exotel",
+                          "domain":  "exotel.com",
+                          "sector":  "Cloud Telephony",
+                          "hq":  "Bengaluru",
+                          "ats":  "unverified",
+                          "slug":  "",
+                          "careersUrl":  "https://exotel.com/careers/",
+                          "boardUrl":  "https://exotel.com/careers/",
+                          "status":  "unavailable",
+                          "error":  "No open public ATS API verified for automated checks; visit official careers page directly.",
+                          "checkedAt":  "2026-12-17T07:59:47.7078848+00:00",
+                          "openCount":  0,
+                          "jobs":  [
+
+                                   ]
+                      },
+                      {
+                          "id":  "krutrim",
+                          "name":  "Krutrim",
+                          "domain":  "olakrutrim.com",
+                          "sector":  "AI \u0026 Cloud",
+                          "hq":  "Bengaluru",
+                          "ats":  "unverified",
+                          "slug":  "",
+                          "careersUrl":  "https://www.olakrutrim.com/careers",
+                          "boardUrl":  "https://www.olakrutrim.com/careers",
+                          "status":  "unavailable",
+                          "error":  "No open public ATS API verified for automated checks; visit official careers page directly.",
+                          "checkedAt":  "2026-12-17T07:59:47.7078848+00:00",
+                          "openCount":  0,
+                          "jobs":  [
+
+                                   ]
+                      },
+                      {
+                          "id":  "ultrahuman",
+                          "name":  "Ultrahuman",
+                          "domain":  "ultrahuman.com",
+                          "sector":  "HealthTech",
+                          "hq":  "Bengaluru",
+                          "ats":  "unverified",
+                          "slug":  "",
+                          "careersUrl":  "https://www.ultrahuman.com/careers",
+                          "boardUrl":  "https://www.ultrahuman.com/careers",
+                          "status":  "unavailable",
+                          "error":  "No open public ATS API verified for automated checks; visit official careers page directly.",
+                          "checkedAt":  "2026-12-17T07:59:47.7096690+00:00",
                           "openCount":  0,
                           "jobs":  [
 
