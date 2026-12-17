@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Bengaluru Startup Jobs — Heatmap</title>
+  <meta name="description" content="Discover who's hiring across Bengaluru's startup ecosystem. Verified Bengaluru job openings refreshed every morning from official career boards." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <!-- Top Header -->
+  <header class="site-header">
+    <div class="header-inner">
+      <div class="header-top-row">
+        <div class="brand-group">
+          <div class="brand-icon" aria-hidden="true">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+              <rect x="3" y="3" width="7" height="7" rx="1.5"></rect>
+              <rect x="14" y="3" width="7" height="7" rx="1.5"></rect>
+              <rect x="3" y="14" width="7" height="7" rx="1.5"></rect>
+              <rect x="14" y="14" width="7" height="7" rx="1.5"></rect>
+            </svg>
+          </div>
+          <div>
+            <div class="title-row">
+              <h1>Bengaluru Startup Jobs</h1>
+              <span class="heatmap-badge"><span class="badge-dot" aria-hidden="true"></span>Heatmap</span>
+            </div>
+            <p class="subtitle">Discover who's hiring across Bengaluru's startup ecosystem.</p>
+          </div>
+        </div>
+
+        <div class="stats-row" aria-label="Summary statistics">
+          <div class="stat-card">
+            <div class="stat-icon stat-icon-indigo" id="stat-tracked-badge">--</div>
+            <div>
+              <div class="stat-label">Tracked</div>
+              <div class="stat-value" id="stat-tracked">-- Companies</div>
+            </div>
+          </div>
+
+          <div class="stat-card stat-card-green">
+            <div class="stat-icon stat-icon-green" aria-hidden="true">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                <rect x="2" y="7" width="20" height="14" rx="2" ry="2"></rect>
+                <path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"></path>
+              </svg>
+            </div>
+            <div>
+              <div class="stat-label stat-label-green">Verified Open</div>
+              <div class="stat-value" id="stat-open">-- Positions</div>
+            </div>
+          </div>
+
+          <div class="stat-card">
+            <div>
+              <div class="stat-label">Last Refresh</div>
+              <div class="stat-value" id="stat-refresh">Loading...</div>
+            </div>
+          </div>
+
+          <button type="button" class="export-btn" id="download-json-btn" title="Download current verified snapshot JSON">
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+              <polyline points="17 8 12 3 7 8"></polyline>
+              <line x1="12" y1="3" x2="12" y2="15"></line>
+            </svg>
+            Export JSON
+          </button>
+        </div>
+      </div>
+
+      <!-- Heatmap Legend -->
+      <div class="legend-section">
+        <div class="legend-row">
+          <span class="legend-title">HEATMAP LEGEND:</span>
+          <span class="legend-item"><span class="dot dot-20"></span>20+ Open Jobs</span>
+          <span class="legend-item"><span class="dot dot-10"></span>10–19 Open Jobs</span>
+          <span class="legend-item"><span class="dot dot-5"></span>5–9 Open Jobs</span>
+          <span class="legend-item"><span class="dot dot-1"></span>1–4 Open Jobs</span>
+          <span class="legend-item"><span class="dot dot-0"></span>0 Open Jobs</span>
+          <span class="legend-item"><span class="dot dot-unavail"></span>Data Unavailable</span>
+        </div>
+        <div class="strict-note">
+          Strict mode: zero fabricated jobs • Official career links verified
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- Main Workspace -->
+  <main class="main-container">
+    <!-- Controls -->
+    <section class="controls-section" aria-label="Search, sorting, and department filters">
+      <div class="toolbar-row">
+        <div class="search-box">
+          <svg class="search-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="11" cy="11" r="8"></circle>
+            <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+          </svg>
+          <label for="search-input" class="sr-only">Search company, sector, or job title</label>
+          <input
+            id="search-input"
+            type="search"
+            placeholder="Search company, sector, or role..."
+            autocomplete="off"
+          />
+        </div>
+
+        <div class="toolbar-actions">
+          <div class="select-pill">
+            <label for="sort-select" class="sr-only">Sort companies</label>
+            <select id="sort-select">
+              <option value="count-desc">Most vacancies first</option>
+              <option value="count-asc">Fewest vacancies first</option>
+              <option value="name-asc">Company name (A–Z)</option>
+            </select>
+          </div>
+
+          <button type="button" class="hiring-toggle" id="hiring-only-btn" aria-pressed="false">
+            <span class="toggle-dot" aria-hidden="true"></span>
+            Currently hiring only
+          </button>
+
+          <div class="showing-pill" id="showing-count">
+            Showing -- of -- startups
+          </div>
+        </div>
+      </div>
+
+      <!-- Department Filter Pills -->
+      <div class="dept-pills" role="group" aria-label="Department filters" id="dept-pills">
+        <!-- Populated dynamically -->
+      </div>
+    </section>
+
+    <!-- Company Cards Grid -->
+    <section aria-label="Startup hiring heatmap">
+      <div class="cards-grid" id="cards-grid" aria-live="polite">
+        <div class="loading-banner">Loading verified Bengaluru startup jobs...</div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <span>Data sourced strictly from official public job boards (Greenhouse, Ashby, Lever, Kula, Workable, Breezy) respecting <code>robots.txt</code> &amp; rate limits. No LinkedIn or Naukri.</span>
+      <span>Auto-refreshes every morning at 07:30 IST via GitHub Actions • Hosted free on GitHub Pages.</span>
+    </div>
+  </footer>
+
+  <!-- Company Jobs Modal -->
+  <div class="modal-backdrop" id="company-modal" hidden>
+    <div class="modal-dialog" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+      <div class="modal-header">
+        <div class="modal-brand">
+          <div class="logo-box logo-box-lg" id="modal-logo-box"></div>
+          <div>
+            <div class="modal-title-row">
+              <h2 id="modal-title">Company</h2>
+              <span class="status-pill" id="modal-status-pill">Status</span>
+            </div>
+            <p class="modal-meta" id="modal-meta"></p>
+          </div>
+        </div>
+
+        <div class="modal-header-actions">
+          <a id="modal-careers-link" class="careers-cta" href="#" target="_blank" rel="noopener noreferrer">
+            Official Careers Page ↗
+          </a>
+          <button type="button" class="modal-close" id="modal-close-btn" aria-label="Close">
+            ×
+          </button>
+        </div>
+      </div>
+
+      <div class="modal-subbar" id="modal-subbar"></div>
+      <div class="modal-body" id="modal-body"></div>
+    </div>
+  </div>
+
+  <script src="./app.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,80 @@
+name: Refresh Bengaluru Startup Jobs & Deploy Pages
+
+on:
+  push:
+    branches: ["main"]
+  schedule:
+    # 02:00 UTC = 07:30 AM IST every morning
+    - cron: "0 2 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: "pages-and-refresh"
+  cancel-in-progress: false
+
+jobs:
+  refresh-data:
+    if: github.event_name != 'push'
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Fetch live Bengaluru job openings
+        run: python scripts/fetch_jobs.py
+
+      - name: Validate data and department classifier
+        run: python scripts/test_data.py
+
+      - name: Commit and push updated data/jobs.json if changed
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/jobs.json
+          if git diff --staged --quiet; then
+            echo "No changes to data/jobs.json"
+          else
+            git commit -m "chore: refresh Bengaluru startup jobs data"
+            git push
+          fi
+
+  deploy-pages:
+    needs: refresh-data
+    if: ${{ !failure() && !cancelled() }}
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Checkout latest main
+        uses: actions/checkout@v4
+        with:
+          ref: main
+
+      - name: Stage static site bundle
+        run: |
+          mkdir -p _site/data
+          cp index.html styles.css app.js companies.json .nojekyll _site/
+          cp data/jobs.json _site/data/jobs.json
+
+      - name: Configure Pages
+        uses: actions/configure-pages@v5
+
+      - name: Upload Pages artifact
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: "_site"
+
+      - name: Deploy to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v4
