@@ -20,7 +20,7 @@ ROOT = Path(__file__).resolve().parent.parent
 COMPANIES_PATH = ROOT / "companies.json"
 OUTPUT_PATH = ROOT / "data" / "jobs.json"
 
-USER_AGENT = "BengaluruStartupJobs/1.0 (+https://github.com)"
+USER_AGENT = "BengaluruStartupJobs/1.0 (+https://github.com/FinOpsX/bengaluru-startup-jobs)"
 BLR_RE = re.compile(r"\b(bengaluru|bangalore)\b", re.IGNORECASE)
 
 # Host-specific polite delays (seconds) respecting robots.txt Crawl-delay & rate limits

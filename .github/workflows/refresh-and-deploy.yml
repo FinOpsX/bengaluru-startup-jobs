@@ -45,6 +45,7 @@ jobs:
             echo "No changes to data/jobs.json"
           else
             git commit -m "chore: refresh Bengaluru startup jobs data"
+            git pull --rebase origin main || true
             git push
           fi
 
@@ -69,6 +70,8 @@ jobs:
 
       - name: Configure Pages
         uses: actions/configure-pages@v5
+        with:
+          enablement: true
 
       - name: Upload Pages artifact
         uses: actions/upload-pages-artifact@v3
