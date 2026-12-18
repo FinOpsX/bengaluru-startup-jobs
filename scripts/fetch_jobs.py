@@ -6,6 +6,7 @@ Zero third-party dependencies (Python 3 standard library only).
 
 from __future__ import annotations
 
+import html
 import json
 import re
 import sys
@@ -31,6 +32,9 @@ HOST_DELAYS = {
     "kula": 0.35,
     "workable": 1.25,
     "breezy": 0.35,
+    "swiggy": 0.35,
+    "zerodha": 0.35,
+    "jar": 0.35,
     "unverified": 0.0,
 }
 
@@ -180,7 +184,7 @@ def is_bengaluru(text: str) -> bool:
     return bool(text and BLR_RE.search(text))
 
 
-def http_get(url: str, timeout: int = 15) -> str:
+def http_get(url: str, timeout: int = 25) -> str:
     req = urllib.request.Request(
         url,
         headers={
@@ -465,6 +469,95 @@ def fetch_breezy(slug: str) -> list[dict[str, Any]]:
     return out
 
 
+def fetch_swiggy(_slug: str) -> list[dict[str, Any]]:
+    url = "https://careers.swiggy.in/api/jobs.json"
+    data = json.loads(http_get(url))
+    jobs = data.get("jobs")
+    if not isinstance(jobs, list):
+        raise ValueError("Unexpected Swiggy payload")
+
+    out: list[dict[str, Any]] = []
+    for j in jobs:
+        city = str(j.get("c") or "")
+        loc = str(j.get("l") or city)
+        if not is_bengaluru(f"{city} {loc}"):
+            continue
+        title = str(j.get("t") or "").strip()
+        job_url = str(j.get("u") or "").strip()
+        if not title or not job_url:
+            continue
+        out.append(
+            {
+                "id": job_url.rsplit("/", 1)[-1].split("?")[0],
+                "title": title,
+                "department": classify_department(title),
+                "location": loc or city,
+                "url": job_url,
+                "updatedAt": normalize_iso(j.get("d")),
+            }
+        )
+    return out
+
+
+def fetch_zerodha(_slug: str) -> list[dict[str, Any]]:
+    url = "https://careers.zerodha.com/api/jobs"
+    data = json.loads(http_get(url))
+    jobs = data.get("data")
+    if not isinstance(jobs, list):
+        raise ValueError("Unexpected Zerodha payload")
+
+    out: list[dict[str, Any]] = []
+    for j in jobs:
+        loc = str(j.get("location") or "")
+        if not is_bengaluru(loc):
+            continue
+        title = str(j.get("job_title") or "").strip()
+        if not title:
+            continue
+        out.append(
+            {
+                "id": str(j.get("name") or title),
+                "title": title,
+                "department": classify_department(title),
+                "location": loc,
+                "url": "https://careers.zerodha.com/#job-openings",
+                "updatedAt": None,
+            }
+        )
+    return out
+
+
+def fetch_jar(_slug: str) -> list[dict[str, Any]]:
+    page_url = "https://www.myjar.app/careers"
+    page_html = http_get(page_url)
+    pattern = re.compile(
+        r'<div[^>]*data-department="([^"]*)"[^>]*>.*?<div[^>]*class="[^"]*font-bold[^"]*"[^>]*>(.*?)</div>'
+        r'(.*?)<a[^>]*href="(https://changejar\.applytojob\.com/apply/[^"]+)"',
+        re.DOTALL | re.IGNORECASE,
+    )
+
+    out: list[dict[str, Any]] = []
+    for m in pattern.finditer(page_html):
+        title = html.unescape(re.sub(r"<[^>]+>", "", m.group(2))).strip()
+        meta_text = html.unescape(re.sub(r"<[^>]+>", " ", m.group(3)))
+        job_url = m.group(4).strip()
+        if not is_bengaluru(meta_text):
+            continue
+        if not title or not job_url:
+            continue
+        out.append(
+            {
+                "id": job_url.rsplit("/", 1)[-1],
+                "title": title,
+                "department": classify_department(title),
+                "location": "Bengaluru",
+                "url": job_url,
+                "updatedAt": None,
+            }
+        )
+    return out
+
+
 FETCHERS = {
     "greenhouse": fetch_greenhouse,
     "ashby": fetch_ashby,
@@ -472,6 +565,9 @@ FETCHERS = {
     "kula": fetch_kula,
     "workable": fetch_workable,
     "breezy": fetch_breezy,
+    "swiggy": fetch_swiggy,
+    "zerodha": fetch_zerodha,
+    "jar": fetch_jar,
 }
 
 

@@ -533,10 +533,10 @@
         "domain":  "100ms.live",
         "sector":  "SaaS \u0026 DevTools",
         "hq":  "Bengaluru",
-        "ats":  "unverified",
-        "slug":  "",
-        "careersUrl":  "https://www.100ms.live/careers",
-        "boardUrl":  "https://www.100ms.live/careers"
+        "ats":  "lever",
+        "slug":  "100ms",
+        "careersUrl":  "https://jobs.lever.co/100ms",
+        "boardUrl":  "https://jobs.lever.co/100ms"
     },
     {
         "id":  "agnikul",
@@ -588,10 +588,10 @@
         "domain":  "swiggy.com",
         "sector":  "Consumer \u0026 Delivery",
         "hq":  "Bengaluru",
-        "ats":  "unverified",
-        "slug":  "",
-        "careersUrl":  "https://careers.swiggy.com/",
-        "boardUrl":  "https://careers.swiggy.com/"
+        "ats":  "swiggy",
+        "slug":  "swiggy",
+        "careersUrl":  "https://careers.swiggy.in/explore-jobs",
+        "boardUrl":  "https://careers.swiggy.in/explore-jobs"
     },
     {
         "id":  "phonepe",
@@ -610,10 +610,10 @@
         "domain":  "meesho.com",
         "sector":  "E-Commerce",
         "hq":  "Bengaluru",
-        "ats":  "unverified",
-        "slug":  "",
+        "ats":  "lever",
+        "slug":  "meesho",
         "careersUrl":  "https://www.meesho.io/jobs",
-        "boardUrl":  "https://www.meesho.io/jobs"
+        "boardUrl":  "https://jobs.lever.co/meesho"
     },
     {
         "id":  "zerodha",
@@ -621,10 +621,10 @@
         "domain":  "zerodha.com",
         "sector":  "Fintech \u0026 Broking",
         "hq":  "Bengaluru",
-        "ats":  "unverified",
-        "slug":  "",
-        "careersUrl":  "https://zerodha.com/careers/",
-        "boardUrl":  "https://zerodha.com/careers/"
+        "ats":  "zerodha",
+        "slug":  "zerodha",
+        "careersUrl":  "https://careers.zerodha.com/",
+        "boardUrl":  "https://careers.zerodha.com/"
     },
     {
         "id":  "zepto",
@@ -830,10 +830,10 @@
         "domain":  "fi.money",
         "sector":  "Fintech \u0026 Banking",
         "hq":  "Bengaluru",
-        "ats":  "unverified",
-        "slug":  "",
+        "ats":  "lever",
+        "slug":  "epifi",
         "careersUrl":  "https://fi.money/careers",
-        "boardUrl":  "https://fi.money/careers"
+        "boardUrl":  "https://jobs.lever.co/epifi"
     },
     {
         "id":  "jar",
@@ -841,8 +841,8 @@
         "domain":  "myjar.app",
         "sector":  "Fintech \u0026 Savings",
         "hq":  "Bengaluru",
-        "ats":  "unverified",
-        "slug":  "",
+        "ats":  "jar",
+        "slug":  "jar",
         "careersUrl":  "https://www.myjar.app/careers",
         "boardUrl":  "https://www.myjar.app/careers"
     },
@@ -995,10 +995,10 @@
         "domain":  "moengage.com",
         "sector":  "Martech SaaS",
         "hq":  "Bengaluru",
-        "ats":  "unverified",
-        "slug":  "",
+        "ats":  "kula",
+        "slug":  "moengage",
         "careersUrl":  "https://www.moengage.com/careers/",
-        "boardUrl":  "https://www.moengage.com/careers/"
+        "boardUrl":  "https://careers.kula.ai/moengage"
     },
     {
         "id":  "whatfix",
