@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "lastCheckedAt": "2026-12-18T07:25:52.286702+00:00",
+  "lastCheckedAt": "2026-12-18T09:00:06.960545+00:00",
   "totalCompanies": 100,
-  "availableCompanies": 48,
-  "unavailableCompanies": 52,
-  "totalBengaluruJobs": 696,
+  "availableCompanies": 55,
+  "unavailableCompanies": 45,
+  "totalBengaluruJobs": 833,
   "companies": [
     {
       "id": "razorpay",
@@ -18,7 +18,7 @@
       "boardUrl": "https://job-boards.greenhouse.io/razorpaysoftwareprivatelimited",
       "status": "ok",
       "error": null,
-      "checkedAt": "2026-12-18T07:25:30.547957+00:00",
+      "checkedAt": "2026-12-18T08:59:26.144112+00:00",
       "openCount": 21,
       "jobs": [
         {
@@ -203,7 +203,7 @@
       "boardUrl": "https://boards.greenhouse.io/groww",
       "status": "ok",
       "error": null,
-      "checkedAt": "2026-12-18T07:25:30.922854+00:00",
+      "checkedAt": "2026-12-18T08:59:26.628566+00:00",
       "openCount": 10,
       "jobs": [
         {
@@ -300,7 +300,7 @@
       "boardUrl": "https://careers.kula.ai/cashfree",
       "status": "ok",
       "error": null,
-      "checkedAt": "2026-12-18T07:25:31.201365+00:00",
+      "checkedAt": "2026-12-18T08:59:26.992525+00:00",
       "openCount": 40,
       "jobs": [
         {
@@ -637,7 +637,7 @@
       "boardUrl": "https://careers.kula.ai/slice",
       "status": "ok",
       "error": null,
-      "checkedAt": "2026-12-18T07:25:32.076857+00:00",
+      "checkedAt": "2026-12-18T08:59:28.105983+00:00",
       "openCount": 32,
       "jobs": [
         {
@@ -910,7 +910,7 @@
       "boardUrl": "https://careers.kula.ai/acko",
       "status": "ok",
       "error": null,
-      "checkedAt": "2026-12-18T07:25:33.063443+00:00",
+      "checkedAt": "2026-12-18T08:59:29.362826+00:00",
       "openCount": 19,
       "jobs": [
         {
@@ -1079,8 +1079,8 @@
       "boardUrl": "https://careers.kula.ai/plumhq",
       "status": "ok",
       "error": null,
-      "checkedAt": "2026-12-18T07:25:34.150598+00:00",
-      "openCount": 31,
+      "checkedAt": "2026-12-18T08:59:30.521498+00:00",
+      "openCount": 30,
       "jobs": [
         {
           "id": "14729",
@@ -1089,14 +1089,6 @@
           "location": "Bengaluru, Karnataka, India",
           "url": "https://careers.kula.ai/plumhq/14729-director-senior-director-enterprise-sales",
           "updatedAt": "2025-09-29T20:09:14.000Z"
-        },
-        {
-          "id": "14859",
-          "title": "Customer Success Associate",
-          "department": "Sales",
-          "location": "Bengaluru, Karnataka, India",
-          "url": "https://careers.kula.ai/plumhq/14859-customer-success-associate",
-          "updatedAt": "2025-10-06T05:41:46.000Z"
         },
         {
           "id": "14860",
@@ -1344,7 +1336,7 @@
       "boardUrl": "https://careers.kula.ai/digantara",
       "status": "ok",
       "error": null,
-      "checkedAt": "2026-12-18T07:25:35.009976+00:00",
+      "checkedAt": "2026-12-18T08:59:31.690112+00:00",
       "openCount": 45,
       "jobs": [
         {
@@ -1721,7 +1713,7 @@
       "boardUrl": "https://careers.kula.ai/appsforbharat",
       "status": "ok",
       "error": null,
-      "checkedAt": "2026-12-18T07:25:36.041120+00:00",
+      "checkedAt": "2026-12-18T08:59:32.860983+00:00",
       "openCount": 31,
       "jobs": [
         {
@@ -1986,7 +1978,7 @@
       "boardUrl": "https://careers.kula.ai/clevertap",
       "status": "ok",
       "error": null,
-      "checkedAt": "2026-12-18T07:25:37.000096+00:00",
+      "checkedAt": "2026-12-18T08:59:34.065476+00:00",
       "openCount": 5,
       "jobs": [
         {
@@ -2043,7 +2035,7 @@
       "boardUrl": "https://careers.kula.ai/alaan",
       "status": "ok",
       "error": null,
-      "checkedAt": "2026-12-18T07:25:37.796654+00:00",
+      "checkedAt": "2026-12-18T08:59:35.242349+00:00",
       "openCount": 27,
       "jobs": [
         {
@@ -2276,7 +2268,7 @@
       "boardUrl": "https://careers.kula.ai/rocketlane",
       "status": "ok",
       "error": null,
-      "checkedAt": "2026-12-18T07:25:38.547270+00:00",
+      "checkedAt": "2026-12-18T08:59:36.337238+00:00",
       "openCount": 0,
       "jobs": []
     },
@@ -2292,8 +2284,8 @@
       "boardUrl": "https://jobs.lever.co/hevodata",
       "status": "ok",
       "error": null,
-      "checkedAt": "2026-12-18T07:25:39.432522+00:00",
-      "openCount": 34,
+      "checkedAt": "2026-12-18T08:59:37.390109+00:00",
+      "openCount": 33,
       "jobs": [
         {
           "id": "cfdb183c-e9f4-4877-8b8c-bd7a3b4a7fde",
@@ -2334,14 +2326,6 @@
           "location": "Bangalore, India",
           "url": "https://jobs.lever.co/hevodata/4eccaf98-ba19-42ea-b040-e0976d4dadfe",
           "updatedAt": "2026-11-18T08:50:48.167000+00:00"
-        },
-        {
-          "id": "993a3ed3-3014-432f-b0f4-28d300d58d9a",
-          "title": "Associate Software Development Engineer (SDE) Intern",
-          "department": "Engineering",
-          "location": "Bangalore, India",
-          "url": "https://jobs.lever.co/hevodata/993a3ed3-3014-432f-b0f4-28d300d58d9a",
-          "updatedAt": "2026-09-21T08:05:56.138000+00:00"
         },
         {
           "id": "277fa847-0d99-4565-a0fc-b2e6089f6cc4",
@@ -2581,7 +2565,7 @@
       "boardUrl": "https://jobs.ashbyhq.com/sarvam",
       "status": "ok",
       "error": null,
-      "checkedAt": "2026-12-18T07:25:41.135980+00:00",
+      "checkedAt": "2026-12-18T08:59:39.065801+00:00",
       "openCount": 31,
       "jobs": [
         {
@@ -2846,7 +2830,7 @@
       "boardUrl": "https://boards.greenhouse.io/inmobi",
       "status": "ok",
       "error": null,
-      "checkedAt": "2026-12-18T07:25:41.415466+00:00",
+      "checkedAt": "2026-12-18T08:59:39.385518+00:00",
       "openCount": 29,
       "jobs": [
         {
@@ -3095,7 +3079,7 @@
       "boardUrl": "https://boards.greenhouse.io/glance",
       "status": "ok",
       "error": null,
-      "checkedAt": "2026-12-18T07:25:41.695244+00:00",
+      "checkedAt": "2026-12-18T08:59:39.753546+00:00",
       "openCount": 12,
       "jobs": [
         {
@@ -3208,7 +3192,7 @@
       "boardUrl": "https://jobs.ashbyhq.com/headout",
       "status": "ok",
       "error": null,
-      "checkedAt": "2026-12-18T07:25:41.976853+00:00",
+      "checkedAt": "2026-12-18T08:59:40.084863+00:00",
       "openCount": 6,
       "jobs": [
         {
@@ -3273,7 +3257,7 @@
       "boardUrl": "https://boards.greenhouse.io/commerceiq",
       "status": "ok",
       "error": null,
-      "checkedAt": "2026-12-18T07:25:42.244442+00:00",
+      "checkedAt": "2026-12-18T08:59:40.411705+00:00",
       "openCount": 8,
       "jobs": [
         {
@@ -3354,7 +3338,7 @@
       "boardUrl": "https://boards.greenhouse.io/karya",
       "status": "ok",
       "error": null,
-      "checkedAt": "2026-12-18T07:25:42.535316+00:00",
+      "checkedAt": "2026-12-18T08:59:40.763114+00:00",
       "openCount": 32,
       "jobs": [
         {
@@ -3627,7 +3611,7 @@
       "boardUrl": "https://jobs.ashbyhq.com/bolna",
       "status": "ok",
       "error": null,
-      "checkedAt": "2026-12-18T07:25:42.818499+00:00",
+      "checkedAt": "2026-12-18T08:59:41.143022+00:00",
       "openCount": 10,
       "jobs": [
         {
@@ -3724,7 +3708,7 @@
       "boardUrl": "https://jobs.ashbyhq.com/composio",
       "status": "ok",
       "error": null,
-      "checkedAt": "2026-12-18T07:25:43.085219+00:00",
+      "checkedAt": "2026-12-18T08:59:41.470684+00:00",
       "openCount": 0,
       "jobs": []
     },
@@ -3740,7 +3724,7 @@
       "boardUrl": "https://jobs.ashbyhq.com/aiprise",
       "status": "ok",
       "error": null,
-      "checkedAt": "2026-12-18T07:25:43.354307+00:00",
+      "checkedAt": "2026-12-18T08:59:41.802906+00:00",
       "openCount": 8,
       "jobs": [
         {
@@ -3821,7 +3805,7 @@
       "boardUrl": "https://jobs.ashbyhq.com/smallest",
       "status": "ok",
       "error": null,
-      "checkedAt": "2026-12-18T07:25:43.623343+00:00",
+      "checkedAt": "2026-12-18T08:59:42.142866+00:00",
       "openCount": 2,
       "jobs": [
         {
@@ -3854,7 +3838,7 @@
       "boardUrl": "https://jobs.ashbyhq.com/spotdraft",
       "status": "ok",
       "error": null,
-      "checkedAt": "2026-12-18T07:25:43.888490+00:00",
+      "checkedAt": "2026-12-18T08:59:42.459089+00:00",
       "openCount": 7,
       "jobs": [
         {
@@ -3927,7 +3911,7 @@
       "boardUrl": "https://jobs.ashbyhq.com/bureau",
       "status": "ok",
       "error": null,
-      "checkedAt": "2026-12-18T07:25:44.156345+00:00",
+      "checkedAt": "2026-12-18T08:59:42.815315+00:00",
       "openCount": 14,
       "jobs": [
         {
@@ -4056,7 +4040,7 @@
       "boardUrl": "https://boards.greenhouse.io/observeai",
       "status": "ok",
       "error": null,
-      "checkedAt": "2026-12-18T07:25:44.424771+00:00",
+      "checkedAt": "2026-12-18T08:59:43.159968+00:00",
       "openCount": 3,
       "jobs": [
         {
@@ -4097,7 +4081,7 @@
       "boardUrl": "https://jobs.ashbyhq.com/level-ai",
       "status": "ok",
       "error": null,
-      "checkedAt": "2026-12-18T07:25:44.703171+00:00",
+      "checkedAt": "2026-12-18T08:59:43.512148+00:00",
       "openCount": 4,
       "jobs": [
         {
@@ -4146,7 +4130,7 @@
       "boardUrl": "https://jobs.ashbyhq.com/aspora",
       "status": "ok",
       "error": null,
-      "checkedAt": "2026-12-18T07:25:44.972870+00:00",
+      "checkedAt": "2026-12-18T08:59:43.843110+00:00",
       "openCount": 0,
       "jobs": []
     },
@@ -4162,7 +4146,7 @@
       "boardUrl": "https://job-boards.greenhouse.io/openfx",
       "status": "ok",
       "error": null,
-      "checkedAt": "2026-12-18T07:25:45.244102+00:00",
+      "checkedAt": "2026-12-18T08:59:44.172011+00:00",
       "openCount": 17,
       "jobs": [
         {
@@ -4315,7 +4299,7 @@
       "boardUrl": "https://apply.workable.com/apna/",
       "status": "ok",
       "error": null,
-      "checkedAt": "2026-12-18T07:25:45.522498+00:00",
+      "checkedAt": "2026-12-18T08:59:44.507565+00:00",
       "openCount": 46,
       "jobs": [
         {
@@ -4700,7 +4684,7 @@
       "boardUrl": "https://transak-inc.breezy.hr/",
       "status": "ok",
       "error": null,
-      "checkedAt": "2026-12-18T07:25:46.832741+00:00",
+      "checkedAt": "2026-12-18T08:59:45.890277+00:00",
       "openCount": 1,
       "jobs": [
         {
@@ -4725,7 +4709,7 @@
       "boardUrl": "https://boards.greenhouse.io/zinnov",
       "status": "ok",
       "error": null,
-      "checkedAt": "2026-12-18T07:25:47.210827+00:00",
+      "checkedAt": "2026-12-18T08:59:46.363221+00:00",
       "openCount": 12,
       "jobs": [
         {
@@ -4838,7 +4822,7 @@
       "boardUrl": "https://boards.greenhouse.io/meltplan",
       "status": "ok",
       "error": null,
-      "checkedAt": "2026-12-18T07:25:47.500198+00:00",
+      "checkedAt": "2026-12-18T08:59:46.701472+00:00",
       "openCount": 2,
       "jobs": [
         {
@@ -4871,7 +4855,7 @@
       "boardUrl": "https://job-boards.greenhouse.io/superapp",
       "status": "ok",
       "error": null,
-      "checkedAt": "2026-12-18T07:25:47.789280+00:00",
+      "checkedAt": "2026-12-18T08:59:47.057266+00:00",
       "openCount": 4,
       "jobs": [
         {
@@ -4920,7 +4904,7 @@
       "boardUrl": "https://jobs.ashbyhq.com/Cardboard",
       "status": "ok",
       "error": null,
-      "checkedAt": "2026-12-18T07:25:48.069938+00:00",
+      "checkedAt": "2026-12-18T08:59:47.444036+00:00",
       "openCount": 7,
       "jobs": [
         {
@@ -4993,7 +4977,7 @@
       "boardUrl": "https://jobs.ashbyhq.com/Avoca",
       "status": "ok",
       "error": null,
-      "checkedAt": "2026-12-18T07:25:48.363763+00:00",
+      "checkedAt": "2026-12-18T08:59:47.837549+00:00",
       "openCount": 1,
       "jobs": [
         {
@@ -5018,7 +5002,7 @@
       "boardUrl": "https://jobs.ashbyhq.com/supa",
       "status": "ok",
       "error": null,
-      "checkedAt": "2026-12-18T07:25:48.674142+00:00",
+      "checkedAt": "2026-12-18T08:59:48.203834+00:00",
       "openCount": 2,
       "jobs": [
         {
@@ -5051,7 +5035,7 @@
       "boardUrl": "https://boards.greenhouse.io/instawork",
       "status": "ok",
       "error": null,
-      "checkedAt": "2026-12-18T07:25:48.941071+00:00",
+      "checkedAt": "2026-12-18T08:59:48.532803+00:00",
       "openCount": 41,
       "jobs": [
         {
@@ -5396,7 +5380,7 @@
       "boardUrl": "https://jobs.ashbyhq.com/coderabbit",
       "status": "ok",
       "error": null,
-      "checkedAt": "2026-12-18T07:25:49.220943+00:00",
+      "checkedAt": "2026-12-18T08:59:48.876961+00:00",
       "openCount": 4,
       "jobs": [
         {
@@ -5445,7 +5429,7 @@
       "boardUrl": "https://jobs.ashbyhq.com/granica",
       "status": "ok",
       "error": null,
-      "checkedAt": "2026-12-18T07:25:49.497136+00:00",
+      "checkedAt": "2026-12-18T08:59:49.229788+00:00",
       "openCount": 1,
       "jobs": [
         {
@@ -5470,7 +5454,7 @@
       "boardUrl": "https://jobs.ashbyhq.com/abundant",
       "status": "ok",
       "error": null,
-      "checkedAt": "2026-12-18T07:25:49.770549+00:00",
+      "checkedAt": "2026-12-18T08:59:49.573637+00:00",
       "openCount": 1,
       "jobs": [
         {
@@ -5495,7 +5479,7 @@
       "boardUrl": "https://jobs.ashbyhq.com/genera",
       "status": "ok",
       "error": null,
-      "checkedAt": "2026-12-18T07:25:50.040341+00:00",
+      "checkedAt": "2026-12-18T08:59:49.892103+00:00",
       "openCount": 1,
       "jobs": [
         {
@@ -5520,7 +5504,7 @@
       "boardUrl": "https://jobs.ashbyhq.com/atlan",
       "status": "ok",
       "error": null,
-      "checkedAt": "2026-12-18T07:25:50.308498+00:00",
+      "checkedAt": "2026-12-18T08:59:50.214729+00:00",
       "openCount": 0,
       "jobs": []
     },
@@ -5536,7 +5520,7 @@
       "boardUrl": "https://boards.greenhouse.io/highradius",
       "status": "ok",
       "error": null,
-      "checkedAt": "2026-12-18T07:25:50.585062+00:00",
+      "checkedAt": "2026-12-18T08:59:50.516219+00:00",
       "openCount": 0,
       "jobs": []
     },
@@ -5552,7 +5536,7 @@
       "boardUrl": "https://boards.greenhouse.io/mixpanel",
       "status": "ok",
       "error": null,
-      "checkedAt": "2026-12-18T07:25:50.867180+00:00",
+      "checkedAt": "2026-12-18T08:59:50.870518+00:00",
       "openCount": 4,
       "jobs": [
         {
@@ -5601,7 +5585,7 @@
       "boardUrl": "https://boards.greenhouse.io/stripe",
       "status": "ok",
       "error": null,
-      "checkedAt": "2026-12-18T07:25:51.146901+00:00",
+      "checkedAt": "2026-12-18T08:59:51.213915+00:00",
       "openCount": 48,
       "jobs": [
         {
@@ -6002,7 +5986,7 @@
       "boardUrl": "https://boards.greenhouse.io/6sense",
       "status": "ok",
       "error": null,
-      "checkedAt": "2026-12-18T07:25:51.436363+00:00",
+      "checkedAt": "2026-12-18T08:59:51.617201+00:00",
       "openCount": 8,
       "jobs": [
         {
@@ -6083,7 +6067,7 @@
       "boardUrl": "https://job-boards.greenhouse.io/project44",
       "status": "ok",
       "error": null,
-      "checkedAt": "2026-12-18T07:25:51.717881+00:00",
+      "checkedAt": "2026-12-18T08:59:51.965850+00:00",
       "openCount": 4,
       "jobs": [
         {
@@ -6132,7 +6116,7 @@
       "boardUrl": "https://boards.greenhouse.io/rubrik",
       "status": "ok",
       "error": null,
-      "checkedAt": "2026-12-18T07:25:51.998026+00:00",
+      "checkedAt": "2026-12-18T08:59:52.309118+00:00",
       "openCount": 31,
       "jobs": [
         {
@@ -6200,22 +6184,6 @@
           "updatedAt": "2026-12-14T11:24:41-05:00"
         },
         {
-          "id": "8273724",
-          "title": "Senior AI Engineer - Enterprise Agentic Systems",
-          "department": "Engineering",
-          "location": "Bangalore",
-          "url": "https://www.rubrik.com/company/careers/departments/job.8273724?gh_jid=8273724",
-          "updatedAt": "2026-12-14T11:24:40-05:00"
-        },
-        {
-          "id": "8318071",
-          "title": "Senior AI Engineer - Enterprise Agentic Systems",
-          "department": "Engineering",
-          "location": "Bengaluru, India",
-          "url": "https://www.rubrik.com/company/careers/departments/job.8318071?gh_jid=8318071",
-          "updatedAt": "2026-12-14T11:24:41-05:00"
-        },
-        {
           "id": "8358790",
           "title": "Senior AI Engineer - Enterprise Agentic Systems",
           "department": "Engineering",
@@ -6232,11 +6200,35 @@
           "updatedAt": "2026-12-14T11:24:40-05:00"
         },
         {
+          "id": "8318044",
+          "title": "Senior AI Engineer - Enterprise Agentic Systems",
+          "department": "Engineering",
+          "location": "Bengaluru, India",
+          "url": "https://www.rubrik.com/company/careers/departments/job.8318044?gh_jid=8318044",
+          "updatedAt": "2026-12-14T11:24:41-05:00"
+        },
+        {
+          "id": "8318071",
+          "title": "Senior AI Engineer - Enterprise Agentic Systems",
+          "department": "Engineering",
+          "location": "Bengaluru, India",
+          "url": "https://www.rubrik.com/company/careers/departments/job.8318071?gh_jid=8318071",
+          "updatedAt": "2026-12-14T11:24:41-05:00"
+        },
+        {
           "id": "8273808",
           "title": "Senior AI Engineer - Enterprise Agentic Systems",
           "department": "Engineering",
           "location": "Bangalore, India",
           "url": "https://www.rubrik.com/company/careers/departments/job.8273808?gh_jid=8273808",
+          "updatedAt": "2026-12-14T11:24:40-05:00"
+        },
+        {
+          "id": "8273724",
+          "title": "Senior AI Engineer - Enterprise Agentic Systems",
+          "department": "Engineering",
+          "location": "Bangalore",
+          "url": "https://www.rubrik.com/company/careers/departments/job.8273724?gh_jid=8273724",
           "updatedAt": "2026-12-14T11:24:40-05:00"
         },
         {
@@ -6246,14 +6238,6 @@
           "location": "Bangalore",
           "url": "https://www.rubrik.com/company/careers/departments/job.8273717?gh_jid=8273717",
           "updatedAt": "2026-12-14T11:24:40-05:00"
-        },
-        {
-          "id": "8318044",
-          "title": "Senior AI Engineer - Enterprise Agentic Systems",
-          "department": "Engineering",
-          "location": "Bengaluru, India",
-          "url": "https://www.rubrik.com/company/careers/departments/job.8318044?gh_jid=8318044",
-          "updatedAt": "2026-12-14T11:24:41-05:00"
         },
         {
           "id": "8239039",
@@ -6391,15 +6375,104 @@
       "domain": "100ms.live",
       "sector": "SaaS & DevTools",
       "hq": "Bengaluru",
-      "ats": "unverified",
-      "slug": "",
-      "careersUrl": "https://www.100ms.live/careers",
-      "boardUrl": "https://www.100ms.live/careers",
-      "status": "unavailable",
-      "error": "No open public ATS API verified for automated checks; visit official careers page directly.",
-      "checkedAt": "2026-12-18T07:25:52.286412+00:00",
-      "openCount": 0,
-      "jobs": []
+      "ats": "lever",
+      "slug": "100ms",
+      "careersUrl": "https://jobs.lever.co/100ms",
+      "boardUrl": "https://jobs.lever.co/100ms",
+      "status": "ok",
+      "error": null,
+      "checkedAt": "2026-12-18T08:59:52.670442+00:00",
+      "openCount": 11,
+      "jobs": [
+        {
+          "id": "4c9f19c7-4432-4394-ba93-167319c68adc",
+          "title": "AI Engineer – AI Agents (Healthcare)",
+          "department": "Engineering",
+          "location": "Bengaluru",
+          "url": "https://jobs.lever.co/100ms/4c9f19c7-4432-4394-ba93-167319c68adc",
+          "updatedAt": "2025-11-20T18:09:18.323000+00:00"
+        },
+        {
+          "id": "ef1f7d87-596c-46bc-9655-2e994802e782",
+          "title": "Benefit Verification Specialist - AI Agents (Healthcare)",
+          "department": "Other",
+          "location": "Bengaluru",
+          "url": "https://jobs.lever.co/100ms/ef1f7d87-596c-46bc-9655-2e994802e782",
+          "updatedAt": "2025-08-28T17:24:47.949000+00:00"
+        },
+        {
+          "id": "5245ba68-32a6-4132-a305-729eb0e7c819",
+          "title": "HR & Talent Partner",
+          "department": "HR",
+          "location": "Bengaluru",
+          "url": "https://jobs.lever.co/100ms/5245ba68-32a6-4132-a305-729eb0e7c819",
+          "updatedAt": "2026-11-16T22:00:30.051000+00:00"
+        },
+        {
+          "id": "534b7540-6f7a-4e54-9915-fdb88a53d7a1",
+          "title": "HR Lead – India",
+          "department": "HR",
+          "location": "Bengaluru",
+          "url": "https://jobs.lever.co/100ms/534b7540-6f7a-4e54-9915-fdb88a53d7a1",
+          "updatedAt": "2026-11-04T21:15:39.321000+00:00"
+        },
+        {
+          "id": "5216062f-ac7e-4e45-bccf-071cef0626c2",
+          "title": "Prior Authorization SME/Program Owner - US Healthcare",
+          "department": "Other",
+          "location": "Bengaluru",
+          "url": "https://jobs.lever.co/100ms/5216062f-ac7e-4e45-bccf-071cef0626c2",
+          "updatedAt": "2026-12-15T12:34:03.244000+00:00"
+        },
+        {
+          "id": "72671e86-fb7a-4b6a-9100-0c0d44b70a0c",
+          "title": "Product Engineer – Live Video(100ms.live)",
+          "department": "Engineering",
+          "location": "Bengaluru",
+          "url": "https://jobs.lever.co/100ms/72671e86-fb7a-4b6a-9100-0c0d44b70a0c",
+          "updatedAt": "2026-12-07T04:54:37.727000+00:00"
+        },
+        {
+          "id": "03b1718b-a597-46f5-8178-d555f259b6bd",
+          "title": "Product Manager - AI Agents (Healthcare)",
+          "department": "Product",
+          "location": "Bengaluru",
+          "url": "https://jobs.lever.co/100ms/03b1718b-a597-46f5-8178-d555f259b6bd",
+          "updatedAt": "2025-09-17T07:35:35.918000+00:00"
+        },
+        {
+          "id": "97578a15-8f09-4dc1-af39-75a05a164e2d",
+          "title": "Sales Development Representative - US Healthcare (India, US Hours)",
+          "department": "Sales",
+          "location": "Bengaluru",
+          "url": "https://jobs.lever.co/100ms/97578a15-8f09-4dc1-af39-75a05a164e2d",
+          "updatedAt": "2026-09-22T16:58:47.080000+00:00"
+        },
+        {
+          "id": "ead8e630-35ce-4aae-b535-76a07a989bf1",
+          "title": "Senior Application Security Engineer - AI Agents (Healthcare)",
+          "department": "Engineering",
+          "location": "Bengaluru",
+          "url": "https://jobs.lever.co/100ms/ead8e630-35ce-4aae-b535-76a07a989bf1",
+          "updatedAt": "2025-12-15T05:10:57.495000+00:00"
+        },
+        {
+          "id": "c6a9c8b8-ae0f-447c-a44b-eb95d09de3a9",
+          "title": "Senior Product Engineer - AI Agents (Healthcare)",
+          "department": "Engineering",
+          "location": "Bengaluru",
+          "url": "https://jobs.lever.co/100ms/c6a9c8b8-ae0f-447c-a44b-eb95d09de3a9",
+          "updatedAt": "2025-08-27T06:49:56.176000+00:00"
+        },
+        {
+          "id": "2548ba0b-7690-4c7d-aad7-86bd1501fefd",
+          "title": "Software Engineer Architect – AI Agents (Healthcare)",
+          "department": "Engineering",
+          "location": "Bengaluru",
+          "url": "https://jobs.lever.co/100ms/2548ba0b-7690-4c7d-aad7-86bd1501fefd",
+          "updatedAt": "2026-08-21T13:01:00.936000+00:00"
+        }
+      ]
     },
     {
       "id": "agnikul",
@@ -6413,7 +6486,7 @@
       "boardUrl": "https://agnikul.in/#/careers",
       "status": "unavailable",
       "error": "No open public ATS API verified for automated checks; visit official careers page directly.",
-      "checkedAt": "2026-12-18T07:25:52.286467+00:00",
+      "checkedAt": "2026-12-18T08:59:59.467846+00:00",
       "openCount": 0,
       "jobs": []
     },
@@ -6429,7 +6502,7 @@
       "boardUrl": "https://www.appsmith.com/careers",
       "status": "unavailable",
       "error": "No open public ATS API verified for automated checks; visit official careers page directly.",
-      "checkedAt": "2026-12-18T07:25:52.286473+00:00",
+      "checkedAt": "2026-12-18T08:59:59.467903+00:00",
       "openCount": 0,
       "jobs": []
     },
@@ -6445,7 +6518,7 @@
       "boardUrl": "https://www.atherenergy.com/careers",
       "status": "unavailable",
       "error": "No open public ATS API verified for automated checks; visit official careers page directly.",
-      "checkedAt": "2026-12-18T07:25:52.286476+00:00",
+      "checkedAt": "2026-12-18T08:59:59.467909+00:00",
       "openCount": 0,
       "jobs": []
     },
@@ -6461,7 +6534,7 @@
       "boardUrl": "https://careers.cred.club/",
       "status": "unavailable",
       "error": "No open public ATS API verified for automated checks; visit official careers page directly.",
-      "checkedAt": "2026-12-18T07:25:52.286481+00:00",
+      "checkedAt": "2026-12-18T08:59:59.467912+00:00",
       "openCount": 0,
       "jobs": []
     },
@@ -6471,15 +6544,288 @@
       "domain": "swiggy.com",
       "sector": "Consumer & Delivery",
       "hq": "Bengaluru",
-      "ats": "unverified",
-      "slug": "",
-      "careersUrl": "https://careers.swiggy.com/",
-      "boardUrl": "https://careers.swiggy.com/",
-      "status": "unavailable",
-      "error": "No open public ATS API verified for automated checks; visit official careers page directly.",
-      "checkedAt": "2026-12-18T07:25:52.286485+00:00",
-      "openCount": 0,
-      "jobs": []
+      "ats": "swiggy",
+      "slug": "swiggy",
+      "careersUrl": "https://careers.swiggy.in/explore-jobs",
+      "boardUrl": "https://careers.swiggy.in/explore-jobs",
+      "status": "ok",
+      "error": null,
+      "checkedAt": "2026-12-18T08:59:59.467916+00:00",
+      "openCount": 34,
+      "jobs": [
+        {
+          "id": "6000000001654855-visa-expert-crew-captain-",
+          "title": "Visa Expert - CREW Captain",
+          "department": "Other",
+          "location": "Bengaluru, India",
+          "url": "https://jobs.smartrecruiters.com/SWIGGY/6000000001654855-visa-expert-crew-captain-?trid=d86cb472-0d87-4b8a-83bb-0c0ef90b26f4",
+          "updatedAt": "2026-12-16T07:22:18.246000+00:00"
+        },
+        {
+          "id": "6000000001654601-sr-software-development-engineer-in-test-",
+          "title": "Sr. Software Development Engineer in Test",
+          "department": "Engineering",
+          "location": "Bengaluru, India",
+          "url": "https://jobs.smartrecruiters.com/SWIGGY/6000000001654601-sr-software-development-engineer-in-test-?trid=d86cb472-0d87-4b8a-83bb-0c0ef90b26f4",
+          "updatedAt": "2026-12-16T05:59:48.462000+00:00"
+        },
+        {
+          "id": "6000000001654486-captain-2",
+          "title": "Captain 2",
+          "department": "Other",
+          "location": "Bengaluru, India",
+          "url": "https://jobs.smartrecruiters.com/SWIGGY/6000000001654486-captain-2?trid=d86cb472-0d87-4b8a-83bb-0c0ef90b26f4",
+          "updatedAt": "2026-12-16T05:40:57.955000+00:00"
+        },
+        {
+          "id": "6000000001652007-assistant-manager-cx-ops",
+          "title": "Assistant Manager- CX & Ops",
+          "department": "Operations",
+          "location": "Bengaluru, India",
+          "url": "https://jobs.smartrecruiters.com/SWIGGY/6000000001652007-assistant-manager-cx-ops?trid=d86cb472-0d87-4b8a-83bb-0c0ef90b26f4",
+          "updatedAt": "2026-12-15T12:33:29.593000+00:00"
+        },
+        {
+          "id": "6000000001651961-growth-manager-1",
+          "title": "Growth Manager 1",
+          "department": "Marketing",
+          "location": "Bengaluru, India",
+          "url": "https://jobs.smartrecruiters.com/SWIGGY/6000000001651961-growth-manager-1?trid=d86cb472-0d87-4b8a-83bb-0c0ef90b26f4",
+          "updatedAt": "2026-12-15T12:06:02.192000+00:00"
+        },
+        {
+          "id": "6000000001651882-legal-analyst-",
+          "title": "Legal Analyst",
+          "department": "Legal",
+          "location": "Bengaluru, India",
+          "url": "https://jobs.smartrecruiters.com/SWIGGY/6000000001651882-legal-analyst-?trid=d86cb472-0d87-4b8a-83bb-0c0ef90b26f4",
+          "updatedAt": "2026-12-15T11:09:27.355000+00:00"
+        },
+        {
+          "id": "6000000001651839-senior-executive-growth-marketing-analytics",
+          "title": "Senior Executive – Growth Marketing Analytics",
+          "department": "Marketing",
+          "location": "Bengaluru, India",
+          "url": "https://jobs.smartrecruiters.com/SWIGGY/6000000001651839-senior-executive-growth-marketing-analytics?trid=d86cb472-0d87-4b8a-83bb-0c0ef90b26f4",
+          "updatedAt": "2026-12-15T10:45:17.951000+00:00"
+        },
+        {
+          "id": "6000000001651776-captain-2",
+          "title": "Captain 2",
+          "department": "Other",
+          "location": "Bengaluru, India",
+          "url": "https://jobs.smartrecruiters.com/SWIGGY/6000000001651776-captain-2?trid=d86cb472-0d87-4b8a-83bb-0c0ef90b26f4",
+          "updatedAt": "2026-12-15T09:40:20.043000+00:00"
+        },
+        {
+          "id": "6000000001651676-product-manager-ii",
+          "title": "Product Manager II",
+          "department": "Product",
+          "location": "Bengaluru, India",
+          "url": "https://jobs.smartrecruiters.com/SWIGGY/6000000001651676-product-manager-ii?trid=d86cb472-0d87-4b8a-83bb-0c0ef90b26f4",
+          "updatedAt": "2026-12-15T06:50:07.691000+00:00"
+        },
+        {
+          "id": "6000000001651630-principal-product-manager",
+          "title": "Principal Product Manager",
+          "department": "Product",
+          "location": "Bengaluru, India",
+          "url": "https://jobs.smartrecruiters.com/SWIGGY/6000000001651630-principal-product-manager?trid=d86cb472-0d87-4b8a-83bb-0c0ef90b26f4",
+          "updatedAt": "2026-12-15T06:47:01.695000+00:00"
+        },
+        {
+          "id": "6000000001649044-visa-expert-crew-captain",
+          "title": "Visa Expert - CREW Captain",
+          "department": "Other",
+          "location": "Bengaluru, India",
+          "url": "https://jobs.smartrecruiters.com/SWIGGY/6000000001649044-visa-expert-crew-captain?trid=d86cb472-0d87-4b8a-83bb-0c0ef90b26f4",
+          "updatedAt": "2026-12-14T09:44:37.083000+00:00"
+        },
+        {
+          "id": "6000000001646036-engineering-manager-data-platform-",
+          "title": "Engineering Manager (Data Platform)",
+          "department": "Engineering",
+          "location": "Bengaluru, India",
+          "url": "https://jobs.smartrecruiters.com/SWIGGY/6000000001646036-engineering-manager-data-platform-?trid=d86cb472-0d87-4b8a-83bb-0c0ef90b26f4",
+          "updatedAt": "2026-12-11T11:08:45.645000+00:00"
+        },
+        {
+          "id": "6000000001646031-senior-growth-manager-1",
+          "title": "Senior Growth Manager 1",
+          "department": "Marketing",
+          "location": "Bengaluru, India",
+          "url": "https://jobs.smartrecruiters.com/SWIGGY/6000000001646031-senior-growth-manager-1?trid=d86cb472-0d87-4b8a-83bb-0c0ef90b26f4",
+          "updatedAt": "2026-12-11T10:58:55.040000+00:00"
+        },
+        {
+          "id": "6000000001645225-manager-business-advisory-assurance",
+          "title": "Manager – Business Advisory & Assurance",
+          "department": "Other",
+          "location": "Bengaluru, India",
+          "url": "https://jobs.smartrecruiters.com/SWIGGY/6000000001645225-manager-business-advisory-assurance?trid=d86cb472-0d87-4b8a-83bb-0c0ef90b26f4",
+          "updatedAt": "2026-12-11T05:23:33.433000+00:00"
+        },
+        {
+          "id": "6000000001643047-key-account-manager-",
+          "title": "Key Account Manager",
+          "department": "Sales",
+          "location": "Bengaluru, India",
+          "url": "https://jobs.smartrecruiters.com/SWIGGY/6000000001643047-key-account-manager-?trid=d86cb472-0d87-4b8a-83bb-0c0ef90b26f4",
+          "updatedAt": "2026-12-10T14:27:23.644000+00:00"
+        },
+        {
+          "id": "6000000001643041-key-account-manager-",
+          "title": "Key Account Manager",
+          "department": "Sales",
+          "location": "Bengaluru, India",
+          "url": "https://jobs.smartrecruiters.com/SWIGGY/6000000001643041-key-account-manager-?trid=d86cb472-0d87-4b8a-83bb-0c0ef90b26f4",
+          "updatedAt": "2026-12-10T14:25:41.638000+00:00"
+        },
+        {
+          "id": "6000000001642853-manager-performance-marketing",
+          "title": "Manager - Performance Marketing",
+          "department": "Marketing",
+          "location": "Bengaluru, India",
+          "url": "https://jobs.smartrecruiters.com/SWIGGY/6000000001642853-manager-performance-marketing?trid=d86cb472-0d87-4b8a-83bb-0c0ef90b26f4",
+          "updatedAt": "2026-12-10T10:40:33.708000+00:00"
+        },
+        {
+          "id": "6000000001642830-manager-martech",
+          "title": "Manager - MarTech",
+          "department": "Other",
+          "location": "Bengaluru, India",
+          "url": "https://jobs.smartrecruiters.com/SWIGGY/6000000001642830-manager-martech?trid=d86cb472-0d87-4b8a-83bb-0c0ef90b26f4",
+          "updatedAt": "2026-12-10T10:37:39.935000+00:00"
+        },
+        {
+          "id": "6000000001616148-content-lead",
+          "title": "Content Lead",
+          "department": "Marketing",
+          "location": "Bengaluru, India",
+          "url": "https://jobs.smartrecruiters.com/SWIGGY/6000000001616148-content-lead?trid=d86cb472-0d87-4b8a-83bb-0c0ef90b26f4",
+          "updatedAt": "2026-11-30T15:07:55.144000+00:00"
+        },
+        {
+          "id": "6000000001616125-content-executive-",
+          "title": "Content Executive",
+          "department": "Marketing",
+          "location": "Bengaluru, India",
+          "url": "https://jobs.smartrecruiters.com/SWIGGY/6000000001616125-content-executive-?trid=d86cb472-0d87-4b8a-83bb-0c0ef90b26f4",
+          "updatedAt": "2026-11-30T14:59:39.823000+00:00"
+        },
+        {
+          "id": "6000000001607095-manager-ad-sales",
+          "title": "Manager - Ad Sales",
+          "department": "Sales",
+          "location": "Bengaluru, India",
+          "url": "https://jobs.smartrecruiters.com/SWIGGY/6000000001607095-manager-ad-sales?trid=d86cb472-0d87-4b8a-83bb-0c0ef90b26f4",
+          "updatedAt": "2026-11-25T12:24:45.184000+00:00"
+        },
+        {
+          "id": "6000000001587741-assistant-manager-cx-ops",
+          "title": "Assistant Manager - CX & Ops",
+          "department": "Operations",
+          "location": "Bengaluru, India",
+          "url": "https://jobs.smartrecruiters.com/SWIGGY/6000000001587741-assistant-manager-cx-ops?trid=d86cb472-0d87-4b8a-83bb-0c0ef90b26f4",
+          "updatedAt": "2026-11-18T04:26:37.763000+00:00"
+        },
+        {
+          "id": "6000000001548673-manager-sales-ops-finance",
+          "title": "Manager- Sales & Ops - Finance",
+          "department": "Finance",
+          "location": "Bengaluru, India",
+          "url": "https://jobs.smartrecruiters.com/SWIGGY/6000000001548673-manager-sales-ops-finance?trid=d86cb472-0d87-4b8a-83bb-0c0ef90b26f4",
+          "updatedAt": "2026-11-04T06:11:16.128000+00:00"
+        },
+        {
+          "id": "6000000001545464-tele-sales",
+          "title": "Tele - Sales",
+          "department": "Sales",
+          "location": "Bengaluru, India",
+          "url": "https://jobs.smartrecruiters.com/SWIGGY/6000000001545464-tele-sales?trid=d86cb472-0d87-4b8a-83bb-0c0ef90b26f4",
+          "updatedAt": "2026-11-03T18:03:05.034000+00:00"
+        },
+        {
+          "id": "6000000001545458-tele-sales",
+          "title": "Tele - Sales",
+          "department": "Sales",
+          "location": "Bengaluru, India",
+          "url": "https://jobs.smartrecruiters.com/SWIGGY/6000000001545458-tele-sales?trid=d86cb472-0d87-4b8a-83bb-0c0ef90b26f4",
+          "updatedAt": "2026-11-03T18:02:04.574000+00:00"
+        },
+        {
+          "id": "6000000001537360-sales-manager",
+          "title": "Sales Manager",
+          "department": "Sales",
+          "location": "Bengaluru, India",
+          "url": "https://jobs.smartrecruiters.com/SWIGGY/6000000001537360-sales-manager?trid=d86cb472-0d87-4b8a-83bb-0c0ef90b26f4",
+          "updatedAt": "2026-10-30T04:57:33.561000+00:00"
+        },
+        {
+          "id": "6000000001500609-captain-2",
+          "title": "Captain 2",
+          "department": "Other",
+          "location": "Bengaluru, India",
+          "url": "https://jobs.smartrecruiters.com/SWIGGY/6000000001500609-captain-2?trid=d86cb472-0d87-4b8a-83bb-0c0ef90b26f4",
+          "updatedAt": "2026-10-19T05:49:32.593000+00:00"
+        },
+        {
+          "id": "6000000001479780-senior-manager-demand-planning",
+          "title": "Senior Manager - Demand Planning",
+          "department": "Other",
+          "location": "Bengaluru, India",
+          "url": "https://jobs.smartrecruiters.com/SWIGGY/6000000001479780-senior-manager-demand-planning?trid=d86cb472-0d87-4b8a-83bb-0c0ef90b26f4",
+          "updatedAt": "2026-10-12T11:06:34.836000+00:00"
+        },
+        {
+          "id": "6000000001479720-manager-warehouse-",
+          "title": "Manager - Warehouse",
+          "department": "Operations",
+          "location": "Bengaluru, India",
+          "url": "https://jobs.smartrecruiters.com/SWIGGY/6000000001479720-manager-warehouse-?trid=d86cb472-0d87-4b8a-83bb-0c0ef90b26f4",
+          "updatedAt": "2026-10-12T09:38:22.918000+00:00"
+        },
+        {
+          "id": "6000000001462083-test-employee-executive",
+          "title": "Test Employee - Executive",
+          "department": "Other",
+          "location": "Bengaluru, India",
+          "url": "https://jobs.smartrecruiters.com/SWIGGY/6000000001462083-test-employee-executive?trid=d86cb472-0d87-4b8a-83bb-0c0ef90b26f4",
+          "updatedAt": "2026-10-05T10:45:54.091000+00:00"
+        },
+        {
+          "id": "6000000001439114-operation-manager",
+          "title": "Operation Manager",
+          "department": "Other",
+          "location": "Bengaluru, India",
+          "url": "https://jobs.smartrecruiters.com/SWIGGY/6000000001439114-operation-manager?trid=d86cb472-0d87-4b8a-83bb-0c0ef90b26f4",
+          "updatedAt": "2026-09-26T07:09:26.225000+00:00"
+        },
+        {
+          "id": "6000000001412953-manager-t-s",
+          "title": "Manager- T&S",
+          "department": "Other",
+          "location": "Bengaluru, India",
+          "url": "https://jobs.smartrecruiters.com/SWIGGY/6000000001412953-manager-t-s?trid=d86cb472-0d87-4b8a-83bb-0c0ef90b26f4",
+          "updatedAt": "2026-09-16T05:53:56.251000+00:00"
+        },
+        {
+          "id": "6000000001326432-captain-2",
+          "title": "Captain 2",
+          "department": "Other",
+          "location": "Bengaluru, India",
+          "url": "https://jobs.smartrecruiters.com/SWIGGY/6000000001326432-captain-2?trid=d86cb472-0d87-4b8a-83bb-0c0ef90b26f4",
+          "updatedAt": "2026-08-18T12:19:31.750000+00:00"
+        },
+        {
+          "id": "6000000001325940-senior-manager-category",
+          "title": "Senior Manager- Category",
+          "department": "Other",
+          "location": "Bengaluru, India",
+          "url": "https://jobs.smartrecruiters.com/SWIGGY/6000000001325940-senior-manager-category?trid=d86cb472-0d87-4b8a-83bb-0c0ef90b26f4",
+          "updatedAt": "2026-08-18T10:59:17.223000+00:00"
+        }
+      ]
     },
     {
       "id": "phonepe",
@@ -6493,7 +6839,7 @@
       "boardUrl": "https://www.phonepe.com/careers/",
       "status": "unavailable",
       "error": "No open public ATS API verified for automated checks; visit official careers page directly.",
-      "checkedAt": "2026-12-18T07:25:52.286489+00:00",
+      "checkedAt": "2026-12-18T09:00:00.840200+00:00",
       "openCount": 0,
       "jobs": []
     },
@@ -6503,15 +6849,504 @@
       "domain": "meesho.com",
       "sector": "E-Commerce",
       "hq": "Bengaluru",
-      "ats": "unverified",
-      "slug": "",
+      "ats": "lever",
+      "slug": "meesho",
       "careersUrl": "https://www.meesho.io/jobs",
-      "boardUrl": "https://www.meesho.io/jobs",
-      "status": "unavailable",
-      "error": "No open public ATS API verified for automated checks; visit official careers page directly.",
-      "checkedAt": "2026-12-18T07:25:52.286494+00:00",
-      "openCount": 0,
-      "jobs": []
+      "boardUrl": "https://jobs.lever.co/meesho",
+      "status": "ok",
+      "error": null,
+      "checkedAt": "2026-12-18T09:00:00.840256+00:00",
+      "openCount": 61,
+      "jobs": [
+        {
+          "id": "7d9af9b5-c1c7-48ec-bbb5-9b25e49f6596",
+          "title": "AM/ Manager - Risk & Decision Science",
+          "department": "Operations",
+          "location": "Bangalore, Karnataka",
+          "url": "https://jobs.lever.co/meesho/7d9af9b5-c1c7-48ec-bbb5-9b25e49f6596",
+          "updatedAt": "2025-09-15T06:02:29.833000+00:00"
+        },
+        {
+          "id": "1969c4c1-fbcc-455a-850b-092d1d83eb2b",
+          "title": "AM/M - Risk Analytics - User Lending",
+          "department": "Operations",
+          "location": "Bangalore, Karnataka",
+          "url": "https://jobs.lever.co/meesho/1969c4c1-fbcc-455a-850b-092d1d83eb2b",
+          "updatedAt": "2026-09-25T06:37:59.209000+00:00"
+        },
+        {
+          "id": "22c4a7a0-43be-439e-9473-2f8074b3e8d5",
+          "title": "Assistant Manager - Business Finance | CA pass -out 2026",
+          "department": "FP&A",
+          "location": "Bangalore, Karnataka",
+          "url": "https://jobs.lever.co/meesho/22c4a7a0-43be-439e-9473-2f8074b3e8d5",
+          "updatedAt": "2026-05-21T13:58:00.579000+00:00"
+        },
+        {
+          "id": "50cc1796-0481-4067-a569-239298e67907",
+          "title": "Assistant Manager - Control Tower",
+          "department": "Other",
+          "location": "Bangalore, Karnataka",
+          "url": "https://jobs.lever.co/meesho/50cc1796-0481-4067-a569-239298e67907",
+          "updatedAt": "2026-12-12T06:57:28.365000+00:00"
+        },
+        {
+          "id": "3ee032da-ddff-4eb3-8bf6-14818b935920",
+          "title": "Assistant Manager HR : HRBP",
+          "department": "HR",
+          "location": "Bangalore, Karnataka",
+          "url": "https://jobs.lever.co/meesho/3ee032da-ddff-4eb3-8bf6-14818b935920",
+          "updatedAt": "2026-11-12T07:05:33.661000+00:00"
+        },
+        {
+          "id": "651ffa7c-cbef-4822-b4f8-68e403b5ac2a",
+          "title": "Assistant Program Manager - Catalog (Kirana Club)",
+          "department": "Operations",
+          "location": "Bangalore, Karnataka",
+          "url": "https://jobs.lever.co/meesho/651ffa7c-cbef-4822-b4f8-68e403b5ac2a",
+          "updatedAt": "2026-11-18T14:27:24.734000+00:00"
+        },
+        {
+          "id": "2d525344-3e5b-4a47-9af1-7629f0ffd34a",
+          "title": "Assistant Program Manager - Community (Kirana Club)",
+          "department": "Marketing",
+          "location": "Bangalore, Karnataka",
+          "url": "https://jobs.lever.co/meesho/2d525344-3e5b-4a47-9af1-7629f0ffd34a",
+          "updatedAt": "2026-11-18T15:13:54.167000+00:00"
+        },
+        {
+          "id": "081a3505-e60b-46ed-bbf8-a6a0be5a933e",
+          "title": "Assistant Program Manager - Growth (Kirana Club)",
+          "department": "Marketing",
+          "location": "Bangalore, Karnataka",
+          "url": "https://jobs.lever.co/meesho/081a3505-e60b-46ed-bbf8-a6a0be5a933e",
+          "updatedAt": "2026-11-18T14:22:18.135000+00:00"
+        },
+        {
+          "id": "47e8e25f-1cef-44cd-b2fa-ad84ed5685f8",
+          "title": "Assistant Program Manager – Customer Experience & Automation (Kirana Club)",
+          "department": "Customer Support",
+          "location": "Bangalore, Karnataka",
+          "url": "https://jobs.lever.co/meesho/47e8e25f-1cef-44cd-b2fa-ad84ed5685f8",
+          "updatedAt": "2026-11-24T10:46:47.498000+00:00"
+        },
+        {
+          "id": "2779eb08-9997-4962-815b-c7d441759764",
+          "title": "Assistant Program Manager – Fulfilment & Experience (Strategic Initiatives) ( Kirana Club)",
+          "department": "Operations",
+          "location": "Bangalore, Karnataka",
+          "url": "https://jobs.lever.co/meesho/2779eb08-9997-4962-815b-c7d441759764",
+          "updatedAt": "2026-11-24T10:42:46.911000+00:00"
+        },
+        {
+          "id": "b7f20190-5e8c-4cbc-901a-44a05bfec9be",
+          "title": "Associate Director - Business Finance",
+          "department": "FP&A",
+          "location": "Bangalore, Karnataka",
+          "url": "https://jobs.lever.co/meesho/b7f20190-5e8c-4cbc-901a-44a05bfec9be",
+          "updatedAt": "2025-02-27T04:42:41.910000+00:00"
+        },
+        {
+          "id": "e76198e4-cf6f-44c4-94bc-5cddca50ecf2",
+          "title": "Automation Lead Engineer",
+          "department": "Engineering",
+          "location": "Bangalore, Karnataka",
+          "url": "https://jobs.lever.co/meesho/e76198e4-cf6f-44c4-94bc-5cddca50ecf2",
+          "updatedAt": "2026-10-15T04:40:10.312000+00:00"
+        },
+        {
+          "id": "1229feac-d439-4997-bbe3-4bbc15f5b3bc",
+          "title": "Cluster Head- Last Mile",
+          "department": "Other",
+          "location": "Bangalore, Karnataka",
+          "url": "https://jobs.lever.co/meesho/1229feac-d439-4997-bbe3-4bbc15f5b3bc",
+          "updatedAt": "2026-10-14T08:51:50.196000+00:00"
+        },
+        {
+          "id": "489fe662-5d28-4305-953e-91ee21e8538c",
+          "title": "Data Scientist III",
+          "department": "Engineering",
+          "location": "Bangalore, Karnataka",
+          "url": "https://jobs.lever.co/meesho/489fe662-5d28-4305-953e-91ee21e8538c",
+          "updatedAt": "2023-11-10T04:17:11.159000+00:00"
+        },
+        {
+          "id": "9c642a77-5b07-40a2-a7f0-0c396b2b97c5",
+          "title": "Data Scientist III (Team- Valmo)",
+          "department": "Engineering",
+          "location": "Bangalore, Karnataka",
+          "url": "https://jobs.lever.co/meesho/9c642a77-5b07-40a2-a7f0-0c396b2b97c5",
+          "updatedAt": "2025-09-11T09:40:42.019000+00:00"
+        },
+        {
+          "id": "3a60c7e0-bf65-4695-bddc-9f21e68d235d",
+          "title": "Deputy Manager - Business Finance",
+          "department": "FP&A",
+          "location": "Bangalore, Karnataka",
+          "url": "https://jobs.lever.co/meesho/3a60c7e0-bf65-4695-bddc-9f21e68d235d",
+          "updatedAt": "2026-05-21T09:15:39.228000+00:00"
+        },
+        {
+          "id": "6344c11f-a316-4532-8bba-6241e9532962",
+          "title": "Deputy Manager - Treasury",
+          "department": "Finance",
+          "location": "Bangalore, Karnataka",
+          "url": "https://jobs.lever.co/meesho/6344c11f-a316-4532-8bba-6241e9532962",
+          "updatedAt": "2026-12-09T07:14:46.712000+00:00"
+        },
+        {
+          "id": "82bbfe26-92b4-4c45-a909-563b5a9db6be",
+          "title": "Deputy Manager- FP&A",
+          "department": "FP&A",
+          "location": "Bangalore, Karnataka",
+          "url": "https://jobs.lever.co/meesho/82bbfe26-92b4-4c45-a909-563b5a9db6be",
+          "updatedAt": "2026-11-04T11:41:58.131000+00:00"
+        },
+        {
+          "id": "64821526-2485-4a76-9198-610ee3938bb1",
+          "title": "Director Data Science",
+          "department": "Other",
+          "location": "Bangalore, Karnataka",
+          "url": "https://jobs.lever.co/meesho/64821526-2485-4a76-9198-610ee3938bb1",
+          "updatedAt": "2026-08-04T10:52:49.502000+00:00"
+        },
+        {
+          "id": "4974b35d-01a9-45b0-b181-f87d43d6d609",
+          "title": "Director- Business Finance",
+          "department": "FP&A",
+          "location": "Bangalore, Karnataka",
+          "url": "https://jobs.lever.co/meesho/4974b35d-01a9-45b0-b181-f87d43d6d609",
+          "updatedAt": "2026-07-03T12:28:10.443000+00:00"
+        },
+        {
+          "id": "cb16706c-296f-4567-a41f-86206a54ee29",
+          "title": "Engineering Manager -Backend",
+          "department": "Engineering",
+          "location": "Bangalore, Karnataka",
+          "url": "https://jobs.lever.co/meesho/cb16706c-296f-4567-a41f-86206a54ee29",
+          "updatedAt": "2024-04-29T11:24:23.416000+00:00"
+        },
+        {
+          "id": "c428c9f1-d06c-47a3-aa61-7bd445401816",
+          "title": "Engineering Manager- Platform",
+          "department": "Engineering",
+          "location": "Bangalore, Karnataka",
+          "url": "https://jobs.lever.co/meesho/c428c9f1-d06c-47a3-aa61-7bd445401816",
+          "updatedAt": "2026-02-12T12:02:18.863000+00:00"
+        },
+        {
+          "id": "93e6d880-d65e-4764-b280-8ea2eb85b7c7",
+          "title": "Executive Assistant",
+          "department": "Operations",
+          "location": "Bangalore, Karnataka",
+          "url": "https://jobs.lever.co/meesho/93e6d880-d65e-4764-b280-8ea2eb85b7c7",
+          "updatedAt": "2026-11-24T05:22:49.073000+00:00"
+        },
+        {
+          "id": "42e448b2-a429-468f-8f77-303ccc590bbf",
+          "title": "Head (Senior Manager) - Industrial Relations",
+          "department": "Other",
+          "location": "Bangalore, Karnataka",
+          "url": "https://jobs.lever.co/meesho/42e448b2-a429-468f-8f77-303ccc590bbf",
+          "updatedAt": "2026-10-06T12:54:29.143000+00:00"
+        },
+        {
+          "id": "e403c75f-4646-41fc-9161-90d2899910ef",
+          "title": "Lead Copy",
+          "department": "Marketing",
+          "location": "Bangalore, Karnataka",
+          "url": "https://jobs.lever.co/meesho/e403c75f-4646-41fc-9161-90d2899910ef",
+          "updatedAt": "2026-10-05T08:59:51.211000+00:00"
+        },
+        {
+          "id": "00ce22b9-5185-4b21-a3c0-172a3fd74a30",
+          "title": "Manager - Branding",
+          "department": "Other",
+          "location": "Bangalore, Karnataka",
+          "url": "https://jobs.lever.co/meesho/00ce22b9-5185-4b21-a3c0-172a3fd74a30",
+          "updatedAt": "2026-10-14T09:23:07.008000+00:00"
+        },
+        {
+          "id": "9ea9d243-e5fd-4306-8289-6e62a0e2b922",
+          "title": "Manager - Business Finance",
+          "department": "FP&A",
+          "location": "Bangalore, Karnataka",
+          "url": "https://jobs.lever.co/meesho/9ea9d243-e5fd-4306-8289-6e62a0e2b922",
+          "updatedAt": "2026-09-08T09:47:25.029000+00:00"
+        },
+        {
+          "id": "cb7c1852-78d9-437c-b9f5-e5653fa0f1b0",
+          "title": "Manager - HR COE",
+          "department": "HR",
+          "location": "Bangalore, Karnataka",
+          "url": "https://jobs.lever.co/meesho/cb7c1852-78d9-437c-b9f5-e5653fa0f1b0",
+          "updatedAt": "2026-02-25T12:55:01.569000+00:00"
+        },
+        {
+          "id": "97213f20-6160-4145-abef-281399ed4885",
+          "title": "Manager - Performance Marketing (Kirana Club)",
+          "department": "Marketing",
+          "location": "Bangalore, Karnataka",
+          "url": "https://jobs.lever.co/meesho/97213f20-6160-4145-abef-281399ed4885",
+          "updatedAt": "2026-11-18T13:49:08.031000+00:00"
+        },
+        {
+          "id": "9401d014-8199-4861-8f65-42fda8160e0c",
+          "title": "Manager – GTM & Sales, Meesho AI Services (MAS)",
+          "department": "Sales",
+          "location": "Bangalore, Karnataka",
+          "url": "https://jobs.lever.co/meesho/9401d014-8199-4861-8f65-42fda8160e0c",
+          "updatedAt": "2026-09-12T17:43:39.442000+00:00"
+        },
+        {
+          "id": "f12e4cf1-b3e2-42b1-aa11-828b1f250345",
+          "title": "Manager : HR COE",
+          "department": "HR",
+          "location": "Bangalore, Karnataka",
+          "url": "https://jobs.lever.co/meesho/f12e4cf1-b3e2-42b1-aa11-828b1f250345",
+          "updatedAt": "2026-11-04T11:09:09.509000+00:00"
+        },
+        {
+          "id": "0770ebb0-71ea-41a4-bbb4-863524e11255",
+          "title": "Manager / Senior Manager : HRBP",
+          "department": "HR",
+          "location": "Bangalore, Karnataka",
+          "url": "https://jobs.lever.co/meesho/0770ebb0-71ea-41a4-bbb4-863524e11255",
+          "updatedAt": "2026-12-14T04:20:09.661000+00:00"
+        },
+        {
+          "id": "965b6d3f-c708-4e98-89b1-bea75d342957",
+          "title": "Manager HR - COE",
+          "department": "HR",
+          "location": "Bangalore, Karnataka",
+          "url": "https://jobs.lever.co/meesho/965b6d3f-c708-4e98-89b1-bea75d342957",
+          "updatedAt": "2026-08-31T11:10:43.171000+00:00"
+        },
+        {
+          "id": "90bd9dc0-07c0-4461-8d02-4a562eb87004",
+          "title": "Manager Partnership",
+          "department": "Other",
+          "location": "Bangalore, Karnataka",
+          "url": "https://jobs.lever.co/meesho/90bd9dc0-07c0-4461-8d02-4a562eb87004",
+          "updatedAt": "2026-10-01T06:13:44.168000+00:00"
+        },
+        {
+          "id": "0a1226b1-1fff-4a4f-81a4-7e85087c8d08",
+          "title": "Manager-  Fulfilment & Experience",
+          "department": "Other",
+          "location": "Bangalore, Karnataka",
+          "url": "https://jobs.lever.co/meesho/0a1226b1-1fff-4a4f-81a4-7e85087c8d08",
+          "updatedAt": "2026-10-14T08:59:56.430000+00:00"
+        },
+        {
+          "id": "46754b37-ceb3-4a85-b59d-76b27a453f83",
+          "title": "Manager-  Legal",
+          "department": "Legal",
+          "location": "Bangalore, Karnataka",
+          "url": "https://jobs.lever.co/meesho/46754b37-ceb3-4a85-b59d-76b27a453f83",
+          "updatedAt": "2026-04-10T10:19:14.661000+00:00"
+        },
+        {
+          "id": "ad655bf5-ca64-456f-a7b5-7ce88216b32f",
+          "title": "Manager- M&A",
+          "department": "Other",
+          "location": "Bangalore, Karnataka",
+          "url": "https://jobs.lever.co/meesho/ad655bf5-ca64-456f-a7b5-7ce88216b32f",
+          "updatedAt": "2026-12-01T06:39:37.889000+00:00"
+        },
+        {
+          "id": "3d5bf582-493f-4298-b7de-e42a7d58a358",
+          "title": "Principal Data Scientist",
+          "department": "Engineering",
+          "location": "Bangalore, Karnataka",
+          "url": "https://jobs.lever.co/meesho/3d5bf582-493f-4298-b7de-e42a7d58a358",
+          "updatedAt": "2024-08-26T05:46:56.653000+00:00"
+        },
+        {
+          "id": "53005159-4003-4df0-b8ae-9b4455eaf41f",
+          "title": "Product Manager I",
+          "department": "Product",
+          "location": "Bangalore, Karnataka",
+          "url": "https://jobs.lever.co/meesho/53005159-4003-4df0-b8ae-9b4455eaf41f",
+          "updatedAt": "2026-11-02T09:23:55.349000+00:00"
+        },
+        {
+          "id": "e184b67a-5aad-4a55-b27d-9d9c1ee4f83b",
+          "title": "Product Manager II",
+          "department": "Product",
+          "location": "Bangalore, Karnataka",
+          "url": "https://jobs.lever.co/meesho/e184b67a-5aad-4a55-b27d-9d9c1ee4f83b",
+          "updatedAt": "2026-12-14T11:01:00.342000+00:00"
+        },
+        {
+          "id": "bb950ba6-dd50-4caf-9c52-00d5168a59a5",
+          "title": "Product Manager II - Commerce (Kirana Club)",
+          "department": "Product",
+          "location": "Bangalore, Karnataka",
+          "url": "https://jobs.lever.co/meesho/bb950ba6-dd50-4caf-9c52-00d5168a59a5",
+          "updatedAt": "2026-11-18T13:57:31.965000+00:00"
+        },
+        {
+          "id": "f2de8c5f-1636-428d-aaea-af1400142975",
+          "title": "Security Architect - AI-Powered Security Engineering",
+          "department": "Engineering",
+          "location": "Bangalore, Karnataka",
+          "url": "https://jobs.lever.co/meesho/f2de8c5f-1636-428d-aaea-af1400142975",
+          "updatedAt": "2026-06-18T05:45:40.805000+00:00"
+        },
+        {
+          "id": "9b5a5436-cdc3-4bcd-8e5e-b7294af185d5",
+          "title": "Security Engineer III - Infra Security",
+          "department": "Engineering",
+          "location": "Bangalore, Karnataka",
+          "url": "https://jobs.lever.co/meesho/9b5a5436-cdc3-4bcd-8e5e-b7294af185d5",
+          "updatedAt": "2026-11-02T04:17:33.039000+00:00"
+        },
+        {
+          "id": "f4e2e8e1-6863-4fe0-85fb-7840189cad3f",
+          "title": "Security Engineer IV",
+          "department": "Engineering",
+          "location": "Bangalore, Karnataka",
+          "url": "https://jobs.lever.co/meesho/f4e2e8e1-6863-4fe0-85fb-7840189cad3f",
+          "updatedAt": "2024-08-20T17:41:54.878000+00:00"
+        },
+        {
+          "id": "19d34992-cc3d-4066-9de4-69c17f952ba1",
+          "title": "Senior Associate - Performance Marketing",
+          "department": "Marketing",
+          "location": "Bangalore, Karnataka",
+          "url": "https://jobs.lever.co/meesho/19d34992-cc3d-4066-9de4-69c17f952ba1",
+          "updatedAt": "2026-05-11T10:52:34.483000+00:00"
+        },
+        {
+          "id": "3b8f325c-fbb1-450e-9d77-7164707965ba",
+          "title": "Senior Associate - Seller Management (Kirana Club)",
+          "department": "Other",
+          "location": "Bangalore, Karnataka",
+          "url": "https://jobs.lever.co/meesho/3b8f325c-fbb1-450e-9d77-7164707965ba",
+          "updatedAt": "2026-12-14T13:38:03.412000+00:00"
+        },
+        {
+          "id": "35a98774-fbca-4826-93a0-cc2b19bf2354",
+          "title": "Senior Associate / Assistant Manager - Program Ops (Fulfilment & Experience)",
+          "department": "Operations",
+          "location": "Bangalore, Karnataka",
+          "url": "https://jobs.lever.co/meesho/35a98774-fbca-4826-93a0-cc2b19bf2354",
+          "updatedAt": "2025-11-04T11:37:24.333000+00:00"
+        },
+        {
+          "id": "dea44a88-b138-4ef0-87b0-ed8440b0a331",
+          "title": "Senior Business Development Manager (SBDM)",
+          "department": "Sales",
+          "location": "Bangalore, Karnataka",
+          "url": "https://jobs.lever.co/meesho/dea44a88-b138-4ef0-87b0-ed8440b0a331",
+          "updatedAt": "2026-05-12T05:32:16.479000+00:00"
+        },
+        {
+          "id": "f46dc6f7-f812-4b36-b1fe-bcb93de75b18",
+          "title": "Senior Copywriter",
+          "department": "Marketing",
+          "location": "Bangalore, Karnataka",
+          "url": "https://jobs.lever.co/meesho/f46dc6f7-f812-4b36-b1fe-bcb93de75b18",
+          "updatedAt": "2026-10-05T08:47:35.823000+00:00"
+        },
+        {
+          "id": "bae9f9ed-0f2f-4f7d-87d6-2d4e63092a6e",
+          "title": "Senior Manager - COE",
+          "department": "Other",
+          "location": "Bangalore, Karnataka",
+          "url": "https://jobs.lever.co/meesho/bae9f9ed-0f2f-4f7d-87d6-2d4e63092a6e",
+          "updatedAt": "2026-11-23T05:24:37.302000+00:00"
+        },
+        {
+          "id": "3a980a2a-6ae4-4738-b06d-9c6483526992",
+          "title": "Senior Manager - Commerce Platform",
+          "department": "Engineering",
+          "location": "Bangalore, Karnataka",
+          "url": "https://jobs.lever.co/meesho/3a980a2a-6ae4-4738-b06d-9c6483526992",
+          "updatedAt": "2025-09-08T06:40:08.622000+00:00"
+        },
+        {
+          "id": "88aadd70-f5cb-473b-830f-9c15c8ab00e8",
+          "title": "Senior Manager - Financial Services",
+          "department": "Finance",
+          "location": "Bangalore, Karnataka",
+          "url": "https://jobs.lever.co/meesho/88aadd70-f5cb-473b-830f-9c15c8ab00e8",
+          "updatedAt": "2026-12-09T07:47:50.758000+00:00"
+        },
+        {
+          "id": "af4d728a-83c1-4354-8e51-c03329e975ee",
+          "title": "Senior Manager - FnE",
+          "department": "Other",
+          "location": "Bangalore, Karnataka",
+          "url": "https://jobs.lever.co/meesho/af4d728a-83c1-4354-8e51-c03329e975ee",
+          "updatedAt": "2026-12-08T10:10:17.372000+00:00"
+        },
+        {
+          "id": "1a6888e6-0c37-4611-bcbb-8c2609310c19",
+          "title": "Senior Manager - Production",
+          "department": "Other",
+          "location": "Bangalore, Karnataka",
+          "url": "https://jobs.lever.co/meesho/1a6888e6-0c37-4611-bcbb-8c2609310c19",
+          "updatedAt": "2026-02-11T11:19:19.387000+00:00"
+        },
+        {
+          "id": "304e4b71-20d4-4dc1-ada3-42704198be95",
+          "title": "Senior Manager Control Tower",
+          "department": "Other",
+          "location": "Bangalore, Karnataka",
+          "url": "https://jobs.lever.co/meesho/304e4b71-20d4-4dc1-ada3-42704198be95",
+          "updatedAt": "2026-12-17T13:04:21.673000+00:00"
+        },
+        {
+          "id": "534e9923-b091-4250-a178-b28c7c5c99be",
+          "title": "Senior Manager, CEO's Office",
+          "department": "Other",
+          "location": "Bangalore, Karnataka",
+          "url": "https://jobs.lever.co/meesho/534e9923-b091-4250-a178-b28c7c5c99be",
+          "updatedAt": "2026-09-23T10:50:23.012000+00:00"
+        },
+        {
+          "id": "97ce9e5a-a8bb-446d-a8db-9078603b106f",
+          "title": "Senior Product Manager - Data & Analytics Platform",
+          "department": "Engineering",
+          "location": "Bangalore, Karnataka",
+          "url": "https://jobs.lever.co/meesho/97ce9e5a-a8bb-446d-a8db-9078603b106f",
+          "updatedAt": "2026-09-23T04:47:21.744000+00:00"
+        },
+        {
+          "id": "7c026d69-35b8-47f9-81c6-0c548cd0c962",
+          "title": "Senior Visual Designer",
+          "department": "Product",
+          "location": "Bangalore, Karnataka",
+          "url": "https://jobs.lever.co/meesho/7c026d69-35b8-47f9-81c6-0c548cd0c962",
+          "updatedAt": "2026-12-01T07:11:36.216000+00:00"
+        },
+        {
+          "id": "7bb1de7e-8756-412b-8c71-0ba40863edc8",
+          "title": "Software Development Engineer III Data",
+          "department": "Engineering",
+          "location": "Bangalore, Karnataka",
+          "url": "https://jobs.lever.co/meesho/7bb1de7e-8756-412b-8c71-0ba40863edc8",
+          "updatedAt": "2025-08-04T08:11:47.866000+00:00"
+        },
+        {
+          "id": "60e0d986-abe8-42ee-b172-0d9aecb307b7",
+          "title": "Software Development Engineer III DevOps",
+          "department": "Engineering",
+          "location": "Bangalore, Karnataka",
+          "url": "https://jobs.lever.co/meesho/60e0d986-abe8-42ee-b172-0d9aecb307b7",
+          "updatedAt": "2026-06-08T06:06:59.827000+00:00"
+        },
+        {
+          "id": "4699e2bb-8067-46dd-8be7-e8f94e5b476c",
+          "title": "Trainee - Recruitment Coordinator",
+          "department": "HR",
+          "location": "Bangalore, Karnataka",
+          "url": "https://jobs.lever.co/meesho/4699e2bb-8067-46dd-8be7-e8f94e5b476c",
+          "updatedAt": "2026-12-02T06:00:36.255000+00:00"
+        }
+      ]
     },
     {
       "id": "zerodha",
@@ -6519,15 +7354,32 @@
       "domain": "zerodha.com",
       "sector": "Fintech & Broking",
       "hq": "Bengaluru",
-      "ats": "unverified",
-      "slug": "",
-      "careersUrl": "https://zerodha.com/careers/",
-      "boardUrl": "https://zerodha.com/careers/",
-      "status": "unavailable",
-      "error": "No open public ATS API verified for automated checks; visit official careers page directly.",
-      "checkedAt": "2026-12-18T07:25:52.286497+00:00",
-      "openCount": 0,
-      "jobs": []
+      "ats": "zerodha",
+      "slug": "zerodha",
+      "careersUrl": "https://careers.zerodha.com/",
+      "boardUrl": "https://careers.zerodha.com/",
+      "status": "ok",
+      "error": null,
+      "checkedAt": "2026-12-18T09:00:02.561743+00:00",
+      "openCount": 2,
+      "jobs": [
+        {
+          "id": "legal-manager-peakst8",
+          "title": "Legal Manager -Peakst8",
+          "department": "Legal",
+          "location": "Bangalore",
+          "url": "https://careers.zerodha.com/#job-openings",
+          "updatedAt": null
+        },
+        {
+          "id": "legal-manager-investments-transactions",
+          "title": "Legal Manager - Investments/Transactions",
+          "department": "Legal",
+          "location": "Bangalore",
+          "url": "https://careers.zerodha.com/#job-openings",
+          "updatedAt": null
+        }
+      ]
     },
     {
       "id": "zepto",
@@ -6541,7 +7393,7 @@
       "boardUrl": "https://www.zeptonow.com/careers",
       "status": "unavailable",
       "error": "No open public ATS API verified for automated checks; visit official careers page directly.",
-      "checkedAt": "2026-12-18T07:25:52.286500+00:00",
+      "checkedAt": "2026-12-18T09:00:03.331619+00:00",
       "openCount": 0,
       "jobs": []
     },
@@ -6557,7 +7409,7 @@
       "boardUrl": "https://www.postman.com/careers/",
       "status": "unavailable",
       "error": "No open public ATS API verified for automated checks; visit official careers page directly.",
-      "checkedAt": "2026-12-18T07:25:52.286502+00:00",
+      "checkedAt": "2026-12-18T09:00:03.331669+00:00",
       "openCount": 0,
       "jobs": []
     },
@@ -6573,7 +7425,7 @@
       "boardUrl": "https://www.licious.in/careers",
       "status": "unavailable",
       "error": "No open public ATS API verified for automated checks; visit official careers page directly.",
-      "checkedAt": "2026-12-18T07:25:52.286505+00:00",
+      "checkedAt": "2026-12-18T09:00:03.331675+00:00",
       "openCount": 0,
       "jobs": []
     },
@@ -6589,7 +7441,7 @@
       "boardUrl": "https://www.flipkartcareers.com/",
       "status": "unavailable",
       "error": "No open public ATS API verified for automated checks; visit official careers page directly.",
-      "checkedAt": "2026-12-18T07:25:52.286508+00:00",
+      "checkedAt": "2026-12-18T09:00:03.331678+00:00",
       "openCount": 0,
       "jobs": []
     },
@@ -6605,7 +7457,7 @@
       "boardUrl": "https://www.olaelectric.com/careers",
       "status": "unavailable",
       "error": "No open public ATS API verified for automated checks; visit official careers page directly.",
-      "checkedAt": "2026-12-18T07:25:52.286510+00:00",
+      "checkedAt": "2026-12-18T09:00:03.331681+00:00",
       "openCount": 0,
       "jobs": []
     },
@@ -6621,7 +7473,7 @@
       "boardUrl": "https://www.rapido.bike/Careers",
       "status": "unavailable",
       "error": "No open public ATS API verified for automated checks; visit official careers page directly.",
-      "checkedAt": "2026-12-18T07:25:52.286513+00:00",
+      "checkedAt": "2026-12-18T09:00:03.331684+00:00",
       "openCount": 0,
       "jobs": []
     },
@@ -6637,7 +7489,7 @@
       "boardUrl": "https://www.yulu.bike/careers",
       "status": "unavailable",
       "error": "No open public ATS API verified for automated checks; visit official careers page directly.",
-      "checkedAt": "2026-12-18T07:25:52.286515+00:00",
+      "checkedAt": "2026-12-18T09:00:03.331687+00:00",
       "openCount": 0,
       "jobs": []
     },
@@ -6653,7 +7505,7 @@
       "boardUrl": "https://careers.bigbasket.com/",
       "status": "unavailable",
       "error": "No open public ATS API verified for automated checks; visit official careers page directly.",
-      "checkedAt": "2026-12-18T07:25:52.286518+00:00",
+      "checkedAt": "2026-12-18T09:00:03.331689+00:00",
       "openCount": 0,
       "jobs": []
     },
@@ -6669,7 +7521,7 @@
       "boardUrl": "https://careers.myntra.com/",
       "status": "unavailable",
       "error": "No open public ATS API verified for automated checks; visit official careers page directly.",
-      "checkedAt": "2026-12-18T07:25:52.286521+00:00",
+      "checkedAt": "2026-12-18T09:00:03.331695+00:00",
       "openCount": 0,
       "jobs": []
     },
@@ -6685,7 +7537,7 @@
       "boardUrl": "https://udaan.com/careers",
       "status": "unavailable",
       "error": "No open public ATS API verified for automated checks; visit official careers page directly.",
-      "checkedAt": "2026-12-18T07:25:52.286524+00:00",
+      "checkedAt": "2026-12-18T09:00:03.331698+00:00",
       "openCount": 0,
       "jobs": []
     },
@@ -6701,7 +7553,7 @@
       "boardUrl": "https://www.zetwerk.com/careers/",
       "status": "unavailable",
       "error": "No open public ATS API verified for automated checks; visit official careers page directly.",
-      "checkedAt": "2026-12-18T07:25:52.286526+00:00",
+      "checkedAt": "2026-12-18T09:00:03.331700+00:00",
       "openCount": 0,
       "jobs": []
     },
@@ -6717,7 +7569,7 @@
       "boardUrl": "https://sharechat.com/careers",
       "status": "unavailable",
       "error": "No open public ATS API verified for automated checks; visit official careers page directly.",
-      "checkedAt": "2026-12-18T07:25:52.286528+00:00",
+      "checkedAt": "2026-12-18T09:00:03.331702+00:00",
       "openCount": 0,
       "jobs": []
     },
@@ -6733,7 +7585,7 @@
       "boardUrl": "https://www.cult.fit/careers",
       "status": "unavailable",
       "error": "No open public ATS API verified for automated checks; visit official careers page directly.",
-      "checkedAt": "2026-12-18T07:25:52.286531+00:00",
+      "checkedAt": "2026-12-18T09:00:03.331707+00:00",
       "openCount": 0,
       "jobs": []
     },
@@ -6749,7 +7601,7 @@
       "boardUrl": "https://www.wakefit.co/careers",
       "status": "unavailable",
       "error": "No open public ATS API verified for automated checks; visit official careers page directly.",
-      "checkedAt": "2026-12-18T07:25:52.286533+00:00",
+      "checkedAt": "2026-12-18T09:00:03.331709+00:00",
       "openCount": 0,
       "jobs": []
     },
@@ -6765,7 +7617,7 @@
       "boardUrl": "https://porter.in/careers",
       "status": "unavailable",
       "error": "No open public ATS API verified for automated checks; visit official careers page directly.",
-      "checkedAt": "2026-12-18T07:25:52.286535+00:00",
+      "checkedAt": "2026-12-18T09:00:03.331711+00:00",
       "openCount": 0,
       "jobs": []
     },
@@ -6781,7 +7633,7 @@
       "boardUrl": "https://www.shadowfax.in/careers",
       "status": "unavailable",
       "error": "No open public ATS API verified for automated checks; visit official careers page directly.",
-      "checkedAt": "2026-12-18T07:25:52.286537+00:00",
+      "checkedAt": "2026-12-18T09:00:03.331713+00:00",
       "openCount": 0,
       "jobs": []
     },
@@ -6797,7 +7649,7 @@
       "boardUrl": "https://ninjacart.in/careers/",
       "status": "unavailable",
       "error": "No open public ATS API verified for automated checks; visit official careers page directly.",
-      "checkedAt": "2026-12-18T07:25:52.286554+00:00",
+      "checkedAt": "2026-12-18T09:00:03.331715+00:00",
       "openCount": 0,
       "jobs": []
     },
@@ -6813,7 +7665,7 @@
       "boardUrl": "https://jupiter.money/careers/",
       "status": "unavailable",
       "error": "No open public ATS API verified for automated checks; visit official careers page directly.",
-      "checkedAt": "2026-12-18T07:25:52.286557+00:00",
+      "checkedAt": "2026-12-18T09:00:03.331732+00:00",
       "openCount": 0,
       "jobs": []
     },
@@ -6823,13 +7675,13 @@
       "domain": "fi.money",
       "sector": "Fintech & Banking",
       "hq": "Bengaluru",
-      "ats": "unverified",
-      "slug": "",
+      "ats": "lever",
+      "slug": "epifi",
       "careersUrl": "https://fi.money/careers",
-      "boardUrl": "https://fi.money/careers",
-      "status": "unavailable",
-      "error": "No open public ATS API verified for automated checks; visit official careers page directly.",
-      "checkedAt": "2026-12-18T07:25:52.286560+00:00",
+      "boardUrl": "https://jobs.lever.co/epifi",
+      "status": "ok",
+      "error": null,
+      "checkedAt": "2026-12-18T09:00:03.331735+00:00",
       "openCount": 0,
       "jobs": []
     },
@@ -6839,15 +7691,80 @@
       "domain": "myjar.app",
       "sector": "Fintech & Savings",
       "hq": "Bengaluru",
-      "ats": "unverified",
-      "slug": "",
+      "ats": "jar",
+      "slug": "jar",
       "careersUrl": "https://www.myjar.app/careers",
       "boardUrl": "https://www.myjar.app/careers",
-      "status": "unavailable",
-      "error": "No open public ATS API verified for automated checks; visit official careers page directly.",
-      "checkedAt": "2026-12-18T07:25:52.286563+00:00",
-      "openCount": 0,
-      "jobs": []
+      "status": "ok",
+      "error": null,
+      "checkedAt": "2026-12-18T09:00:05.152039+00:00",
+      "openCount": 8,
+      "jobs": [
+        {
+          "id": "job_20261204095507_YI2GW0VKNECTDCAO",
+          "title": "AI Video Editor Intern",
+          "department": "Marketing",
+          "location": "Bengaluru",
+          "url": "https://changejar.applytojob.com/apply/job_20261204095507_YI2GW0VKNECTDCAO",
+          "updatedAt": null
+        },
+        {
+          "id": "job_20261202104222_HAP8SL6AV0YIUNUA",
+          "title": "Creative Scriptwriter Intern",
+          "department": "Other",
+          "location": "Bengaluru",
+          "url": "https://changejar.applytojob.com/apply/job_20261202104222_HAP8SL6AV0YIUNUA",
+          "updatedAt": null
+        },
+        {
+          "id": "job_20261113070401_ITCBHJKA8LLCM0BB",
+          "title": "Influencer Marketing Intern",
+          "department": "Marketing",
+          "location": "Bengaluru",
+          "url": "https://changejar.applytojob.com/apply/job_20261113070401_ITCBHJKA8LLCM0BB",
+          "updatedAt": null
+        },
+        {
+          "id": "job_20260714085043_MGI2PTJRIVYCVJSN",
+          "title": "Growth Intern",
+          "department": "Marketing",
+          "location": "Bengaluru",
+          "url": "https://changejar.applytojob.com/apply/job_20260714085043_MGI2PTJRIVYCVJSN",
+          "updatedAt": null
+        },
+        {
+          "id": "job_20260629102221_Y3ORLOEBXWSBHOX7",
+          "title": "Senior Product Manager – Mutual Funds",
+          "department": "Product",
+          "location": "Bengaluru",
+          "url": "https://changejar.applytojob.com/apply/job_20260629102221_Y3ORLOEBXWSBHOX7",
+          "updatedAt": null
+        },
+        {
+          "id": "job_20260216051905_MNNSZ38GVXHZB7V3",
+          "title": "Marketing Intern – Kannada",
+          "department": "Marketing",
+          "location": "Bengaluru",
+          "url": "https://changejar.applytojob.com/apply/job_20260216051905_MNNSZ38GVXHZB7V3",
+          "updatedAt": null
+        },
+        {
+          "id": "job_20251016073615_2W3P6HNEPZYPSZW5",
+          "title": "Customer Support Associate (Voice)",
+          "department": "Customer Support",
+          "location": "Bengaluru",
+          "url": "https://changejar.applytojob.com/apply/job_20251016073615_2W3P6HNEPZYPSZW5",
+          "updatedAt": null
+        },
+        {
+          "id": "job_20251008093904_X6YINZ7I9QSOZ3LV",
+          "title": "Customer Support Intern",
+          "department": "Customer Support",
+          "location": "Bengaluru",
+          "url": "https://changejar.applytojob.com/apply/job_20251008093904_X6YINZ7I9QSOZ3LV",
+          "updatedAt": null
+        }
+      ]
     },
     {
       "id": "navi",
@@ -6861,7 +7778,7 @@
       "boardUrl": "https://navi.com/careers",
       "status": "unavailable",
       "error": "No open public ATS API verified for automated checks; visit official careers page directly.",
-      "checkedAt": "2026-12-18T07:25:52.286566+00:00",
+      "checkedAt": "2026-12-18T09:00:05.684793+00:00",
       "openCount": 0,
       "jobs": []
     },
@@ -6877,7 +7794,7 @@
       "boardUrl": "https://juspay.in/careers",
       "status": "unavailable",
       "error": "No open public ATS API verified for automated checks; visit official careers page directly.",
-      "checkedAt": "2026-12-18T07:25:52.286568+00:00",
+      "checkedAt": "2026-12-18T09:00:05.684849+00:00",
       "openCount": 0,
       "jobs": []
     },
@@ -6893,7 +7810,7 @@
       "boardUrl": "https://www.smallcase.com/careers/",
       "status": "unavailable",
       "error": "No open public ATS API verified for automated checks; visit official careers page directly.",
-      "checkedAt": "2026-12-18T07:25:52.286572+00:00",
+      "checkedAt": "2026-12-18T09:00:05.684855+00:00",
       "openCount": 0,
       "jobs": []
     },
@@ -6909,7 +7826,7 @@
       "boardUrl": "https://setu.co/careers",
       "status": "unavailable",
       "error": "No open public ATS API verified for automated checks; visit official careers page directly.",
-      "checkedAt": "2026-12-18T07:25:52.286575+00:00",
+      "checkedAt": "2026-12-18T09:00:05.684858+00:00",
       "openCount": 0,
       "jobs": []
     },
@@ -6925,7 +7842,7 @@
       "boardUrl": "https://khatabook.com/careers",
       "status": "unavailable",
       "error": "No open public ATS API verified for automated checks; visit official careers page directly.",
-      "checkedAt": "2026-12-18T07:25:52.286577+00:00",
+      "checkedAt": "2026-12-18T09:00:05.684861+00:00",
       "openCount": 0,
       "jobs": []
     },
@@ -6941,7 +7858,7 @@
       "boardUrl": "https://www.kreditbee.in/careers",
       "status": "unavailable",
       "error": "No open public ATS API verified for automated checks; visit official careers page directly.",
-      "checkedAt": "2026-12-18T07:25:52.286580+00:00",
+      "checkedAt": "2026-12-18T09:00:05.684864+00:00",
       "openCount": 0,
       "jobs": []
     },
@@ -6957,7 +7874,7 @@
       "boardUrl": "https://rupeek.com/careers",
       "status": "unavailable",
       "error": "No open public ATS API verified for automated checks; visit official careers page directly.",
-      "checkedAt": "2026-12-18T07:25:52.286582+00:00",
+      "checkedAt": "2026-12-18T09:00:05.684867+00:00",
       "openCount": 0,
       "jobs": []
     },
@@ -6973,7 +7890,7 @@
       "boardUrl": "https://www.dezerv.in/careers/",
       "status": "unavailable",
       "error": "No open public ATS API verified for automated checks; visit official careers page directly.",
-      "checkedAt": "2026-12-18T07:25:52.286584+00:00",
+      "checkedAt": "2026-12-18T09:00:05.684869+00:00",
       "openCount": 0,
       "jobs": []
     },
@@ -6989,7 +7906,7 @@
       "boardUrl": "https://www.zeta.tech/careers/",
       "status": "unavailable",
       "error": "No open public ATS API verified for automated checks; visit official careers page directly.",
-      "checkedAt": "2026-12-18T07:25:52.286587+00:00",
+      "checkedAt": "2026-12-18T09:00:05.684872+00:00",
       "openCount": 0,
       "jobs": []
     },
@@ -7005,7 +7922,7 @@
       "boardUrl": "https://sprinto.com/careers/",
       "status": "unavailable",
       "error": "No open public ATS API verified for automated checks; visit official careers page directly.",
-      "checkedAt": "2026-12-18T07:25:52.286589+00:00",
+      "checkedAt": "2026-12-18T09:00:05.684874+00:00",
       "openCount": 0,
       "jobs": []
     },
@@ -7021,7 +7938,7 @@
       "boardUrl": "https://hasura.io/careers/",
       "status": "unavailable",
       "error": "No open public ATS API verified for automated checks; visit official careers page directly.",
-      "checkedAt": "2026-12-18T07:25:52.286592+00:00",
+      "checkedAt": "2026-12-18T09:00:05.684878+00:00",
       "openCount": 0,
       "jobs": []
     },
@@ -7037,7 +7954,7 @@
       "boardUrl": "https://www.browserstack.com/careers",
       "status": "unavailable",
       "error": "No open public ATS API verified for automated checks; visit official careers page directly.",
-      "checkedAt": "2026-12-18T07:25:52.286594+00:00",
+      "checkedAt": "2026-12-18T09:00:05.684881+00:00",
       "openCount": 0,
       "jobs": []
     },
@@ -7053,7 +7970,7 @@
       "boardUrl": "https://www.chargebee.com/company/careers/",
       "status": "unavailable",
       "error": "No open public ATS API verified for automated checks; visit official careers page directly.",
-      "checkedAt": "2026-12-18T07:25:52.286597+00:00",
+      "checkedAt": "2026-12-18T09:00:05.684883+00:00",
       "openCount": 0,
       "jobs": []
     },
@@ -7063,15 +7980,200 @@
       "domain": "moengage.com",
       "sector": "Martech SaaS",
       "hq": "Bengaluru",
-      "ats": "unverified",
-      "slug": "",
+      "ats": "kula",
+      "slug": "moengage",
       "careersUrl": "https://www.moengage.com/careers/",
-      "boardUrl": "https://www.moengage.com/careers/",
-      "status": "unavailable",
-      "error": "No open public ATS API verified for automated checks; visit official careers page directly.",
-      "checkedAt": "2026-12-18T07:25:52.286599+00:00",
-      "openCount": 0,
-      "jobs": []
+      "boardUrl": "https://careers.kula.ai/moengage",
+      "status": "ok",
+      "error": null,
+      "checkedAt": "2026-12-18T09:00:05.684887+00:00",
+      "openCount": 23,
+      "jobs": [
+        {
+          "id": "54716",
+          "title": "Manager - Finance",
+          "department": "Finance",
+          "location": "Bengaluru, Karnataka, India",
+          "url": "https://careers.kula.ai/moengage/54716-manager-finance",
+          "updatedAt": "2026-09-08T06:15:55.000Z"
+        },
+        {
+          "id": "54719",
+          "title": "Lead Database Engineer",
+          "department": "Engineering",
+          "location": "Bengaluru, Karnataka, India",
+          "url": "https://careers.kula.ai/moengage/54719-lead-database-engineer",
+          "updatedAt": "2026-09-01T09:39:39.000Z"
+        },
+        {
+          "id": "54724",
+          "title": "Product Manager -I",
+          "department": "Product",
+          "location": "Bengaluru, Karnataka, India",
+          "url": "https://careers.kula.ai/moengage/54724-product-manager-i",
+          "updatedAt": "2026-08-06T08:05:38.000Z"
+        },
+        {
+          "id": "54729",
+          "title": "Solution Architect 1",
+          "department": "Engineering",
+          "location": "Bengaluru, Karnataka, India",
+          "url": "https://careers.kula.ai/moengage/54729-solution-architect-1",
+          "updatedAt": "2026-07-28T11:57:56.000Z"
+        },
+        {
+          "id": "54731",
+          "title": "Senior Product Manager - Data Platform",
+          "department": "Engineering",
+          "location": "Bengaluru, Karnataka, India",
+          "url": "https://careers.kula.ai/moengage/54731-senior-product-manager-data-platform",
+          "updatedAt": "2026-07-27T17:10:43.000Z"
+        },
+        {
+          "id": "54732",
+          "title": "Engineering Manager (Campaigns Inbound)",
+          "department": "Engineering",
+          "location": "Bengaluru, Karnataka, India",
+          "url": "https://careers.kula.ai/moengage/54732-engineering-manager-campaigns-inbound",
+          "updatedAt": "2026-07-21T11:50:47.000Z"
+        },
+        {
+          "id": "54735",
+          "title": "Senior Customer Success Manager",
+          "department": "Sales",
+          "location": "Bengaluru, Karnataka, India",
+          "url": "https://careers.kula.ai/moengage/54735-senior-customer-success-manager",
+          "updatedAt": "2026-07-16T11:18:46.000Z"
+        },
+        {
+          "id": "54758",
+          "title": "Senior Manager - Finance (Billing)",
+          "department": "Finance",
+          "location": "Bengaluru, Karnataka, India",
+          "url": "https://careers.kula.ai/moengage/54758-senior-manager-finance-billing",
+          "updatedAt": "2026-03-27T11:07:45.000Z"
+        },
+        {
+          "id": "54764",
+          "title": "Senior Software Engineer- Data Platform",
+          "department": "Engineering",
+          "location": "Bengaluru, Karnataka, India",
+          "url": "https://careers.kula.ai/moengage/54764-senior-software-engineer-data-platform",
+          "updatedAt": "2026-02-13T18:31:42.000Z"
+        },
+        {
+          "id": "54776",
+          "title": "Lead Software Engineer - DPM",
+          "department": "Engineering",
+          "location": "Bengaluru, Karnataka, India",
+          "url": "https://careers.kula.ai/moengage/54776-lead-software-engineer-dpm",
+          "updatedAt": "2026-08-18T12:16:57.000Z"
+        },
+        {
+          "id": "64967",
+          "title": "Engineering Manager - SDK",
+          "department": "Engineering",
+          "location": "Bengaluru, Karnataka, India",
+          "url": "https://careers.kula.ai/moengage/64967-engineering-manager-sdk",
+          "updatedAt": "2026-10-22T15:27:45.000Z"
+        },
+        {
+          "id": "64994",
+          "title": "IT Security Engineer",
+          "department": "Engineering",
+          "location": "Bengaluru, Karnataka, India",
+          "url": "https://careers.kula.ai/moengage/64994-it-security-engineer",
+          "updatedAt": "2026-09-18T08:47:57.000Z"
+        },
+        {
+          "id": "66922",
+          "title": "Technical Lead - SMS",
+          "department": "Other",
+          "location": "Bengaluru, Karnataka, India",
+          "url": "https://careers.kula.ai/moengage/66922-technical-lead-sms",
+          "updatedAt": "2026-11-10T06:41:25.000Z"
+        },
+        {
+          "id": "66923",
+          "title": "Accounts Receivable Specialist",
+          "department": "Accounting",
+          "location": "Bengaluru, Karnataka, India",
+          "url": "https://careers.kula.ai/moengage/66923-accounts-receivable-specialist",
+          "updatedAt": "2026-11-10T06:48:46.000Z"
+        },
+        {
+          "id": "69126",
+          "title": "Business Finance Analyst – FP&A",
+          "department": "FP&A",
+          "location": "Bengaluru, Karnataka, India",
+          "url": "https://careers.kula.ai/moengage/69126-business-finance-analyst-fp-a",
+          "updatedAt": "2026-11-15T16:05:04.000Z"
+        },
+        {
+          "id": "69364",
+          "title": "Technical Lead",
+          "department": "Other",
+          "location": "Bengaluru, Karnataka, India",
+          "url": "https://careers.kula.ai/moengage/69364-technical-lead",
+          "updatedAt": "2026-11-20T05:51:27.000Z"
+        },
+        {
+          "id": "69696",
+          "title": "Senior Software Engineer - iOS",
+          "department": "Engineering",
+          "location": "Bengaluru, Karnataka, India",
+          "url": "https://careers.kula.ai/moengage/69696-senior-software-engineer-ios",
+          "updatedAt": "2026-11-27T12:19:44.000Z"
+        },
+        {
+          "id": "69699",
+          "title": "Lead Software Engineer",
+          "department": "Engineering",
+          "location": "Bengaluru, Karnataka, India",
+          "url": "https://careers.kula.ai/moengage/69699-lead-software-engineer",
+          "updatedAt": "2026-11-27T12:31:41.000Z"
+        },
+        {
+          "id": "69721",
+          "title": "Senior Engineering Manager",
+          "department": "Engineering",
+          "location": "Bengaluru, Karnataka, India",
+          "url": "https://careers.kula.ai/moengage/69721-senior-engineering-manager",
+          "updatedAt": "2026-11-30T05:18:10.000Z"
+        },
+        {
+          "id": "70336",
+          "title": "Security Engineer - SOC",
+          "department": "Engineering",
+          "location": "Bengaluru, Karnataka, India",
+          "url": "https://careers.kula.ai/moengage/70336-security-engineer-soc",
+          "updatedAt": "2026-12-09T12:12:33.000Z"
+        },
+        {
+          "id": "70377",
+          "title": "Senior Talent Partner",
+          "department": "HR",
+          "location": "Bengaluru, Karnataka, India",
+          "url": "https://careers.kula.ai/moengage/70377-senior-talent-partner",
+          "updatedAt": "2026-12-09T08:26:19.000Z"
+        },
+        {
+          "id": "70690",
+          "title": "Manager - Talent Acquisition",
+          "department": "HR",
+          "location": "Bengaluru, Karnataka, India",
+          "url": "https://careers.kula.ai/moengage/70690-manager-talent-acquisition",
+          "updatedAt": "2026-12-11T06:44:04.000Z"
+        },
+        {
+          "id": "70722",
+          "title": "Company Secretary (CS) - Trainee",
+          "department": "Legal",
+          "location": "Bengaluru, Karnataka, India",
+          "url": "https://careers.kula.ai/moengage/70722-company-secretary-cs-trainee",
+          "updatedAt": "2026-12-11T12:17:59.000Z"
+        }
+      ]
     },
     {
       "id": "whatfix",
@@ -7085,7 +8187,7 @@
       "boardUrl": "https://whatfix.com/careers/",
       "status": "unavailable",
       "error": "No open public ATS API verified for automated checks; visit official careers page directly.",
-      "checkedAt": "2026-12-18T07:25:52.286630+00:00",
+      "checkedAt": "2026-12-18T09:00:06.960367+00:00",
       "openCount": 0,
       "jobs": []
     },
@@ -7101,7 +8203,7 @@
       "boardUrl": "https://www.amagi.com/careers",
       "status": "unavailable",
       "error": "No open public ATS API verified for automated checks; visit official careers page directly.",
-      "checkedAt": "2026-12-18T07:25:52.286636+00:00",
+      "checkedAt": "2026-12-18T09:00:06.960421+00:00",
       "openCount": 0,
       "jobs": []
     },
@@ -7117,7 +8219,7 @@
       "boardUrl": "https://www.capillarytech.com/careers/",
       "status": "unavailable",
       "error": "No open public ATS API verified for automated checks; visit official careers page directly.",
-      "checkedAt": "2026-12-18T07:25:52.286639+00:00",
+      "checkedAt": "2026-12-18T09:00:06.960430+00:00",
       "openCount": 0,
       "jobs": []
     },
@@ -7133,7 +8235,7 @@
       "boardUrl": "https://www.leadsquared.com/careers/",
       "status": "unavailable",
       "error": "No open public ATS API verified for automated checks; visit official careers page directly.",
-      "checkedAt": "2026-12-18T07:25:52.286643+00:00",
+      "checkedAt": "2026-12-18T09:00:06.960434+00:00",
       "openCount": 0,
       "jobs": []
     },
@@ -7149,7 +8251,7 @@
       "boardUrl": "https://locus.sh/careers/",
       "status": "unavailable",
       "error": "No open public ATS API verified for automated checks; visit official careers page directly.",
-      "checkedAt": "2026-12-18T07:25:52.286647+00:00",
+      "checkedAt": "2026-12-18T09:00:06.960436+00:00",
       "openCount": 0,
       "jobs": []
     },
@@ -7165,7 +8267,7 @@
       "boardUrl": "https://yellow.ai/careers/",
       "status": "unavailable",
       "error": "No open public ATS API verified for automated checks; visit official careers page directly.",
-      "checkedAt": "2026-12-18T07:25:52.286650+00:00",
+      "checkedAt": "2026-12-18T09:00:06.960478+00:00",
       "openCount": 0,
       "jobs": []
     },
@@ -7181,7 +8283,7 @@
       "boardUrl": "https://exotel.com/careers/",
       "status": "unavailable",
       "error": "No open public ATS API verified for automated checks; visit official careers page directly.",
-      "checkedAt": "2026-12-18T07:25:52.286653+00:00",
+      "checkedAt": "2026-12-18T09:00:06.960482+00:00",
       "openCount": 0,
       "jobs": []
     },
@@ -7197,7 +8299,7 @@
       "boardUrl": "https://www.olakrutrim.com/careers",
       "status": "unavailable",
       "error": "No open public ATS API verified for automated checks; visit official careers page directly.",
-      "checkedAt": "2026-12-18T07:25:52.286656+00:00",
+      "checkedAt": "2026-12-18T09:00:06.960486+00:00",
       "openCount": 0,
       "jobs": []
     },
@@ -7213,7 +8315,7 @@
       "boardUrl": "https://www.ultrahuman.com/careers",
       "status": "unavailable",
       "error": "No open public ATS API verified for automated checks; visit official careers page directly.",
-      "checkedAt": "2026-12-18T07:25:52.286660+00:00",
+      "checkedAt": "2026-12-18T09:00:06.960490+00:00",
       "openCount": 0,
       "jobs": []
     }
