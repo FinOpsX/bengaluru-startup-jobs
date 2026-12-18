@@ -544,10 +544,10 @@
         "domain":  "agnikul.in",
         "sector":  "SpaceTech",
         "hq":  "Chennai / Bengaluru",
-        "ats":  "unverified",
-        "slug":  "",
-        "careersUrl":  "https://agnikul.in/#/careers",
-        "boardUrl":  "https://agnikul.in/#/careers"
+        "ats":  "agnikul",
+        "slug":  "agnikul",
+        "careersUrl":  "https://agnikul.in/careers/",
+        "boardUrl":  "https://agnikul.in/careers/"
     },
     {
         "id":  "appsmith",
@@ -558,7 +558,8 @@
         "ats":  "unverified",
         "slug":  "",
         "careersUrl":  "https://www.appsmith.com/careers",
-        "boardUrl":  "https://www.appsmith.com/careers"
+        "boardUrl":  "https://www.appsmith.com/careers",
+        "unavailableReason":  "Official careers page links only to a Google Form with no public job listings feed."
     },
     {
         "id":  "ather",
@@ -569,7 +570,8 @@
         "ats":  "unverified",
         "slug":  "",
         "careersUrl":  "https://www.atherenergy.com/careers",
-        "boardUrl":  "https://www.atherenergy.com/careers"
+        "boardUrl":  "https://www.atherenergy.com/careers",
+        "unavailableReason":  "Automated checks blocked by WAF (HTTP 403) on official careers page; visit directly."
     },
     {
         "id":  "cred",
@@ -577,10 +579,10 @@
         "domain":  "cred.club",
         "sector":  "Fintech",
         "hq":  "Bengaluru",
-        "ats":  "unverified",
-        "slug":  "",
+        "ats":  "cred",
+        "slug":  "cred",
         "careersUrl":  "https://careers.cred.club/",
-        "boardUrl":  "https://careers.cred.club/"
+        "boardUrl":  "https://jobs.lever.co/cred"
     },
     {
         "id":  "swiggy",
@@ -599,10 +601,10 @@
         "domain":  "phonepe.com",
         "sector":  "Fintech \u0026 Payments",
         "hq":  "Bengaluru",
-        "ats":  "unverified",
-        "slug":  "",
-        "careersUrl":  "https://www.phonepe.com/careers/",
-        "boardUrl":  "https://www.phonepe.com/careers/"
+        "ats":  "phonepe",
+        "slug":  "phonepe",
+        "careersUrl":  "https://www.phonepe.com/careers/job-openings/",
+        "boardUrl":  "https://www.phonepe.com/careers/job-openings/"
     },
     {
         "id":  "meesho",
@@ -635,7 +637,8 @@
         "ats":  "unverified",
         "slug":  "",
         "careersUrl":  "https://www.zeptonow.com/careers",
-        "boardUrl":  "https://www.zeptonow.com/careers"
+        "boardUrl":  "https://www.zeptonow.com/careers",
+        "unavailableReason":  "Protected by AWS WAF challenge (HTTP 202 empty body) blocking automated checks."
     },
     {
         "id":  "postman",
@@ -643,10 +646,10 @@
         "domain":  "postman.com",
         "sector":  "DevTools SaaS",
         "hq":  "Bengaluru",
-        "ats":  "unverified",
-        "slug":  "",
-        "careersUrl":  "https://www.postman.com/careers/",
-        "boardUrl":  "https://www.postman.com/careers/"
+        "ats":  "workday",
+        "slug":  "postman.wd108.myworkdayjobs.com|postman|careers",
+        "careersUrl":  "https://www.postman.com/company/careers/",
+        "boardUrl":  "https://postman.wd108.myworkdayjobs.com/careers"
     },
     {
         "id":  "licious",
@@ -654,10 +657,10 @@
         "domain":  "licious.in",
         "sector":  "D2C FoodTech",
         "hq":  "Bengaluru",
-        "ats":  "unverified",
-        "slug":  "",
-        "careersUrl":  "https://www.licious.in/careers",
-        "boardUrl":  "https://www.licious.in/careers"
+        "ats":  "mynexthire",
+        "slug":  "licious",
+        "careersUrl":  "https://www.licious.in/careers/jobs",
+        "boardUrl":  "https://licious.mynexthire.com/employer/jobs/careers"
     },
     {
         "id":  "flipkart",
@@ -668,7 +671,8 @@
         "ats":  "unverified",
         "slug":  "",
         "careersUrl":  "https://www.flipkartcareers.com/",
-        "boardUrl":  "https://www.flipkartcareers.com/"
+        "boardUrl":  "https://www.flipkartcareers.com/",
+        "unavailableReason":  "TurboHire ATS (flipkart.turbohire.co) sets robots.txt Disallow: / and Crawl-delay: 3600; automated fetching prohibited by policy."
     },
     {
         "id":  "olaelectric",
@@ -679,7 +683,8 @@
         "ats":  "unverified",
         "slug":  "",
         "careersUrl":  "https://www.olaelectric.com/careers",
-        "boardUrl":  "https://www.olaelectric.com/careers"
+        "boardUrl":  "https://www.olaelectric.com/careers",
+        "unavailableReason":  "TurboHire ATS sets robots.txt Disallow: /; automated fetching prohibited by policy."
     },
     {
         "id":  "rapido",
@@ -690,7 +695,8 @@
         "ats":  "unverified",
         "slug":  "",
         "careersUrl":  "https://www.rapido.bike/Careers",
-        "boardUrl":  "https://www.rapido.bike/Careers"
+        "boardUrl":  "https://www.rapido.bike/Careers",
+        "unavailableReason":  "Darwinbox portal protected by Cloudflare Turnstile CAPTCHA and HTTP 403; cannot automate."
     },
     {
         "id":  "yulu",
@@ -701,7 +707,8 @@
         "ats":  "unverified",
         "slug":  "",
         "careersUrl":  "https://www.yulu.bike/careers",
-        "boardUrl":  "https://www.yulu.bike/careers"
+        "boardUrl":  "https://www.yulu.bike/careers",
+        "unavailableReason":  "Official careers page exposes no public structured job feed or open ATS endpoint."
     },
     {
         "id":  "bigbasket",
@@ -712,7 +719,8 @@
         "ats":  "unverified",
         "slug":  "",
         "careersUrl":  "https://careers.bigbasket.com/",
-        "boardUrl":  "https://careers.bigbasket.com/"
+        "boardUrl":  "https://careers.bigbasket.com/",
+        "unavailableReason":  "Darwinbox / careers portal protected by WAF / Cloudflare bot check (HTTP 403)."
     },
     {
         "id":  "myntra",
@@ -723,7 +731,8 @@
         "ats":  "unverified",
         "slug":  "",
         "careersUrl":  "https://careers.myntra.com/",
-        "boardUrl":  "https://careers.myntra.com/"
+        "boardUrl":  "https://careers.myntra.com/",
+        "unavailableReason":  "Protected by BotD bot detector and reCAPTCHA on careers.myntra.com; cannot automate."
     },
     {
         "id":  "udaan",
@@ -734,7 +743,8 @@
         "ats":  "unverified",
         "slug":  "",
         "careersUrl":  "https://udaan.com/careers",
-        "boardUrl":  "https://udaan.com/careers"
+        "boardUrl":  "https://udaan.com/careers",
+        "unavailableReason":  "Official careers portal (careers.udaan.com) timed out with no accessible public jobs feed."
     },
     {
         "id":  "zetwerk",
@@ -742,8 +752,8 @@
         "domain":  "zetwerk.com",
         "sector":  "Manufacturing Tech",
         "hq":  "Bengaluru",
-        "ats":  "unverified",
-        "slug":  "",
+        "ats":  "zetwerk",
+        "slug":  "zetwerk",
         "careersUrl":  "https://www.zetwerk.com/careers/",
         "boardUrl":  "https://www.zetwerk.com/careers/"
     },
@@ -753,10 +763,10 @@
         "domain":  "sharechat.com",
         "sector":  "Social \u0026 Media",
         "hq":  "Bengaluru",
-        "ats":  "unverified",
-        "slug":  "",
+        "ats":  "mynexthire",
+        "slug":  "sharechat",
         "careersUrl":  "https://sharechat.com/careers",
-        "boardUrl":  "https://sharechat.com/careers"
+        "boardUrl":  "https://sharechat.mynexthire.com/employer/jobs/careers"
     },
     {
         "id":  "cultfit",
@@ -764,10 +774,10 @@
         "domain":  "cult.fit",
         "sector":  "Health \u0026 Fitness",
         "hq":  "Bengaluru",
-        "ats":  "unverified",
-        "slug":  "",
+        "ats":  "zwayam",
+        "slug":  "careers.cult.fit|MTU0NzA=|/cult/jobview/",
         "careersUrl":  "https://www.cult.fit/careers",
-        "boardUrl":  "https://www.cult.fit/careers"
+        "boardUrl":  "https://careers.cult.fit/cult/"
     },
     {
         "id":  "wakefit",
@@ -778,7 +788,8 @@
         "ats":  "unverified",
         "slug":  "",
         "careersUrl":  "https://www.wakefit.co/careers",
-        "boardUrl":  "https://www.wakefit.co/careers"
+        "boardUrl":  "https://www.wakefit.co/careers",
+        "unavailableReason":  "Official careers site protected by WAF (HTTP 403); cannot automate."
     },
     {
         "id":  "porter",
@@ -789,7 +800,8 @@
         "ats":  "unverified",
         "slug":  "",
         "careersUrl":  "https://porter.in/careers",
-        "boardUrl":  "https://porter.in/careers"
+        "boardUrl":  "https://porter.in/careers",
+        "unavailableReason":  "porter.in/robots.txt sets Disallow: / and uses protected Darwinbox portal."
     },
     {
         "id":  "shadowfax",
@@ -797,8 +809,8 @@
         "domain":  "shadowfax.in",
         "sector":  "Logistics Tech",
         "hq":  "Bengaluru",
-        "ats":  "unverified",
-        "slug":  "",
+        "ats":  "shadowfax",
+        "slug":  "shadowfax",
         "careersUrl":  "https://www.shadowfax.in/careers",
         "boardUrl":  "https://www.shadowfax.in/careers"
     },
@@ -808,10 +820,10 @@
         "domain":  "ninjacart.in",
         "sector":  "AgriTech",
         "hq":  "Bengaluru",
-        "ats":  "unverified",
-        "slug":  "",
-        "careersUrl":  "https://ninjacart.in/careers/",
-        "boardUrl":  "https://ninjacart.in/careers/"
+        "ats":  "freshteam",
+        "slug":  "ninjacart",
+        "careersUrl":  "https://ninjacart.com/careers/",
+        "boardUrl":  "https://ninjacart.freshteam.com/jobs"
     },
     {
         "id":  "jupiter",
@@ -819,10 +831,10 @@
         "domain":  "jupiter.money",
         "sector":  "Fintech \u0026 Banking",
         "hq":  "Bengaluru",
-        "ats":  "unverified",
-        "slug":  "",
+        "ats":  "keka",
+        "slug":  "jupiter",
         "careersUrl":  "https://jupiter.money/careers/",
-        "boardUrl":  "https://jupiter.money/careers/"
+        "boardUrl":  "https://jupiter.keka.com/careers"
     },
     {
         "id":  "fimoney",
@@ -855,7 +867,8 @@
         "ats":  "unverified",
         "slug":  "",
         "careersUrl":  "https://navi.com/careers",
-        "boardUrl":  "https://navi.com/careers"
+        "boardUrl":  "https://navi.com/careers",
+        "unavailableReason":  "TurboHire ATS sets robots.txt Disallow: /; automated fetching prohibited by policy."
     },
     {
         "id":  "juspay",
@@ -863,10 +876,10 @@
         "domain":  "juspay.in",
         "sector":  "Fintech Payments",
         "hq":  "Bengaluru",
-        "ats":  "unverified",
-        "slug":  "",
-        "careersUrl":  "https://juspay.in/careers",
-        "boardUrl":  "https://juspay.in/careers"
+        "ats":  "juspay",
+        "slug":  "juspay",
+        "careersUrl":  "https://juspay.io/careers",
+        "boardUrl":  "https://joinus.juspay.in/"
     },
     {
         "id":  "smallcase",
@@ -874,10 +887,10 @@
         "domain":  "smallcase.com",
         "sector":  "WealthTech",
         "hq":  "Bengaluru",
-        "ats":  "unverified",
-        "slug":  "",
-        "careersUrl":  "https://www.smallcase.com/careers/",
-        "boardUrl":  "https://www.smallcase.com/careers/"
+        "ats":  "freshteam",
+        "slug":  "smallcase",
+        "careersUrl":  "https://www.smallcase.com/",
+        "boardUrl":  "https://smallcase.freshteam.com/jobs"
     },
     {
         "id":  "setu",
@@ -888,7 +901,8 @@
         "ats":  "unverified",
         "slug":  "",
         "careersUrl":  "https://setu.co/careers",
-        "boardUrl":  "https://setu.co/careers"
+        "boardUrl":  "https://setu.co/careers",
+        "unavailableReason":  "TurboHire ATS sets robots.txt Disallow: /; automated fetching prohibited by policy."
     },
     {
         "id":  "khatabook",
@@ -899,7 +913,8 @@
         "ats":  "unverified",
         "slug":  "",
         "careersUrl":  "https://khatabook.com/careers",
-        "boardUrl":  "https://khatabook.com/careers"
+        "boardUrl":  "https://khatabook.com/careers",
+        "unavailableReason":  "khatabook.com/robots.txt sets Disallow: /; automated fetching prohibited by policy."
     },
     {
         "id":  "kreditbee",
@@ -910,7 +925,8 @@
         "ats":  "unverified",
         "slug":  "",
         "careersUrl":  "https://www.kreditbee.in/careers",
-        "boardUrl":  "https://www.kreditbee.in/careers"
+        "boardUrl":  "https://www.kreditbee.in/careers",
+        "unavailableReason":  "Darwinbox portal (kreditbee.darwinbox.in) blocks automated API calls with Cloudflare HTTP 403."
     },
     {
         "id":  "rupeek",
@@ -921,7 +937,8 @@
         "ats":  "unverified",
         "slug":  "",
         "careersUrl":  "https://rupeek.com/careers",
-        "boardUrl":  "https://rupeek.com/careers"
+        "boardUrl":  "https://rupeek.com/careers",
+        "unavailableReason":  "Official careers site protected by WAF (HTTP 403); cannot automate."
     },
     {
         "id":  "dezerv",
@@ -929,10 +946,10 @@
         "domain":  "dezerv.in",
         "sector":  "WealthTech",
         "hq":  "Mumbai / Bengaluru",
-        "ats":  "unverified",
-        "slug":  "",
+        "ats":  "dezerv",
+        "slug":  "dezerv",
         "careersUrl":  "https://www.dezerv.in/careers/",
-        "boardUrl":  "https://www.dezerv.in/careers/"
+        "boardUrl":  "https://scout.dezerv.in/careers"
     },
     {
         "id":  "zeta",
@@ -940,10 +957,10 @@
         "domain":  "zeta.tech",
         "sector":  "Banking Tech",
         "hq":  "Bengaluru",
-        "ats":  "unverified",
-        "slug":  "",
+        "ats":  "lever",
+        "slug":  "zeta",
         "careersUrl":  "https://www.zeta.tech/careers/",
-        "boardUrl":  "https://www.zeta.tech/careers/"
+        "boardUrl":  "https://jobs.lever.co/zeta"
     },
     {
         "id":  "sprinto",
@@ -954,7 +971,8 @@
         "ats":  "unverified",
         "slug":  "",
         "careersUrl":  "https://sprinto.com/careers/",
-        "boardUrl":  "https://sprinto.com/careers/"
+        "boardUrl":  "https://sprinto.com/careers/",
+        "unavailableReason":  "Official careers site protected by WAF (HTTP 403); cannot automate."
     },
     {
         "id":  "hasura",
@@ -962,10 +980,10 @@
         "domain":  "hasura.io",
         "sector":  "Developer Tools",
         "hq":  "Bengaluru",
-        "ats":  "unverified",
-        "slug":  "",
-        "careersUrl":  "https://hasura.io/careers/",
-        "boardUrl":  "https://hasura.io/careers/"
+        "ats":  "gem",
+        "slug":  "promptql",
+        "careersUrl":  "https://promptql.io/careers",
+        "boardUrl":  "https://jobs.gem.com/promptql"
     },
     {
         "id":  "browserstack",
@@ -973,10 +991,10 @@
         "domain":  "browserstack.com",
         "sector":  "Developer Tools",
         "hq":  "Mumbai / Bengaluru",
-        "ats":  "unverified",
-        "slug":  "",
+        "ats":  "workday",
+        "slug":  "browserstack.wd3.myworkdayjobs.com|browserstack|External",
         "careersUrl":  "https://www.browserstack.com/careers",
-        "boardUrl":  "https://www.browserstack.com/careers"
+        "boardUrl":  "https://browserstack.wd3.myworkdayjobs.com/External"
     },
     {
         "id":  "chargebee",
@@ -987,7 +1005,8 @@
         "ats":  "unverified",
         "slug":  "",
         "careersUrl":  "https://www.chargebee.com/company/careers/",
-        "boardUrl":  "https://www.chargebee.com/company/careers/"
+        "boardUrl":  "https://www.chargebee.com/company/careers/",
+        "unavailableReason":  "Official careers page links only to LinkedIn Jobs, which is excluded by policy."
     },
     {
         "id":  "moengage",
@@ -1006,10 +1025,10 @@
         "domain":  "whatfix.com",
         "sector":  "Digital Adoption SaaS",
         "hq":  "Bengaluru",
-        "ats":  "unverified",
-        "slug":  "",
+        "ats":  "trakstar",
+        "slug":  "whatfix101",
         "careersUrl":  "https://whatfix.com/careers/",
-        "boardUrl":  "https://whatfix.com/careers/"
+        "boardUrl":  "https://whatfix101.hire.trakstar.com/"
     },
     {
         "id":  "amagi",
@@ -1017,10 +1036,10 @@
         "domain":  "amagi.com",
         "sector":  "Media SaaS",
         "hq":  "Bengaluru",
-        "ats":  "unverified",
-        "slug":  "",
+        "ats":  "mynexthire",
+        "slug":  "amagi",
         "careersUrl":  "https://www.amagi.com/careers",
-        "boardUrl":  "https://www.amagi.com/careers"
+        "boardUrl":  "https://amagi.mynexthire.com/employer/jobs/careers"
     },
     {
         "id":  "capillary",
@@ -1031,7 +1050,8 @@
         "ats":  "unverified",
         "slug":  "",
         "careersUrl":  "https://www.capillarytech.com/careers/",
-        "boardUrl":  "https://www.capillarytech.com/careers/"
+        "boardUrl":  "https://www.capillarytech.com/careers/",
+        "unavailableReason":  "Official careers site protected by Cloudflare WAF (HTTP 403); cannot automate."
     },
     {
         "id":  "leadsquared",
@@ -1042,7 +1062,8 @@
         "ats":  "unverified",
         "slug":  "",
         "careersUrl":  "https://www.leadsquared.com/careers/",
-        "boardUrl":  "https://www.leadsquared.com/careers/"
+        "boardUrl":  "https://www.leadsquared.com/careers/",
+        "unavailableReason":  "Official careers site protected by WAF (HTTP 403); cannot automate."
     },
     {
         "id":  "locus",
@@ -1053,7 +1074,8 @@
         "ats":  "unverified",
         "slug":  "",
         "careersUrl":  "https://locus.sh/careers/",
-        "boardUrl":  "https://locus.sh/careers/"
+        "boardUrl":  "https://locus.sh/careers/",
+        "unavailableReason":  "Darwinbox portal protected by Cloudflare / HTTP 403; cannot automate."
     },
     {
         "id":  "yellowai",
@@ -1061,10 +1083,10 @@
         "domain":  "yellow.ai",
         "sector":  "Conversational AI",
         "hq":  "Bengaluru",
-        "ats":  "unverified",
-        "slug":  "",
-        "careersUrl":  "https://yellow.ai/careers/",
-        "boardUrl":  "https://yellow.ai/careers/"
+        "ats":  "zoho_rss",
+        "slug":  "careers.yellow.ai",
+        "careersUrl":  "https://careers.yellow.ai/jobs/Careers",
+        "boardUrl":  "https://careers.yellow.ai/jobs/Careers"
     },
     {
         "id":  "exotel",
@@ -1072,10 +1094,10 @@
         "domain":  "exotel.com",
         "sector":  "Cloud Telephony",
         "hq":  "Bengaluru",
-        "ats":  "unverified",
-        "slug":  "",
-        "careersUrl":  "https://exotel.com/careers/",
-        "boardUrl":  "https://exotel.com/careers/"
+        "ats":  "trakstar",
+        "slug":  "exotel",
+        "careersUrl":  "https://exotel.com/about-us/careers/",
+        "boardUrl":  "https://exotel.hire.trakstar.com/"
     },
     {
         "id":  "krutrim",
@@ -1085,8 +1107,9 @@
         "hq":  "Bengaluru",
         "ats":  "unverified",
         "slug":  "",
-        "careersUrl":  "https://www.olakrutrim.com/careers",
-        "boardUrl":  "https://www.olakrutrim.com/careers"
+        "careersUrl":  "https://ai-labs.olakrutrim.com/",
+        "boardUrl":  "https://ai-labs.olakrutrim.com/",
+        "unavailableReason":  "olakrutrim.com/careers returns 404 and ai-labs.olakrutrim.com exposes no public job feed."
     },
     {
         "id":  "ultrahuman",
@@ -1097,6 +1120,7 @@
         "ats":  "unverified",
         "slug":  "",
         "careersUrl":  "https://www.ultrahuman.com/careers",
-        "boardUrl":  "https://www.ultrahuman.com/careers"
+        "boardUrl":  "https://www.ultrahuman.com/careers",
+        "unavailableReason":  "Returns HTTP 429 rate limiting and Zoho Recruit feed reports joblist removed."
     }
 ]
