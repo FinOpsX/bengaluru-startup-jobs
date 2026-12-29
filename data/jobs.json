@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "lastCheckedAt": "2026-12-28T08:56:46.811942+00:00",
+  "lastCheckedAt": "2026-12-29T08:55:22.757502+00:00",
   "totalCompanies": 100,
   "availableCompanies": 76,
   "unavailableCompanies": 24,
-  "totalBengaluruJobs": 1239,
+  "totalBengaluruJobs": 1243,
   "companies": [
     {
       "id": "razorpay",
@@ -18,11 +18,11 @@
       "boardUrl": "https://job-boards.greenhouse.io/razorpaysoftwareprivatelimited",
       "status": "ok",
       "error": null,
-      "checkedAt": "2026-12-28T08:55:18.664835+00:00",
-      "lastSuccessAt": "2026-12-28T08:55:18.664835+00:00",
+      "checkedAt": "2026-12-29T08:53:51.966171+00:00",
+      "lastSuccessAt": "2026-12-29T08:53:51.966171+00:00",
       "lastAttemptStatus": "ok",
       "stale": false,
-      "openCount": 17,
+      "openCount": 22,
       "jobs": [
         {
           "id": "4759115005",
@@ -41,12 +41,28 @@
           "updatedAt": "2026-12-28T01:37:10-05:00"
         },
         {
-          "id": "4741222005",
-          "title": "Lead Communication Designer",
+          "id": "4759101005",
+          "title": "Associate, Performance Marketing",
           "department": "Marketing",
           "location": "Bengaluru",
-          "url": "https://job-boards.greenhouse.io/razorpaysoftwareprivatelimited/jobs/4741222005",
-          "updatedAt": "2026-11-23T08:59:09-05:00"
+          "url": "https://job-boards.greenhouse.io/razorpaysoftwareprivatelimited/jobs/4759101005",
+          "updatedAt": "2026-12-29T01:46:21-05:00"
+        },
+        {
+          "id": "4766159005",
+          "title": "Business Analyst",
+          "department": "Operations",
+          "location": "Bengaluru",
+          "url": "https://job-boards.greenhouse.io/razorpaysoftwareprivatelimited/jobs/4766159005",
+          "updatedAt": "2026-12-29T01:08:52-05:00"
+        },
+        {
+          "id": "4754447005",
+          "title": "Communication Designer",
+          "department": "Marketing",
+          "location": "Bengaluru",
+          "url": "https://job-boards.greenhouse.io/razorpaysoftwareprivatelimited/jobs/4754447005",
+          "updatedAt": "2026-12-28T04:07:14-05:00"
         },
         {
           "id": "4744101005",
@@ -55,6 +71,22 @@
           "location": "Bengaluru",
           "url": "https://job-boards.greenhouse.io/razorpaysoftwareprivatelimited/jobs/4744101005",
           "updatedAt": "2026-10-19T05:20:50-04:00"
+        },
+        {
+          "id": "4767143005",
+          "title": "Lead Software Development Engineer",
+          "department": "Engineering",
+          "location": "Bengaluru",
+          "url": "https://job-boards.greenhouse.io/razorpaysoftwareprivatelimited/jobs/4767143005",
+          "updatedAt": "2026-12-28T05:17:23-05:00"
+        },
+        {
+          "id": "4767128005",
+          "title": "Manager, Cross Border",
+          "department": "Other",
+          "location": "Bengaluru",
+          "url": "https://job-boards.greenhouse.io/razorpaysoftwareprivatelimited/jobs/4767128005",
+          "updatedAt": "2026-12-28T04:45:26-05:00"
         },
         {
           "id": "4757185005",
@@ -129,12 +161,12 @@
           "updatedAt": "2026-12-17T03:00:21-05:00"
         },
         {
-          "id": "4749341005",
+          "id": "4694507005",
           "title": "Senior Product Manager",
           "department": "Product",
           "location": "Bengaluru",
-          "url": "https://job-boards.greenhouse.io/razorpaysoftwareprivatelimited/jobs/4749341005",
-          "updatedAt": "2026-12-08T01:21:50-05:00"
+          "url": "https://job-boards.greenhouse.io/razorpaysoftwareprivatelimited/jobs/4694507005",
+          "updatedAt": "2026-12-22T02:01:21-05:00"
         },
         {
           "id": "4749337005",
@@ -145,12 +177,12 @@
           "updatedAt": "2026-12-14T06:45:13-05:00"
         },
         {
-          "id": "4694507005",
+          "id": "4749341005",
           "title": "Senior Product Manager",
           "department": "Product",
           "location": "Bengaluru",
-          "url": "https://job-boards.greenhouse.io/razorpaysoftwareprivatelimited/jobs/4694507005",
-          "updatedAt": "2026-12-22T02:01:21-05:00"
+          "url": "https://job-boards.greenhouse.io/razorpaysoftwareprivatelimited/jobs/4749341005",
+          "updatedAt": "2026-12-08T01:21:50-05:00"
         },
         {
           "id": "4762418005",
@@ -159,6 +191,14 @@
           "location": "Bengaluru",
           "url": "https://job-boards.greenhouse.io/razorpaysoftwareprivatelimited/jobs/4762418005",
           "updatedAt": "2026-12-15T04:42:40-05:00"
+        },
+        {
+          "id": "4767141005",
+          "title": "Senior Software Development Engineer",
+          "department": "Engineering",
+          "location": "Bengaluru",
+          "url": "https://job-boards.greenhouse.io/razorpaysoftwareprivatelimited/jobs/4767141005",
+          "updatedAt": "2026-12-29T01:43:19-05:00"
         }
       ]
     },
@@ -174,8 +214,8 @@
       "boardUrl": "https://boards.greenhouse.io/groww",
       "status": "ok",
       "error": null,
-      "checkedAt": "2026-12-28T08:55:19.061250+00:00",
-      "lastSuccessAt": "2026-12-28T08:55:19.061250+00:00",
+      "checkedAt": "2026-12-29T08:53:52.293736+00:00",
+      "lastSuccessAt": "2026-12-29T08:53:52.293736+00:00",
       "lastAttemptStatus": "ok",
       "stale": false,
       "openCount": 8,
@@ -258,11 +298,11 @@
       "boardUrl": "https://careers.kula.ai/cashfree",
       "status": "ok",
       "error": null,
-      "checkedAt": "2026-12-28T08:55:19.383684+00:00",
-      "lastSuccessAt": "2026-12-28T08:55:19.383684+00:00",
+      "checkedAt": "2026-12-29T08:53:52.592217+00:00",
+      "lastSuccessAt": "2026-12-29T08:53:52.592217+00:00",
       "lastAttemptStatus": "ok",
       "stale": false,
-      "openCount": 36,
+      "openCount": 39,
       "jobs": [
         {
           "id": "4467",
@@ -425,6 +465,22 @@
           "updatedAt": "2026-08-04T15:22:18.000Z"
         },
         {
+          "id": "53545",
+          "title": "Manager / Senior Manager - Enterprise Business (Farming) - BLR",
+          "department": "Sales",
+          "location": "Bengaluru, Karnataka, India",
+          "url": "https://careers.kula.ai/cashfree/53545-manager-senior-manager-enterprise-business-farming-blr",
+          "updatedAt": "2026-08-24T15:04:29.000Z"
+        },
+        {
+          "id": "59299",
+          "title": "Analyst - Product Operations (Payment Gateway)",
+          "department": "Operations",
+          "location": "Bengaluru, Karnataka, India",
+          "url": "https://careers.kula.ai/cashfree/59299-analyst-product-operations-payment-gateway",
+          "updatedAt": "2026-10-01T07:33:59.000Z"
+        },
+        {
           "id": "62694",
           "title": "Technical Solution Engineer 2",
           "department": "Engineering",
@@ -551,6 +607,14 @@
           "location": "Bengaluru, Karnataka, India",
           "url": "https://careers.kula.ai/cashfree/71347-analyst-senior-analyst-training-quality",
           "updatedAt": "2026-12-22T12:14:12.000Z"
+        },
+        {
+          "id": "71833",
+          "title": "Manager Enterprise Farming - Bangalore",
+          "department": "Other",
+          "location": "Bengaluru, Karnataka, India",
+          "url": "https://careers.kula.ai/cashfree/71833-manager-enterprise-farming-bangalore",
+          "updatedAt": "2026-12-29T07:19:06.000Z"
         }
       ]
     },
@@ -566,8 +630,8 @@
       "boardUrl": "https://careers.kula.ai/slice",
       "status": "ok",
       "error": null,
-      "checkedAt": "2026-12-28T08:55:20.374184+00:00",
-      "lastSuccessAt": "2026-12-28T08:55:20.374184+00:00",
+      "checkedAt": "2026-12-29T08:53:54.553744+00:00",
+      "lastSuccessAt": "2026-12-29T08:53:54.553744+00:00",
       "lastAttemptStatus": "ok",
       "stale": false,
       "openCount": 36,
@@ -874,8 +938,8 @@
       "boardUrl": "https://careers.kula.ai/acko",
       "status": "ok",
       "error": null,
-      "checkedAt": "2026-12-28T08:55:21.355344+00:00",
-      "lastSuccessAt": "2026-12-28T08:55:21.355344+00:00",
+      "checkedAt": "2026-12-29T08:53:56.154638+00:00",
+      "lastSuccessAt": "2026-12-29T08:53:56.154638+00:00",
       "lastAttemptStatus": "ok",
       "stale": false,
       "openCount": 18,
@@ -1038,8 +1102,8 @@
       "boardUrl": "https://careers.kula.ai/plumhq",
       "status": "ok",
       "error": null,
-      "checkedAt": "2026-12-28T08:55:22.230057+00:00",
-      "lastSuccessAt": "2026-12-28T08:55:22.230057+00:00",
+      "checkedAt": "2026-12-29T08:53:58.272087+00:00",
+      "lastSuccessAt": "2026-12-29T08:53:58.272087+00:00",
       "lastAttemptStatus": "ok",
       "stale": false,
       "openCount": 28,
@@ -1282,11 +1346,11 @@
       "boardUrl": "https://careers.kula.ai/digantara",
       "status": "ok",
       "error": null,
-      "checkedAt": "2026-12-28T08:55:23.460286+00:00",
-      "lastSuccessAt": "2026-12-28T08:55:23.460286+00:00",
+      "checkedAt": "2026-12-29T08:53:59.624121+00:00",
+      "lastSuccessAt": "2026-12-29T08:53:59.624121+00:00",
       "lastAttemptStatus": "ok",
       "stale": false,
-      "openCount": 45,
+      "openCount": 46,
       "jobs": [
         {
           "id": "17611",
@@ -1577,6 +1641,14 @@
           "updatedAt": "2026-12-04T08:56:17.000Z"
         },
         {
+          "id": "70353",
+          "title": "CAD Engineer - I (Mechanical Design and Drafting)",
+          "department": "Engineering",
+          "location": "Bengaluru, Karnataka, India",
+          "url": "https://careers.kula.ai/digantara/70353-cad-engineer-i-mechanical-design-and-drafting",
+          "updatedAt": "2026-12-09T07:00:10.000Z"
+        },
+        {
           "id": "70374",
           "title": "RF Lead – Ground and Space Systems",
           "department": "Other",
@@ -1662,11 +1734,11 @@
       "boardUrl": "https://careers.kula.ai/appsforbharat",
       "status": "ok",
       "error": null,
-      "checkedAt": "2026-12-28T08:55:24.513922+00:00",
-      "lastSuccessAt": "2026-12-28T08:55:24.513922+00:00",
+      "checkedAt": "2026-12-29T08:54:01.222947+00:00",
+      "lastSuccessAt": "2026-12-29T08:54:01.222947+00:00",
       "lastAttemptStatus": "ok",
       "stale": false,
-      "openCount": 28,
+      "openCount": 26,
       "jobs": [
         {
           "id": "2422",
@@ -1757,14 +1829,6 @@
           "updatedAt": "2026-11-12T11:10:44.000Z"
         },
         {
-          "id": "69188",
-          "title": "Frontend Engineer (React & Next.js)",
-          "department": "Engineering",
-          "location": "Bangalore Division, Karnataka, India",
-          "url": "https://careers.kula.ai/appsforbharat/69188-frontend-engineer-react-next-js",
-          "updatedAt": "2026-11-17T05:34:11.000Z"
-        },
-        {
           "id": "69202",
           "title": "Product Analyst",
           "department": "Product",
@@ -1795,14 +1859,6 @@
           "location": "Bangalore Division, Karnataka, India",
           "url": "https://careers.kula.ai/appsforbharat/69678-key-account-manager-quick-commerce",
           "updatedAt": "2026-11-27T06:40:58.000Z"
-        },
-        {
-          "id": "69680",
-          "title": "Business Analyst",
-          "department": "Operations",
-          "location": "Bangalore Division, Karnataka, India",
-          "url": "https://careers.kula.ai/appsforbharat/69680-business-analyst",
-          "updatedAt": "2026-11-27T06:42:47.000Z"
         },
         {
           "id": "70094",
@@ -1906,11 +1962,11 @@
       "boardUrl": "https://careers.kula.ai/clevertap",
       "status": "ok",
       "error": null,
-      "checkedAt": "2026-12-28T08:55:25.506768+00:00",
-      "lastSuccessAt": "2026-12-28T08:55:25.506768+00:00",
+      "checkedAt": "2026-12-29T08:54:02.624640+00:00",
+      "lastSuccessAt": "2026-12-29T08:54:02.624640+00:00",
       "lastAttemptStatus": "ok",
       "stale": false,
-      "openCount": 4,
+      "openCount": 5,
       "jobs": [
         {
           "id": "64041",
@@ -1943,6 +1999,14 @@
           "location": "Bengaluru, Karnataka, India",
           "url": "https://careers.kula.ai/clevertap/71130-account-executive-farmer",
           "updatedAt": "2026-12-18T07:00:55.000Z"
+        },
+        {
+          "id": "71466",
+          "title": "Customer Success Manager",
+          "department": "Sales",
+          "location": "Bengaluru, Karnataka, India",
+          "url": "https://careers.kula.ai/clevertap/71466-customer-success-manager",
+          "updatedAt": "2026-12-24T06:42:33.000Z"
         }
       ]
     },
@@ -1958,11 +2022,11 @@
       "boardUrl": "https://careers.kula.ai/alaan",
       "status": "ok",
       "error": null,
-      "checkedAt": "2026-12-28T08:55:26.622372+00:00",
-      "lastSuccessAt": "2026-12-28T08:55:26.622372+00:00",
+      "checkedAt": "2026-12-29T08:54:04.147061+00:00",
+      "lastSuccessAt": "2026-12-29T08:54:04.147061+00:00",
       "lastAttemptStatus": "ok",
       "stale": false,
-      "openCount": 27,
+      "openCount": 24,
       "jobs": [
         {
           "id": "64399",
@@ -1979,14 +2043,6 @@
           "location": "Bengaluru, Karnataka, India",
           "url": "https://careers.kula.ai/alaan/64738-conversion-rate-optimization-cro-specialist",
           "updatedAt": "2026-10-29T09:29:03.000Z"
-        },
-        {
-          "id": "64812",
-          "title": "Senior Backend Engineer",
-          "department": "Engineering",
-          "location": "Bengaluru, Karnataka, India",
-          "url": "https://careers.kula.ai/alaan/64812-senior-backend-engineer",
-          "updatedAt": "2026-07-27T18:30:00.000Z"
         },
         {
           "id": "64822",
@@ -2011,14 +2067,6 @@
           "location": "Bengaluru, Karnataka, India",
           "url": "https://careers.kula.ai/alaan/64843-ai-engineer",
           "updatedAt": "2026-09-08T18:30:00.000Z"
-        },
-        {
-          "id": "64844",
-          "title": "Graphic Design Intern",
-          "department": "Other",
-          "location": "Bengaluru, Karnataka, India",
-          "url": "https://careers.kula.ai/alaan/64844-graphic-design-intern",
-          "updatedAt": "2026-09-27T18:30:00.000Z"
         },
         {
           "id": "64850",
@@ -2067,14 +2115,6 @@
           "location": "Bengaluru, Karnataka, India",
           "url": "https://careers.kula.ai/alaan/64891-paralegal",
           "updatedAt": "2026-09-22T18:30:00.000Z"
-        },
-        {
-          "id": "64892",
-          "title": "Webflow Developer Intern",
-          "department": "Engineering",
-          "location": "Bengaluru, Karnataka, India",
-          "url": "https://careers.kula.ai/alaan/64892-webflow-developer-intern",
-          "updatedAt": "2026-09-28T18:30:00.000Z"
         },
         {
           "id": "64922",
@@ -2194,8 +2234,8 @@
       "boardUrl": "https://careers.kula.ai/rocketlane",
       "status": "ok",
       "error": null,
-      "checkedAt": "2026-12-28T08:55:27.482719+00:00",
-      "lastSuccessAt": "2026-12-28T08:55:27.482719+00:00",
+      "checkedAt": "2026-12-29T08:54:05.578761+00:00",
+      "lastSuccessAt": "2026-12-29T08:54:05.578761+00:00",
       "lastAttemptStatus": "ok",
       "stale": false,
       "openCount": 0,
@@ -2213,8 +2253,8 @@
       "boardUrl": "https://jobs.lever.co/hevodata",
       "status": "ok",
       "error": null,
-      "checkedAt": "2026-12-28T08:55:28.431727+00:00",
-      "lastSuccessAt": "2026-12-28T08:55:28.431727+00:00",
+      "checkedAt": "2026-12-29T08:54:06.970978+00:00",
+      "lastSuccessAt": "2026-12-29T08:54:06.970978+00:00",
       "lastAttemptStatus": "ok",
       "stale": false,
       "openCount": 33,
@@ -2497,11 +2537,11 @@
       "boardUrl": "https://jobs.ashbyhq.com/sarvam",
       "status": "ok",
       "error": null,
-      "checkedAt": "2026-12-28T08:55:30.387082+00:00",
-      "lastSuccessAt": "2026-12-28T08:55:30.387082+00:00",
+      "checkedAt": "2026-12-29T08:54:08.951374+00:00",
+      "lastSuccessAt": "2026-12-29T08:54:08.951374+00:00",
       "lastAttemptStatus": "ok",
       "stale": false,
-      "openCount": 32,
+      "openCount": 33,
       "jobs": [
         {
           "id": "8b30dcf1-cfa4-46a8-b6be-eb67c314c094",
@@ -2552,28 +2592,12 @@
           "updatedAt": "2026-06-03T17:13:12.117+00:00"
         },
         {
-          "id": "fcb15601-6440-41f7-aa79-b9992057a4b2",
-          "title": "Platform Engineer, AI Infrastructure",
-          "department": "Engineering",
-          "location": "Bengaluru",
-          "url": "https://jobs.ashbyhq.com/sarvam/fcb15601-6440-41f7-aa79-b9992057a4b2",
-          "updatedAt": "2026-06-29T08:51:22.501+00:00"
-        },
-        {
           "id": "72783205-b637-4431-9a0e-676a8223b063",
           "title": "Performance Engineer, Kernels",
           "department": "Engineering",
           "location": "Bengaluru",
           "url": "https://jobs.ashbyhq.com/sarvam/72783205-b637-4431-9a0e-676a8223b063",
           "updatedAt": "2026-08-10T06:26:37.057+00:00"
-        },
-        {
-          "id": "7d2faba2-21a1-4a8a-aff5-f708a6959195",
-          "title": "Performance Engineer, Inference",
-          "department": "Engineering",
-          "location": "Bengaluru",
-          "url": "https://jobs.ashbyhq.com/sarvam/7d2faba2-21a1-4a8a-aff5-f708a6959195",
-          "updatedAt": "2026-08-10T06:33:05.030+00:00"
         },
         {
           "id": "d2d593e6-be5a-4431-b1fa-86f18d1c7edf",
@@ -2758,6 +2782,30 @@
           "location": "Bengaluru",
           "url": "https://jobs.ashbyhq.com/sarvam/1188bedf-ec6b-4e3a-88a7-fa5eae91687f",
           "updatedAt": "2026-12-17T09:29:48.533+00:00"
+        },
+        {
+          "id": "c2e2e658-aa79-4805-a5ca-b33b9092b75b",
+          "title": "Senior iOS Engineer, Kivi",
+          "department": "Engineering",
+          "location": "Bengaluru",
+          "url": "https://jobs.ashbyhq.com/sarvam/c2e2e658-aa79-4805-a5ca-b33b9092b75b",
+          "updatedAt": "2026-12-28T11:18:54.515+00:00"
+        },
+        {
+          "id": "9b015b98-4dc8-4e28-9ea8-15152157a87e",
+          "title": "Customer Experience Intern",
+          "department": "Customer Support",
+          "location": "Bengaluru",
+          "url": "https://jobs.ashbyhq.com/sarvam/9b015b98-4dc8-4e28-9ea8-15152157a87e",
+          "updatedAt": "2026-12-28T09:39:42.811+00:00"
+        },
+        {
+          "id": "ea60e03a-dc05-4fe3-818e-f94f98404e19",
+          "title": "Full Stack Engineer, Kivi",
+          "department": "Engineering",
+          "location": "Bengaluru",
+          "url": "https://jobs.ashbyhq.com/sarvam/ea60e03a-dc05-4fe3-818e-f94f98404e19",
+          "updatedAt": "2026-12-28T11:25:11.824+00:00"
         }
       ]
     },
@@ -2773,8 +2821,8 @@
       "boardUrl": "https://boards.greenhouse.io/inmobi",
       "status": "ok",
       "error": null,
-      "checkedAt": "2026-12-28T08:55:30.669060+00:00",
-      "lastSuccessAt": "2026-12-28T08:55:30.669060+00:00",
+      "checkedAt": "2026-12-29T08:54:09.235951+00:00",
+      "lastSuccessAt": "2026-12-29T08:54:09.235951+00:00",
       "lastAttemptStatus": "ok",
       "stale": false,
       "openCount": 29,
@@ -3025,8 +3073,8 @@
       "boardUrl": "https://boards.greenhouse.io/glance",
       "status": "ok",
       "error": null,
-      "checkedAt": "2026-12-28T08:55:30.955981+00:00",
-      "lastSuccessAt": "2026-12-28T08:55:30.955981+00:00",
+      "checkedAt": "2026-12-29T08:54:09.545234+00:00",
+      "lastSuccessAt": "2026-12-29T08:54:09.545234+00:00",
       "lastAttemptStatus": "ok",
       "stale": false,
       "openCount": 11,
@@ -3133,8 +3181,8 @@
       "boardUrl": "https://jobs.ashbyhq.com/headout",
       "status": "ok",
       "error": null,
-      "checkedAt": "2026-12-28T08:55:31.240576+00:00",
-      "lastSuccessAt": "2026-12-28T08:55:31.240576+00:00",
+      "checkedAt": "2026-12-29T08:54:09.850204+00:00",
+      "lastSuccessAt": "2026-12-29T08:54:09.850204+00:00",
       "lastAttemptStatus": "ok",
       "stale": false,
       "openCount": 5,
@@ -3193,8 +3241,8 @@
       "boardUrl": "https://boards.greenhouse.io/commerceiq",
       "status": "ok",
       "error": null,
-      "checkedAt": "2026-12-28T08:55:31.513787+00:00",
-      "lastSuccessAt": "2026-12-28T08:55:31.513787+00:00",
+      "checkedAt": "2026-12-29T08:54:10.212078+00:00",
+      "lastSuccessAt": "2026-12-29T08:54:10.212078+00:00",
       "lastAttemptStatus": "ok",
       "stale": false,
       "openCount": 8,
@@ -3277,8 +3325,8 @@
       "boardUrl": "https://boards.greenhouse.io/karya",
       "status": "ok",
       "error": null,
-      "checkedAt": "2026-12-28T08:55:31.815968+00:00",
-      "lastSuccessAt": "2026-12-28T08:55:31.815968+00:00",
+      "checkedAt": "2026-12-29T08:54:10.526479+00:00",
+      "lastSuccessAt": "2026-12-29T08:54:10.526479+00:00",
       "lastAttemptStatus": "ok",
       "stale": false,
       "openCount": 32,
@@ -3553,8 +3601,8 @@
       "boardUrl": "https://jobs.ashbyhq.com/bolna",
       "status": "ok",
       "error": null,
-      "checkedAt": "2026-12-28T08:55:32.105180+00:00",
-      "lastSuccessAt": "2026-12-28T08:55:32.105180+00:00",
+      "checkedAt": "2026-12-29T08:54:10.830027+00:00",
+      "lastSuccessAt": "2026-12-29T08:54:10.830027+00:00",
       "lastAttemptStatus": "ok",
       "stale": false,
       "openCount": 10,
@@ -3653,8 +3701,8 @@
       "boardUrl": "https://jobs.ashbyhq.com/composio",
       "status": "ok",
       "error": null,
-      "checkedAt": "2026-12-28T08:55:32.381876+00:00",
-      "lastSuccessAt": "2026-12-28T08:55:32.381876+00:00",
+      "checkedAt": "2026-12-29T08:54:11.109221+00:00",
+      "lastSuccessAt": "2026-12-29T08:54:11.109221+00:00",
       "lastAttemptStatus": "ok",
       "stale": false,
       "openCount": 0,
@@ -3672,8 +3720,8 @@
       "boardUrl": "https://jobs.ashbyhq.com/aiprise",
       "status": "ok",
       "error": null,
-      "checkedAt": "2026-12-28T08:55:32.657250+00:00",
-      "lastSuccessAt": "2026-12-28T08:55:32.657250+00:00",
+      "checkedAt": "2026-12-29T08:54:11.392810+00:00",
+      "lastSuccessAt": "2026-12-29T08:54:11.392810+00:00",
       "lastAttemptStatus": "ok",
       "stale": false,
       "openCount": 8,
@@ -3756,8 +3804,8 @@
       "boardUrl": "https://jobs.ashbyhq.com/smallest",
       "status": "ok",
       "error": null,
-      "checkedAt": "2026-12-28T08:55:32.930128+00:00",
-      "lastSuccessAt": "2026-12-28T08:55:32.930128+00:00",
+      "checkedAt": "2026-12-29T08:54:11.667651+00:00",
+      "lastSuccessAt": "2026-12-29T08:54:11.667651+00:00",
       "lastAttemptStatus": "ok",
       "stale": false,
       "openCount": 2,
@@ -3792,8 +3840,8 @@
       "boardUrl": "https://jobs.ashbyhq.com/spotdraft",
       "status": "ok",
       "error": null,
-      "checkedAt": "2026-12-28T08:55:33.200362+00:00",
-      "lastSuccessAt": "2026-12-28T08:55:33.200362+00:00",
+      "checkedAt": "2026-12-29T08:54:11.943723+00:00",
+      "lastSuccessAt": "2026-12-29T08:54:11.943723+00:00",
       "lastAttemptStatus": "ok",
       "stale": false,
       "openCount": 6,
@@ -3860,8 +3908,8 @@
       "boardUrl": "https://jobs.ashbyhq.com/bureau",
       "status": "ok",
       "error": null,
-      "checkedAt": "2026-12-28T08:55:33.473551+00:00",
-      "lastSuccessAt": "2026-12-28T08:55:33.473551+00:00",
+      "checkedAt": "2026-12-29T08:54:12.214753+00:00",
+      "lastSuccessAt": "2026-12-29T08:54:12.214753+00:00",
       "lastAttemptStatus": "ok",
       "stale": false,
       "openCount": 11,
@@ -3968,8 +4016,8 @@
       "boardUrl": "https://boards.greenhouse.io/observeai",
       "status": "ok",
       "error": null,
-      "checkedAt": "2026-12-28T08:55:33.748054+00:00",
-      "lastSuccessAt": "2026-12-28T08:55:33.748054+00:00",
+      "checkedAt": "2026-12-29T08:54:12.492326+00:00",
+      "lastSuccessAt": "2026-12-29T08:54:12.492326+00:00",
       "lastAttemptStatus": "ok",
       "stale": false,
       "openCount": 3,
@@ -4012,8 +4060,8 @@
       "boardUrl": "https://jobs.ashbyhq.com/level-ai",
       "status": "ok",
       "error": null,
-      "checkedAt": "2026-12-28T08:55:34.034287+00:00",
-      "lastSuccessAt": "2026-12-28T08:55:34.034287+00:00",
+      "checkedAt": "2026-12-29T08:54:12.812160+00:00",
+      "lastSuccessAt": "2026-12-29T08:54:12.812160+00:00",
       "lastAttemptStatus": "ok",
       "stale": false,
       "openCount": 4,
@@ -4064,8 +4112,8 @@
       "boardUrl": "https://jobs.ashbyhq.com/aspora",
       "status": "ok",
       "error": null,
-      "checkedAt": "2026-12-28T08:55:34.305276+00:00",
-      "lastSuccessAt": "2026-12-28T08:55:34.305276+00:00",
+      "checkedAt": "2026-12-29T08:54:13.092210+00:00",
+      "lastSuccessAt": "2026-12-29T08:54:13.092210+00:00",
       "lastAttemptStatus": "ok",
       "stale": false,
       "openCount": 0,
@@ -4083,11 +4131,11 @@
       "boardUrl": "https://job-boards.greenhouse.io/openfx",
       "status": "ok",
       "error": null,
-      "checkedAt": "2026-12-28T08:55:34.577709+00:00",
-      "lastSuccessAt": "2026-12-28T08:55:34.577709+00:00",
+      "checkedAt": "2026-12-29T08:54:13.461710+00:00",
+      "lastSuccessAt": "2026-12-29T08:54:13.461710+00:00",
       "lastAttemptStatus": "ok",
       "stale": false,
-      "openCount": 18,
+      "openCount": 20,
       "jobs": [
         {
           "id": "5484283008",
@@ -4186,6 +4234,14 @@
           "updatedAt": "2026-12-16T02:51:10-05:00"
         },
         {
+          "id": "5519973008",
+          "title": "Security Engineering Architect",
+          "department": "Engineering",
+          "location": "Bangalore",
+          "url": "https://job-boards.greenhouse.io/openfx/jobs/5519973008",
+          "updatedAt": "2026-12-28T23:20:58-05:00"
+        },
+        {
           "id": "5380463008",
           "title": "Senior Backend Engineer (L3)- Revenue",
           "department": "Engineering",
@@ -4226,6 +4282,14 @@
           "updatedAt": "2026-12-16T02:51:10-05:00"
         },
         {
+          "id": "5521039008",
+          "title": "Trade Operations Associate",
+          "department": "Operations",
+          "location": "India, Bengaluru",
+          "url": "https://job-boards.greenhouse.io/openfx/jobs/5521039008",
+          "updatedAt": "2026-12-29T01:15:00-05:00"
+        },
+        {
           "id": "5484384008",
           "title": "Treasury & India Controllership Assistant Manager",
           "department": "Finance",
@@ -4247,8 +4311,8 @@
       "boardUrl": "https://apply.workable.com/apna/",
       "status": "ok",
       "error": null,
-      "checkedAt": "2026-12-28T08:55:34.870407+00:00",
-      "lastSuccessAt": "2026-12-28T08:55:34.870407+00:00",
+      "checkedAt": "2026-12-29T08:54:13.772820+00:00",
+      "lastSuccessAt": "2026-12-29T08:54:13.772820+00:00",
       "lastAttemptStatus": "ok",
       "stale": false,
       "openCount": 42,
@@ -4603,8 +4667,8 @@
       "boardUrl": "https://transak-inc.breezy.hr/",
       "status": "ok",
       "error": null,
-      "checkedAt": "2026-12-28T08:55:36.271352+00:00",
-      "lastSuccessAt": "2026-12-28T08:55:36.271352+00:00",
+      "checkedAt": "2026-12-29T08:54:15.212974+00:00",
+      "lastSuccessAt": "2026-12-29T08:54:15.212974+00:00",
       "lastAttemptStatus": "ok",
       "stale": false,
       "openCount": 0,
@@ -4622,20 +4686,12 @@
       "boardUrl": "https://boards.greenhouse.io/zinnov",
       "status": "ok",
       "error": null,
-      "checkedAt": "2026-12-28T08:55:36.676254+00:00",
-      "lastSuccessAt": "2026-12-28T08:55:36.676254+00:00",
+      "checkedAt": "2026-12-29T08:54:15.727798+00:00",
+      "lastSuccessAt": "2026-12-29T08:54:15.727798+00:00",
       "lastAttemptStatus": "ok",
       "stale": false,
       "openCount": 11,
       "jobs": [
-        {
-          "id": "4310352009",
-          "title": "Engagement Manager - M&A",
-          "department": "Other",
-          "location": "Koramangala, Bangalore, Karnataka, India",
-          "url": "https://job-boards.greenhouse.io/zinnov/jobs/4310352009",
-          "updatedAt": "2026-11-05T05:47:18-05:00"
-        },
         {
           "id": "4310350009",
           "title": "Engagement Manager - M&A",
@@ -4643,6 +4699,14 @@
           "location": "Koramangala, Bangalore, Karnataka, India",
           "url": "https://job-boards.greenhouse.io/zinnov/jobs/4310350009",
           "updatedAt": "2026-10-23T04:30:15-04:00"
+        },
+        {
+          "id": "4310352009",
+          "title": "Engagement Manager - M&A",
+          "department": "Other",
+          "location": "Koramangala, Bangalore, Karnataka, India",
+          "url": "https://job-boards.greenhouse.io/zinnov/jobs/4310352009",
+          "updatedAt": "2026-11-05T05:47:18-05:00"
         },
         {
           "id": "4314128009",
@@ -4685,20 +4749,20 @@
           "updatedAt": "2026-12-21T03:56:35-05:00"
         },
         {
-          "id": "4506353009",
-          "title": "Project Lead",
-          "department": "Other",
-          "location": "Koramangala, Bangalore, Karnataka, India",
-          "url": "https://job-boards.greenhouse.io/zinnov/jobs/4506353009",
-          "updatedAt": "2026-11-13T06:03:58-05:00"
-        },
-        {
           "id": "4506350009",
           "title": "Project Lead",
           "department": "Other",
           "location": "Koramangala, Bangalore, Karnataka, India",
           "url": "https://job-boards.greenhouse.io/zinnov/jobs/4506350009",
           "updatedAt": "2026-12-03T03:38:46-05:00"
+        },
+        {
+          "id": "4506353009",
+          "title": "Project Lead",
+          "department": "Other",
+          "location": "Koramangala, Bangalore, Karnataka, India",
+          "url": "https://job-boards.greenhouse.io/zinnov/jobs/4506353009",
+          "updatedAt": "2026-11-13T06:03:58-05:00"
         },
         {
           "id": "4295526009",
@@ -4730,8 +4794,8 @@
       "boardUrl": "https://boards.greenhouse.io/meltplan",
       "status": "ok",
       "error": null,
-      "checkedAt": "2026-12-28T08:55:36.966962+00:00",
-      "lastSuccessAt": "2026-12-28T08:55:36.966962+00:00",
+      "checkedAt": "2026-12-29T08:54:16.028104+00:00",
+      "lastSuccessAt": "2026-12-29T08:54:16.028104+00:00",
       "lastAttemptStatus": "ok",
       "stale": false,
       "openCount": 2,
@@ -4766,8 +4830,8 @@
       "boardUrl": "https://job-boards.greenhouse.io/superapp",
       "status": "ok",
       "error": null,
-      "checkedAt": "2026-12-28T08:55:37.255264+00:00",
-      "lastSuccessAt": "2026-12-28T08:55:37.255264+00:00",
+      "checkedAt": "2026-12-29T08:54:16.333925+00:00",
+      "lastSuccessAt": "2026-12-29T08:54:16.333925+00:00",
       "lastAttemptStatus": "ok",
       "stale": false,
       "openCount": 4,
@@ -4818,8 +4882,8 @@
       "boardUrl": "https://jobs.ashbyhq.com/Cardboard",
       "status": "ok",
       "error": null,
-      "checkedAt": "2026-12-28T08:55:37.548848+00:00",
-      "lastSuccessAt": "2026-12-28T08:55:37.548848+00:00",
+      "checkedAt": "2026-12-29T08:54:16.633669+00:00",
+      "lastSuccessAt": "2026-12-29T08:54:16.633669+00:00",
       "lastAttemptStatus": "ok",
       "stale": false,
       "openCount": 6,
@@ -4886,8 +4950,8 @@
       "boardUrl": "https://jobs.ashbyhq.com/Avoca",
       "status": "ok",
       "error": null,
-      "checkedAt": "2026-12-28T08:55:37.816106+00:00",
-      "lastSuccessAt": "2026-12-28T08:55:37.816106+00:00",
+      "checkedAt": "2026-12-29T08:54:17.034931+00:00",
+      "lastSuccessAt": "2026-12-29T08:54:17.034931+00:00",
       "lastAttemptStatus": "ok",
       "stale": false,
       "openCount": 1,
@@ -4914,8 +4978,8 @@
       "boardUrl": "https://jobs.ashbyhq.com/supa",
       "status": "ok",
       "error": null,
-      "checkedAt": "2026-12-28T08:55:38.120658+00:00",
-      "lastSuccessAt": "2026-12-28T08:55:38.120658+00:00",
+      "checkedAt": "2026-12-29T08:54:17.426109+00:00",
+      "lastSuccessAt": "2026-12-29T08:54:17.426109+00:00",
       "lastAttemptStatus": "ok",
       "stale": false,
       "openCount": 2,
@@ -4950,8 +5014,8 @@
       "boardUrl": "https://boards.greenhouse.io/instawork",
       "status": "ok",
       "error": null,
-      "checkedAt": "2026-12-28T08:55:38.389012+00:00",
-      "lastSuccessAt": "2026-12-28T08:55:38.389012+00:00",
+      "checkedAt": "2026-12-29T08:54:17.700398+00:00",
+      "lastSuccessAt": "2026-12-29T08:54:17.700398+00:00",
       "lastAttemptStatus": "ok",
       "stale": false,
       "openCount": 41,
@@ -4973,20 +5037,20 @@
           "updatedAt": "2026-08-28T05:15:36-04:00"
         },
         {
-          "id": "4619515006",
-          "title": "Business Development Executive",
-          "department": "Sales",
-          "location": "Bengaluru, Karnataka, India",
-          "url": "https://job-boards.greenhouse.io/instawork/jobs/4619515006",
-          "updatedAt": "2026-10-22T03:29:51-04:00"
-        },
-        {
           "id": "4718950006",
           "title": "Business Development Executive",
           "department": "Sales",
           "location": "Bengaluru, Karnataka, India",
           "url": "https://job-boards.greenhouse.io/instawork/jobs/4718950006",
           "updatedAt": "2026-10-05T01:41:44-04:00"
+        },
+        {
+          "id": "4619515006",
+          "title": "Business Development Executive",
+          "department": "Sales",
+          "location": "Bengaluru, Karnataka, India",
+          "url": "https://job-boards.greenhouse.io/instawork/jobs/4619515006",
+          "updatedAt": "2026-10-22T03:29:51-04:00"
         },
         {
           "id": "4684940006",
@@ -5298,8 +5362,8 @@
       "boardUrl": "https://jobs.ashbyhq.com/coderabbit",
       "status": "ok",
       "error": null,
-      "checkedAt": "2026-12-28T08:55:38.680603+00:00",
-      "lastSuccessAt": "2026-12-28T08:55:38.680603+00:00",
+      "checkedAt": "2026-12-29T08:54:18.005517+00:00",
+      "lastSuccessAt": "2026-12-29T08:54:18.005517+00:00",
       "lastAttemptStatus": "ok",
       "stale": false,
       "openCount": 4,
@@ -5350,8 +5414,8 @@
       "boardUrl": "https://jobs.ashbyhq.com/granica",
       "status": "ok",
       "error": null,
-      "checkedAt": "2026-12-28T08:55:38.958519+00:00",
-      "lastSuccessAt": "2026-12-28T08:55:38.958519+00:00",
+      "checkedAt": "2026-12-29T08:54:18.288136+00:00",
+      "lastSuccessAt": "2026-12-29T08:54:18.288136+00:00",
       "lastAttemptStatus": "ok",
       "stale": false,
       "openCount": 1,
@@ -5378,8 +5442,8 @@
       "boardUrl": "https://jobs.ashbyhq.com/abundant",
       "status": "ok",
       "error": null,
-      "checkedAt": "2026-12-28T08:55:39.230004+00:00",
-      "lastSuccessAt": "2026-12-28T08:55:39.230004+00:00",
+      "checkedAt": "2026-12-29T08:54:18.562879+00:00",
+      "lastSuccessAt": "2026-12-29T08:54:18.562879+00:00",
       "lastAttemptStatus": "ok",
       "stale": false,
       "openCount": 1,
@@ -5406,8 +5470,8 @@
       "boardUrl": "https://jobs.ashbyhq.com/genera",
       "status": "ok",
       "error": null,
-      "checkedAt": "2026-12-28T08:55:39.500205+00:00",
-      "lastSuccessAt": "2026-12-28T08:55:39.500205+00:00",
+      "checkedAt": "2026-12-29T08:54:18.838057+00:00",
+      "lastSuccessAt": "2026-12-29T08:54:18.838057+00:00",
       "lastAttemptStatus": "ok",
       "stale": false,
       "openCount": 1,
@@ -5434,8 +5498,8 @@
       "boardUrl": "https://jobs.ashbyhq.com/atlan",
       "status": "ok",
       "error": null,
-      "checkedAt": "2026-12-28T08:55:39.771586+00:00",
-      "lastSuccessAt": "2026-12-28T08:55:39.771586+00:00",
+      "checkedAt": "2026-12-29T08:54:19.216856+00:00",
+      "lastSuccessAt": "2026-12-29T08:54:19.216856+00:00",
       "lastAttemptStatus": "ok",
       "stale": false,
       "openCount": 0,
@@ -5453,8 +5517,8 @@
       "boardUrl": "https://boards.greenhouse.io/highradius",
       "status": "ok",
       "error": null,
-      "checkedAt": "2026-12-28T08:55:40.046532+00:00",
-      "lastSuccessAt": "2026-12-28T08:55:40.046532+00:00",
+      "checkedAt": "2026-12-29T08:54:19.515522+00:00",
+      "lastSuccessAt": "2026-12-29T08:54:19.515522+00:00",
       "lastAttemptStatus": "ok",
       "stale": false,
       "openCount": 0,
@@ -5472,8 +5536,8 @@
       "boardUrl": "https://boards.greenhouse.io/mixpanel",
       "status": "ok",
       "error": null,
-      "checkedAt": "2026-12-28T08:55:40.338633+00:00",
-      "lastSuccessAt": "2026-12-28T08:55:40.338633+00:00",
+      "checkedAt": "2026-12-29T08:54:19.823317+00:00",
+      "lastSuccessAt": "2026-12-29T08:54:19.823317+00:00",
       "lastAttemptStatus": "ok",
       "stale": false,
       "openCount": 4,
@@ -5524,8 +5588,8 @@
       "boardUrl": "https://boards.greenhouse.io/stripe",
       "status": "ok",
       "error": null,
-      "checkedAt": "2026-12-28T08:55:40.627080+00:00",
-      "lastSuccessAt": "2026-12-28T08:55:40.627080+00:00",
+      "checkedAt": "2026-12-29T08:54:20.126778+00:00",
+      "lastSuccessAt": "2026-12-29T08:54:20.126778+00:00",
       "lastAttemptStatus": "ok",
       "stale": false,
       "openCount": 42,
@@ -5675,20 +5739,20 @@
           "updatedAt": "2026-12-15T17:30:06-05:00"
         },
         {
-          "id": "8364864",
-          "title": "Legal Entity Controller",
-          "department": "Accounting",
-          "location": "Bangalore",
-          "url": "https://stripe.com/jobs/search?gh_jid=8364864",
-          "updatedAt": "2026-12-15T17:30:32-05:00"
-        },
-        {
           "id": "6209187",
           "title": "Legal Entity Controller",
           "department": "Accounting",
           "location": "Bangalore",
           "url": "https://stripe.com/jobs/search?gh_jid=6209187",
           "updatedAt": "2026-12-21T12:41:52-05:00"
+        },
+        {
+          "id": "8364864",
+          "title": "Legal Entity Controller",
+          "department": "Accounting",
+          "location": "Bangalore",
+          "url": "https://stripe.com/jobs/search?gh_jid=8364864",
+          "updatedAt": "2026-12-15T17:30:32-05:00"
         },
         {
           "id": "7703750",
@@ -5880,8 +5944,8 @@
       "boardUrl": "https://boards.greenhouse.io/6sense",
       "status": "ok",
       "error": null,
-      "checkedAt": "2026-12-28T08:55:40.934593+00:00",
-      "lastSuccessAt": "2026-12-28T08:55:40.934593+00:00",
+      "checkedAt": "2026-12-29T08:54:20.443037+00:00",
+      "lastSuccessAt": "2026-12-29T08:54:20.443037+00:00",
       "lastAttemptStatus": "ok",
       "stale": false,
       "openCount": 5,
@@ -5893,14 +5957,6 @@
           "location": "Bengaluru, Karnataka, India",
           "url": "https://boards.greenhouse.io/6sense/jobs/8191811?gh_jid=8191811",
           "updatedAt": "2026-10-30T13:34:32-04:00"
-        },
-        {
-          "id": "5636812",
-          "title": "Principal AI Architect, Agentic Platform",
-          "department": "Engineering",
-          "location": "Bengaluru, Karnataka, India",
-          "url": "https://boards.greenhouse.io/6sense/jobs/5636812?gh_jid=5636812",
-          "updatedAt": "2026-12-01T03:01:41-05:00"
         },
         {
           "id": "8188445",
@@ -5925,6 +5981,14 @@
           "location": "Bengaluru, Karnataka, India",
           "url": "https://boards.greenhouse.io/6sense/jobs/7100430?gh_jid=7100430",
           "updatedAt": "2026-10-30T13:32:54-04:00"
+        },
+        {
+          "id": "7647929",
+          "title": "Staff Software Engineer - Infrastructure/DevOps",
+          "department": "Engineering",
+          "location": "Bengaluru, Karnataka, India",
+          "url": "https://boards.greenhouse.io/6sense/jobs/7647929?gh_jid=7647929",
+          "updatedAt": "2026-12-29T03:10:11-05:00"
         }
       ]
     },
@@ -5940,8 +6004,8 @@
       "boardUrl": "https://job-boards.greenhouse.io/project44",
       "status": "ok",
       "error": null,
-      "checkedAt": "2026-12-28T08:55:41.220386+00:00",
-      "lastSuccessAt": "2026-12-28T08:55:41.220386+00:00",
+      "checkedAt": "2026-12-29T08:54:20.749352+00:00",
+      "lastSuccessAt": "2026-12-29T08:54:20.749352+00:00",
       "lastAttemptStatus": "ok",
       "stale": false,
       "openCount": 4,
@@ -5992,8 +6056,8 @@
       "boardUrl": "https://boards.greenhouse.io/rubrik",
       "status": "ok",
       "error": null,
-      "checkedAt": "2026-12-28T08:55:41.509214+00:00",
-      "lastSuccessAt": "2026-12-28T08:55:41.509214+00:00",
+      "checkedAt": "2026-12-29T08:54:21.060586+00:00",
+      "lastSuccessAt": "2026-12-29T08:54:21.060586+00:00",
       "lastAttemptStatus": "ok",
       "stale": false,
       "openCount": 34,
@@ -6055,14 +6119,6 @@
           "updatedAt": "2026-12-21T03:15:51-05:00"
         },
         {
-          "id": "8506024",
-          "title": "Product Management Intern",
-          "department": "Product",
-          "location": "Bangalore",
-          "url": "https://www.rubrik.com/company/careers/departments/job.8506024?gh_jid=8506024",
-          "updatedAt": "2026-12-24T00:45:12-05:00"
-        },
-        {
           "id": "8345283",
           "title": "Product Management Intern",
           "department": "Product",
@@ -6071,27 +6127,19 @@
           "updatedAt": "2026-12-14T11:24:41-05:00"
         },
         {
-          "id": "8273717",
+          "id": "8506024",
+          "title": "Product Management Intern",
+          "department": "Product",
+          "location": "Bangalore",
+          "url": "https://www.rubrik.com/company/careers/departments/job.8506024?gh_jid=8506024",
+          "updatedAt": "2026-12-24T00:45:12-05:00"
+        },
+        {
+          "id": "8273834",
           "title": "Senior AI Engineer - Enterprise Agentic Systems",
           "department": "Engineering",
           "location": "Bangalore",
-          "url": "https://www.rubrik.com/company/careers/departments/job.8273717?gh_jid=8273717",
-          "updatedAt": "2026-12-14T11:24:40-05:00"
-        },
-        {
-          "id": "8318071",
-          "title": "Senior AI Engineer - Enterprise Agentic Systems",
-          "department": "Engineering",
-          "location": "Bengaluru, India",
-          "url": "https://www.rubrik.com/company/careers/departments/job.8318071?gh_jid=8318071",
-          "updatedAt": "2026-12-14T11:24:41-05:00"
-        },
-        {
-          "id": "8273724",
-          "title": "Senior AI Engineer - Enterprise Agentic Systems",
-          "department": "Engineering",
-          "location": "Bangalore",
-          "url": "https://www.rubrik.com/company/careers/departments/job.8273724?gh_jid=8273724",
+          "url": "https://www.rubrik.com/company/careers/departments/job.8273834?gh_jid=8273834",
           "updatedAt": "2026-12-14T11:24:40-05:00"
         },
         {
@@ -6103,11 +6151,19 @@
           "updatedAt": "2026-12-14T11:24:42-05:00"
         },
         {
-          "id": "8273834",
+          "id": "8273717",
           "title": "Senior AI Engineer - Enterprise Agentic Systems",
           "department": "Engineering",
           "location": "Bangalore",
-          "url": "https://www.rubrik.com/company/careers/departments/job.8273834?gh_jid=8273834",
+          "url": "https://www.rubrik.com/company/careers/departments/job.8273717?gh_jid=8273717",
+          "updatedAt": "2026-12-14T11:24:40-05:00"
+        },
+        {
+          "id": "8273724",
+          "title": "Senior AI Engineer - Enterprise Agentic Systems",
+          "department": "Engineering",
+          "location": "Bangalore",
+          "url": "https://www.rubrik.com/company/careers/departments/job.8273724?gh_jid=8273724",
           "updatedAt": "2026-12-14T11:24:40-05:00"
         },
         {
@@ -6117,6 +6173,14 @@
           "location": "Bangalore, India",
           "url": "https://www.rubrik.com/company/careers/departments/job.8273808?gh_jid=8273808",
           "updatedAt": "2026-12-14T11:24:40-05:00"
+        },
+        {
+          "id": "8318071",
+          "title": "Senior AI Engineer - Enterprise Agentic Systems",
+          "department": "Engineering",
+          "location": "Bengaluru, India",
+          "url": "https://www.rubrik.com/company/careers/departments/job.8318071?gh_jid=8318071",
+          "updatedAt": "2026-12-14T11:24:41-05:00"
         },
         {
           "id": "8318044",
@@ -6284,8 +6348,8 @@
       "boardUrl": "https://jobs.lever.co/100ms",
       "status": "ok",
       "error": null,
-      "checkedAt": "2026-12-28T08:55:41.799627+00:00",
-      "lastSuccessAt": "2026-12-28T08:55:41.799627+00:00",
+      "checkedAt": "2026-12-29T08:54:21.368751+00:00",
+      "lastSuccessAt": "2026-12-29T08:54:21.368751+00:00",
       "lastAttemptStatus": "ok",
       "stale": false,
       "openCount": 11,
@@ -6392,8 +6456,8 @@
       "boardUrl": "https://agnikul.in/careers/",
       "status": "ok",
       "error": null,
-      "checkedAt": "2026-12-28T08:55:43.473851+00:00",
-      "lastSuccessAt": "2026-12-28T08:55:43.473851+00:00",
+      "checkedAt": "2026-12-29T08:54:22.858277+00:00",
+      "lastSuccessAt": "2026-12-29T08:54:22.858277+00:00",
       "lastAttemptStatus": "ok",
       "stale": false,
       "openCount": 0,
@@ -6411,7 +6475,7 @@
       "boardUrl": "https://www.appsmith.com/careers",
       "status": "unavailable",
       "error": "Official careers page links only to a Google Form with no public job listings feed.",
-      "checkedAt": "2026-12-28T08:55:45.067502+00:00",
+      "checkedAt": "2026-12-29T08:54:24.589455+00:00",
       "lastSuccessAt": null,
       "lastAttemptStatus": "unverified",
       "stale": false,
@@ -6430,7 +6494,7 @@
       "boardUrl": "https://www.atherenergy.com/careers",
       "status": "unavailable",
       "error": "Automated checks blocked by WAF (HTTP 403) on official careers page; visit directly.",
-      "checkedAt": "2026-12-28T08:55:45.067555+00:00",
+      "checkedAt": "2026-12-29T08:54:24.589492+00:00",
       "lastSuccessAt": null,
       "lastAttemptStatus": "unverified",
       "stale": false,
@@ -6449,11 +6513,11 @@
       "boardUrl": "https://jobs.lever.co/cred",
       "status": "ok",
       "error": null,
-      "checkedAt": "2026-12-28T08:55:45.067568+00:00",
-      "lastSuccessAt": "2026-12-28T08:55:45.067568+00:00",
+      "checkedAt": "2026-12-29T08:54:24.589504+00:00",
+      "lastSuccessAt": "2026-12-29T08:54:24.589504+00:00",
       "lastAttemptStatus": "ok",
       "stale": false,
-      "openCount": 7,
+      "openCount": 4,
       "jobs": [
         {
           "id": "7fb37860-3138-4ea7-9a16-06ab8aabd498",
@@ -6470,30 +6534,6 @@
           "location": "bengaluru",
           "url": "https://jobs.lever.co/cred/d35908c1-4a6f-409b-9312-75acb103d83d",
           "updatedAt": "2026-12-15T05:35:40.060000+00:00"
-        },
-        {
-          "id": "3872db15-6c0d-4711-ad76-85bf935ded1f",
-          "title": "business analyst – business finance, strategy, and ir",
-          "department": "FP&A",
-          "location": "bengaluru",
-          "url": "https://jobs.lever.co/cred/3872db15-6c0d-4711-ad76-85bf935ded1f",
-          "updatedAt": "2026-12-11T09:51:03.673000+00:00"
-        },
-        {
-          "id": "3a967a7c-333b-439f-b5e5-5773489bcf20",
-          "title": "associate legal counsel",
-          "department": "Legal",
-          "location": "bengaluru",
-          "url": "https://jobs.lever.co/cred/3a967a7c-333b-439f-b5e5-5773489bcf20",
-          "updatedAt": "2026-12-10T09:21:48.545000+00:00"
-        },
-        {
-          "id": "70783f5e-1264-4149-b165-bd3b72854da8",
-          "title": "product design",
-          "department": "Other",
-          "location": "bengaluru",
-          "url": "https://jobs.lever.co/cred/70783f5e-1264-4149-b165-bd3b72854da8",
-          "updatedAt": "2026-11-06T09:00:38.060000+00:00"
         },
         {
           "id": "913a6616-78c9-4ca3-8c92-67ddea8a80df",
@@ -6525,12 +6565,44 @@
       "boardUrl": "https://careers.swiggy.in/explore-jobs",
       "status": "ok",
       "error": null,
-      "checkedAt": "2026-12-28T08:55:46.629928+00:00",
-      "lastSuccessAt": "2026-12-28T08:55:46.629928+00:00",
+      "checkedAt": "2026-12-29T08:54:26.202130+00:00",
+      "lastSuccessAt": "2026-12-29T08:54:26.202130+00:00",
       "lastAttemptStatus": "ok",
       "stale": false,
-      "openCount": 34,
+      "openCount": 31,
       "jobs": [
+        {
+          "id": "6000000001674382-senior-executive-rbp",
+          "title": "Senior Executive - RBP",
+          "department": "Other",
+          "location": "Bengaluru, India",
+          "url": "https://jobs.smartrecruiters.com/SWIGGY/6000000001674382-senior-executive-rbp?trid=d86cb472-0d87-4b8a-83bb-0c0ef90b26f4",
+          "updatedAt": "2026-12-28T15:16:35.921000+00:00"
+        },
+        {
+          "id": "6000000001674360-assistant-manager-ad-operations",
+          "title": "Assistant Manager - Ad Operations",
+          "department": "Operations",
+          "location": "Bengaluru, India",
+          "url": "https://jobs.smartrecruiters.com/SWIGGY/6000000001674360-assistant-manager-ad-operations?trid=d86cb472-0d87-4b8a-83bb-0c0ef90b26f4",
+          "updatedAt": "2026-12-28T15:15:47.788000+00:00"
+        },
+        {
+          "id": "6000000001674304-key-accounts-manager-ii",
+          "title": "Key Accounts Manager II",
+          "department": "Other",
+          "location": "Bengaluru, India",
+          "url": "https://jobs.smartrecruiters.com/SWIGGY/6000000001674304-key-accounts-manager-ii?trid=d86cb472-0d87-4b8a-83bb-0c0ef90b26f4",
+          "updatedAt": "2026-12-28T12:19:06.196000+00:00"
+        },
+        {
+          "id": "6000000001674226-manager-business-finance-",
+          "title": "Manager - Business Finance",
+          "department": "FP&A",
+          "location": "Bengaluru, India",
+          "url": "https://jobs.smartrecruiters.com/SWIGGY/6000000001674226-manager-business-finance-?trid=d86cb472-0d87-4b8a-83bb-0c0ef90b26f4",
+          "updatedAt": "2026-12-28T10:32:14.291000+00:00"
+        },
         {
           "id": "6000000001674119-domestic-destination-expert-crew-captain",
           "title": "Domestic Destination Expert - CREW Captain",
@@ -6548,14 +6620,6 @@
           "updatedAt": "2026-12-28T08:12:38.329000+00:00"
         },
         {
-          "id": "6000000001673871-deputy-city-head",
-          "title": "Deputy City Head",
-          "department": "Other",
-          "location": "Bengaluru, India",
-          "url": "https://jobs.smartrecruiters.com/SWIGGY/6000000001673871-deputy-city-head?trid=d86cb472-0d87-4b8a-83bb-0c0ef90b26f4",
-          "updatedAt": "2026-12-28T05:14:02.280000+00:00"
-        },
-        {
           "id": "6000000001673866-cluster-manager",
           "title": "Cluster Manager",
           "department": "Other",
@@ -6570,22 +6634,6 @@
           "location": "Bengaluru, India",
           "url": "https://jobs.smartrecruiters.com/SWIGGY/6000000001672417-manager-applied-ai?trid=d86cb472-0d87-4b8a-83bb-0c0ef90b26f4",
           "updatedAt": "2026-12-23T12:24:07.413000+00:00"
-        },
-        {
-          "id": "6000000001671393-assisstant-manager-business-advisory-",
-          "title": "Assisstant Manager - Business Advisory",
-          "department": "Other",
-          "location": "Bengaluru, India",
-          "url": "https://jobs.smartrecruiters.com/SWIGGY/6000000001671393-assisstant-manager-business-advisory-?trid=d86cb472-0d87-4b8a-83bb-0c0ef90b26f4",
-          "updatedAt": "2026-12-23T07:37:03.505000+00:00"
-        },
-        {
-          "id": "6000000001671370-senior-executive-ethics-integrity",
-          "title": "Senior Executive - Ethics & Integrity",
-          "department": "Other",
-          "location": "Bengaluru, India",
-          "url": "https://jobs.smartrecruiters.com/SWIGGY/6000000001671370-senior-executive-ethics-integrity?trid=d86cb472-0d87-4b8a-83bb-0c0ef90b26f4",
-          "updatedAt": "2026-12-23T07:36:13.121000+00:00"
         },
         {
           "id": "6000000001668309-cluster-manager",
@@ -6620,14 +6668,6 @@
           "updatedAt": "2026-12-21T10:52:26.142000+00:00"
         },
         {
-          "id": "6000000001665088-senior-manager-business-finance",
-          "title": "Senior Manager - Business Finance",
-          "department": "FP&A",
-          "location": "Bengaluru, India",
-          "url": "https://jobs.smartrecruiters.com/SWIGGY/6000000001665088-senior-manager-business-finance?trid=d86cb472-0d87-4b8a-83bb-0c0ef90b26f4",
-          "updatedAt": "2026-12-21T07:17:01.050000+00:00"
-        },
-        {
           "id": "6000000001663207-strategic-account-manager",
           "title": "Strategic Account Manager",
           "department": "Sales",
@@ -6650,22 +6690,6 @@
           "location": "Bengaluru, India",
           "url": "https://jobs.smartrecruiters.com/SWIGGY/6000000001651961-growth-manager-1?trid=d86cb472-0d87-4b8a-83bb-0c0ef90b26f4",
           "updatedAt": "2026-12-15T12:06:02.192000+00:00"
-        },
-        {
-          "id": "6000000001651882-legal-analyst-",
-          "title": "Legal Analyst",
-          "department": "Legal",
-          "location": "Bengaluru, India",
-          "url": "https://jobs.smartrecruiters.com/SWIGGY/6000000001651882-legal-analyst-?trid=d86cb472-0d87-4b8a-83bb-0c0ef90b26f4",
-          "updatedAt": "2026-12-15T11:09:27.355000+00:00"
-        },
-        {
-          "id": "6000000001651839-senior-executive-growth-marketing-analytics",
-          "title": "Senior Executive – Growth Marketing Analytics",
-          "department": "Marketing",
-          "location": "Bengaluru, India",
-          "url": "https://jobs.smartrecruiters.com/SWIGGY/6000000001651839-senior-executive-growth-marketing-analytics?trid=d86cb472-0d87-4b8a-83bb-0c0ef90b26f4",
-          "updatedAt": "2026-12-15T10:45:17.951000+00:00"
         },
         {
           "id": "6000000001651776-captain-2",
@@ -6706,14 +6730,6 @@
           "location": "Bengaluru, India",
           "url": "https://jobs.smartrecruiters.com/SWIGGY/6000000001643041-key-account-manager-?trid=d86cb472-0d87-4b8a-83bb-0c0ef90b26f4",
           "updatedAt": "2026-12-10T14:25:41.638000+00:00"
-        },
-        {
-          "id": "6000000001642853-manager-performance-marketing",
-          "title": "Manager - Performance Marketing",
-          "department": "Marketing",
-          "location": "Bengaluru, India",
-          "url": "https://jobs.smartrecruiters.com/SWIGGY/6000000001642853-manager-performance-marketing?trid=d86cb472-0d87-4b8a-83bb-0c0ef90b26f4",
-          "updatedAt": "2026-12-10T10:40:33.708000+00:00"
         },
         {
           "id": "6000000001607095-manager-ad-sales",
@@ -6817,11 +6833,11 @@
       "boardUrl": "https://www.phonepe.com/careers/job-openings/",
       "status": "ok",
       "error": null,
-      "checkedAt": "2026-12-28T08:55:48.048791+00:00",
-      "lastSuccessAt": "2026-12-28T08:55:48.048791+00:00",
+      "checkedAt": "2026-12-29T08:54:27.492762+00:00",
+      "lastSuccessAt": "2026-12-29T08:54:27.492762+00:00",
       "lastAttemptStatus": "ok",
       "stale": false,
-      "openCount": 132,
+      "openCount": 133,
       "jobs": [
         {
           "id": "1000000000003566-talent-acquisition-lead",
@@ -7376,14 +7392,6 @@
           "updatedAt": "2026-11-23T00:00:00+00:00"
         },
         {
-          "id": "1000000000006750-design-lead-in-app-merchandising",
-          "title": "Design Lead - In-App Merchandising",
-          "department": "Product",
-          "location": "Bengaluru",
-          "url": "https://jobs.smartrecruiters.com/PHONEPELIMITED/1000000000006750-design-lead-in-app-merchandising",
-          "updatedAt": "2026-11-25T00:00:00+00:00"
-        },
-        {
           "id": "1000000000006778-software-engineer-data-platform-3-5-years-",
           "title": "Software Engineer (Data Platform, 3-5 years)",
           "department": "Engineering",
@@ -7704,14 +7712,6 @@
           "updatedAt": "2026-12-17T00:00:00+00:00"
         },
         {
-          "id": "1000000000008667-senior-executive-process-designer",
-          "title": "Senior Executive, Process Designer",
-          "department": "Other",
-          "location": "Bengaluru",
-          "url": "https://jobs.smartrecruiters.com/PHONEPELIMITED/1000000000008667-senior-executive-process-designer",
-          "updatedAt": "2026-12-15T00:00:00+00:00"
-        },
-        {
           "id": "1000000000008872-software-engineer-backend-5-to-7-years-",
           "title": "Software Engineer, Backend (5 to 7 years)",
           "department": "Engineering",
@@ -7808,14 +7808,6 @@
           "updatedAt": "2026-12-18T00:00:00+00:00"
         },
         {
-          "id": "1000000000008945-coordinator-people-experience",
-          "title": "Coordinator, People Experience",
-          "department": "Other",
-          "location": "Bengaluru",
-          "url": "https://jobs.smartrecruiters.com/PHONEPELIMITED/1000000000008945-coordinator-people-experience",
-          "updatedAt": "2026-12-18T00:00:00+00:00"
-        },
-        {
           "id": "1000000000009008-ops-engineering-manager-site-reliability-",
           "title": "Ops Engineering Manager • Site Reliability",
           "department": "Engineering",
@@ -7864,11 +7856,43 @@
           "updatedAt": "2026-12-22T00:00:00+00:00"
         },
         {
+          "id": "1000000000009212-senior-analyst-credit-risk-management",
+          "title": "Senior Analyst, Credit Risk Management",
+          "department": "Finance",
+          "location": "Bengaluru",
+          "url": "https://jobs.smartrecruiters.com/PHONEPELIMITED/1000000000009212-senior-analyst-credit-risk-management",
+          "updatedAt": "2026-12-28T00:00:00+00:00"
+        },
+        {
+          "id": "1000000000009235-analyst-credit-risk-management",
+          "title": "Analyst, Credit Risk Management",
+          "department": "Finance",
+          "location": "Bengaluru",
+          "url": "https://jobs.smartrecruiters.com/PHONEPELIMITED/1000000000009235-analyst-credit-risk-management",
+          "updatedAt": "2026-12-28T00:00:00+00:00"
+        },
+        {
+          "id": "1000000000009281-merchandising-manager",
+          "title": "Merchandising Manager",
+          "department": "Other",
+          "location": "Bengaluru",
+          "url": "https://jobs.smartrecruiters.com/PHONEPELIMITED/1000000000009281-merchandising-manager",
+          "updatedAt": "2026-12-29T00:00:00+00:00"
+        },
+        {
           "id": "1000000000004102-manager-category-operations",
           "title": "Manager, Category Operations",
           "department": "Operations",
           "location": "Bengaluru",
           "url": "https://jobs.smartrecruiters.com/PHONEPELIMITED/1000000000004102-manager-category-operations",
+          "updatedAt": "2026-12-28T00:00:00+00:00"
+        },
+        {
+          "id": "1000000000009166-process-designer",
+          "title": "Process Designer",
+          "department": "Other",
+          "location": "Bengaluru",
+          "url": "https://jobs.smartrecruiters.com/PHONEPELIMITED/1000000000009166-process-designer",
           "updatedAt": "2026-12-28T00:00:00+00:00"
         },
         {
@@ -7893,11 +7917,11 @@
       "boardUrl": "https://jobs.lever.co/meesho",
       "status": "ok",
       "error": null,
-      "checkedAt": "2026-12-28T08:55:48.785820+00:00",
-      "lastSuccessAt": "2026-12-28T08:55:48.785820+00:00",
+      "checkedAt": "2026-12-29T08:54:28.157575+00:00",
+      "lastSuccessAt": "2026-12-29T08:54:28.157575+00:00",
       "lastAttemptStatus": "ok",
       "stale": false,
-      "openCount": 58,
+      "openCount": 59,
       "jobs": [
         {
           "id": "7d9af9b5-c1c7-48ec-bbb5-9b25e49f6596",
@@ -8114,6 +8138,14 @@
           "location": "Bangalore, Karnataka",
           "url": "https://jobs.lever.co/meesho/9ea9d243-e5fd-4306-8289-6e62a0e2b922",
           "updatedAt": "2026-09-08T09:47:25.029000+00:00"
+        },
+        {
+          "id": "cbc9971c-64e0-4a4c-89e1-1734b2565c91",
+          "title": "Manager - HR : CoE",
+          "department": "HR",
+          "location": "Bangalore, Karnataka",
+          "url": "https://jobs.lever.co/meesho/cbc9971c-64e0-4a4c-89e1-1734b2565c91",
+          "updatedAt": "2026-12-28T11:37:09.358000+00:00"
         },
         {
           "id": "97213f20-6160-4145-abef-281399ed4885",
@@ -8377,8 +8409,8 @@
       "boardUrl": "https://careers.zerodha.com/",
       "status": "ok",
       "error": null,
-      "checkedAt": "2026-12-28T08:55:51.131378+00:00",
-      "lastSuccessAt": "2026-12-28T08:55:51.131378+00:00",
+      "checkedAt": "2026-12-29T08:54:37.068611+00:00",
+      "lastSuccessAt": "2026-12-29T08:54:37.068611+00:00",
       "lastAttemptStatus": "ok",
       "stale": false,
       "openCount": 2,
@@ -8413,7 +8445,7 @@
       "boardUrl": "https://www.zeptonow.com/careers",
       "status": "unavailable",
       "error": "Protected by AWS WAF challenge (HTTP 202 empty body) blocking automated checks.",
-      "checkedAt": "2026-12-28T08:55:51.813888+00:00",
+      "checkedAt": "2026-12-29T08:54:37.747876+00:00",
       "lastSuccessAt": null,
       "lastAttemptStatus": "unverified",
       "stale": false,
@@ -8432,8 +8464,8 @@
       "boardUrl": "https://postman.wd108.myworkdayjobs.com/careers",
       "status": "ok",
       "error": null,
-      "checkedAt": "2026-12-28T08:55:51.813952+00:00",
-      "lastSuccessAt": "2026-12-28T08:55:51.813952+00:00",
+      "checkedAt": "2026-12-29T08:54:37.747906+00:00",
+      "lastSuccessAt": "2026-12-29T08:54:37.747906+00:00",
       "lastAttemptStatus": "ok",
       "stale": false,
       "openCount": 15,
@@ -8572,12 +8604,20 @@
       "boardUrl": "https://licious.mynexthire.com/employer/jobs/careers",
       "status": "ok",
       "error": null,
-      "checkedAt": "2026-12-28T08:55:53.223088+00:00",
-      "lastSuccessAt": "2026-12-28T08:55:53.223088+00:00",
+      "checkedAt": "2026-12-29T08:54:39.543498+00:00",
+      "lastSuccessAt": "2026-12-29T08:54:39.543498+00:00",
       "lastAttemptStatus": "ok",
       "stale": false,
-      "openCount": 43,
+      "openCount": 44,
       "jobs": [
+        {
+          "id": "1692",
+          "title": "Associate Director- Business Finance",
+          "department": "FP&A",
+          "location": "Bengaluru",
+          "url": "https://licious.jobs.mynexthire.io/careers/jd?reqId=1692",
+          "updatedAt": null
+        },
         {
           "id": "1671",
           "title": "Senior Manager - In-Store Operations",
@@ -8936,7 +8976,7 @@
       "boardUrl": "https://www.flipkartcareers.com/",
       "status": "unavailable",
       "error": "TurboHire ATS (flipkart.turbohire.co) sets robots.txt Disallow: / and Crawl-delay: 3600; automated fetching prohibited by policy.",
-      "checkedAt": "2026-12-28T08:55:55.517077+00:00",
+      "checkedAt": "2026-12-29T08:54:41.900972+00:00",
       "lastSuccessAt": null,
       "lastAttemptStatus": "unverified",
       "stale": false,
@@ -8955,7 +8995,7 @@
       "boardUrl": "https://www.olaelectric.com/careers",
       "status": "unavailable",
       "error": "TurboHire ATS sets robots.txt Disallow: /; automated fetching prohibited by policy.",
-      "checkedAt": "2026-12-28T08:55:55.517125+00:00",
+      "checkedAt": "2026-12-29T08:54:41.901009+00:00",
       "lastSuccessAt": null,
       "lastAttemptStatus": "unverified",
       "stale": false,
@@ -8974,7 +9014,7 @@
       "boardUrl": "https://www.rapido.bike/Careers",
       "status": "unavailable",
       "error": "Darwinbox portal protected by Cloudflare Turnstile CAPTCHA and HTTP 403; cannot automate.",
-      "checkedAt": "2026-12-28T08:55:55.517136+00:00",
+      "checkedAt": "2026-12-29T08:54:41.901022+00:00",
       "lastSuccessAt": null,
       "lastAttemptStatus": "unverified",
       "stale": false,
@@ -8993,7 +9033,7 @@
       "boardUrl": "https://www.yulu.bike/careers",
       "status": "unavailable",
       "error": "Official careers page exposes no public structured job feed or open ATS endpoint.",
-      "checkedAt": "2026-12-28T08:55:55.517143+00:00",
+      "checkedAt": "2026-12-29T08:54:41.901031+00:00",
       "lastSuccessAt": null,
       "lastAttemptStatus": "unverified",
       "stale": false,
@@ -9012,7 +9052,7 @@
       "boardUrl": "https://careers.bigbasket.com/",
       "status": "unavailable",
       "error": "Darwinbox / careers portal protected by WAF / Cloudflare bot check (HTTP 403).",
-      "checkedAt": "2026-12-28T08:55:55.517149+00:00",
+      "checkedAt": "2026-12-29T08:54:41.901038+00:00",
       "lastSuccessAt": null,
       "lastAttemptStatus": "unverified",
       "stale": false,
@@ -9031,7 +9071,7 @@
       "boardUrl": "https://careers.myntra.com/",
       "status": "unavailable",
       "error": "Protected by BotD bot detector and reCAPTCHA on careers.myntra.com; cannot automate.",
-      "checkedAt": "2026-12-28T08:55:55.517156+00:00",
+      "checkedAt": "2026-12-29T08:54:41.901046+00:00",
       "lastSuccessAt": null,
       "lastAttemptStatus": "unverified",
       "stale": false,
@@ -9050,7 +9090,7 @@
       "boardUrl": "https://udaan.com/careers",
       "status": "unavailable",
       "error": "Official careers portal (careers.udaan.com) timed out with no accessible public jobs feed.",
-      "checkedAt": "2026-12-28T08:55:55.517162+00:00",
+      "checkedAt": "2026-12-29T08:54:41.901053+00:00",
       "lastSuccessAt": null,
       "lastAttemptStatus": "unverified",
       "stale": false,
@@ -9069,8 +9109,8 @@
       "boardUrl": "https://www.zetwerk.com/careers/",
       "status": "ok",
       "error": null,
-      "checkedAt": "2026-12-28T08:55:55.517168+00:00",
-      "lastSuccessAt": "2026-12-28T08:55:55.517168+00:00",
+      "checkedAt": "2026-12-29T08:54:41.901060+00:00",
+      "lastSuccessAt": "2026-12-29T08:54:41.901060+00:00",
       "lastAttemptStatus": "ok",
       "stale": false,
       "openCount": 25,
@@ -9289,8 +9329,8 @@
       "boardUrl": "https://sharechat.mynexthire.com/employer/jobs/careers",
       "status": "ok",
       "error": null,
-      "checkedAt": "2026-12-28T08:55:58.446235+00:00",
-      "lastSuccessAt": "2026-12-28T08:55:58.446235+00:00",
+      "checkedAt": "2026-12-29T08:54:45.077581+00:00",
+      "lastSuccessAt": "2026-12-29T08:54:45.077581+00:00",
       "lastAttemptStatus": "ok",
       "stale": false,
       "openCount": 2,
@@ -9325,8 +9365,8 @@
       "boardUrl": "https://careers.cult.fit/cult/",
       "status": "ok",
       "error": null,
-      "checkedAt": "2026-12-28T08:55:59.314078+00:00",
-      "lastSuccessAt": "2026-12-28T08:55:59.314078+00:00",
+      "checkedAt": "2026-12-29T08:54:45.653210+00:00",
+      "lastSuccessAt": "2026-12-29T08:54:45.653210+00:00",
       "lastAttemptStatus": "ok",
       "stale": false,
       "openCount": 45,
@@ -9705,7 +9745,7 @@
       "boardUrl": "https://www.wakefit.co/careers",
       "status": "unavailable",
       "error": "Official careers site protected by WAF (HTTP 403); cannot automate.",
-      "checkedAt": "2026-12-28T08:56:08.080736+00:00",
+      "checkedAt": "2026-12-29T08:54:54.352225+00:00",
       "lastSuccessAt": null,
       "lastAttemptStatus": "unverified",
       "stale": false,
@@ -9724,7 +9764,7 @@
       "boardUrl": "https://porter.in/careers",
       "status": "unavailable",
       "error": "porter.in/robots.txt sets Disallow: / and uses protected Darwinbox portal.",
-      "checkedAt": "2026-12-28T08:56:08.080790+00:00",
+      "checkedAt": "2026-12-29T08:54:54.352278+00:00",
       "lastSuccessAt": null,
       "lastAttemptStatus": "unverified",
       "stale": false,
@@ -9743,7 +9783,7 @@
       "boardUrl": "https://www.shadowfax.in/careers",
       "status": "ok",
       "error": "Refresh failed; serving last verified data (HTTP Error 500: Internal Server Error)",
-      "checkedAt": "2026-12-28T08:56:08.080802+00:00",
+      "checkedAt": "2026-12-29T08:54:54.352288+00:00",
       "lastSuccessAt": "2026-12-27T07:54:45.469388+00:00",
       "lastAttemptStatus": "failed",
       "stale": true,
@@ -9762,8 +9802,8 @@
       "boardUrl": "https://ninjacart.freshteam.com/jobs",
       "status": "ok",
       "error": null,
-      "checkedAt": "2026-12-28T08:56:16.977912+00:00",
-      "lastSuccessAt": "2026-12-28T08:56:16.977912+00:00",
+      "checkedAt": "2026-12-29T08:55:02.951995+00:00",
+      "lastSuccessAt": "2026-12-29T08:55:02.951995+00:00",
       "lastAttemptStatus": "ok",
       "stale": false,
       "openCount": 8,
@@ -9846,8 +9886,8 @@
       "boardUrl": "https://jupiter.keka.com/careers",
       "status": "ok",
       "error": null,
-      "checkedAt": "2026-12-28T08:56:17.699595+00:00",
-      "lastSuccessAt": "2026-12-28T08:56:17.699595+00:00",
+      "checkedAt": "2026-12-29T08:55:04.020287+00:00",
+      "lastSuccessAt": "2026-12-29T08:55:04.020287+00:00",
       "lastAttemptStatus": "ok",
       "stale": false,
       "openCount": 0,
@@ -9865,8 +9905,8 @@
       "boardUrl": "https://jobs.lever.co/epifi",
       "status": "ok",
       "error": null,
-      "checkedAt": "2026-12-28T08:56:18.704556+00:00",
-      "lastSuccessAt": "2026-12-28T08:56:18.704556+00:00",
+      "checkedAt": "2026-12-29T08:55:05.163743+00:00",
+      "lastSuccessAt": "2026-12-29T08:55:05.163743+00:00",
       "lastAttemptStatus": "ok",
       "stale": false,
       "openCount": 0,
@@ -9884,7 +9924,7 @@
       "boardUrl": "https://www.myjar.app/careers",
       "status": "ok",
       "error": "Refresh failed; serving last verified data (HTTP Error 403: Forbidden)",
-      "checkedAt": "2026-12-28T08:56:20.268262+00:00",
+      "checkedAt": "2026-12-29T08:55:06.355982+00:00",
       "lastSuccessAt": "2026-12-27T07:54:50.374564+00:00",
       "lastAttemptStatus": "failed",
       "stale": true,
@@ -9984,7 +10024,7 @@
       "boardUrl": "https://navi.com/careers",
       "status": "unavailable",
       "error": "TurboHire ATS sets robots.txt Disallow: /; automated fetching prohibited by policy.",
-      "checkedAt": "2026-12-28T08:56:20.858633+00:00",
+      "checkedAt": "2026-12-29T08:55:06.754980+00:00",
       "lastSuccessAt": null,
       "lastAttemptStatus": "unverified",
       "stale": false,
@@ -10003,8 +10043,8 @@
       "boardUrl": "https://joinus.juspay.in/",
       "status": "ok",
       "error": null,
-      "checkedAt": "2026-12-28T08:56:20.858687+00:00",
-      "lastSuccessAt": "2026-12-28T08:56:20.858687+00:00",
+      "checkedAt": "2026-12-29T08:55:06.755032+00:00",
+      "lastSuccessAt": "2026-12-29T08:55:06.755032+00:00",
       "lastAttemptStatus": "ok",
       "stale": false,
       "openCount": 78,
@@ -10647,8 +10687,8 @@
       "boardUrl": "https://smallcase.freshteam.com/jobs",
       "status": "ok",
       "error": null,
-      "checkedAt": "2026-12-28T08:56:23.580293+00:00",
-      "lastSuccessAt": "2026-12-28T08:56:23.580293+00:00",
+      "checkedAt": "2026-12-29T08:55:09.218322+00:00",
+      "lastSuccessAt": "2026-12-29T08:55:09.218322+00:00",
       "lastAttemptStatus": "ok",
       "stale": false,
       "openCount": 0,
@@ -10666,7 +10706,7 @@
       "boardUrl": "https://setu.co/careers",
       "status": "unavailable",
       "error": "TurboHire ATS sets robots.txt Disallow: /; automated fetching prohibited by policy.",
-      "checkedAt": "2026-12-28T08:56:24.148272+00:00",
+      "checkedAt": "2026-12-29T08:55:09.817990+00:00",
       "lastSuccessAt": null,
       "lastAttemptStatus": "unverified",
       "stale": false,
@@ -10685,7 +10725,7 @@
       "boardUrl": "https://khatabook.com/careers",
       "status": "unavailable",
       "error": "khatabook.com/robots.txt sets Disallow: /; automated fetching prohibited by policy.",
-      "checkedAt": "2026-12-28T08:56:24.148326+00:00",
+      "checkedAt": "2026-12-29T08:55:09.818046+00:00",
       "lastSuccessAt": null,
       "lastAttemptStatus": "unverified",
       "stale": false,
@@ -10704,7 +10744,7 @@
       "boardUrl": "https://www.kreditbee.in/careers",
       "status": "unavailable",
       "error": "Darwinbox portal (kreditbee.darwinbox.in) blocks automated API calls with Cloudflare HTTP 403.",
-      "checkedAt": "2026-12-28T08:56:24.148338+00:00",
+      "checkedAt": "2026-12-29T08:55:09.818059+00:00",
       "lastSuccessAt": null,
       "lastAttemptStatus": "unverified",
       "stale": false,
@@ -10723,7 +10763,7 @@
       "boardUrl": "https://rupeek.com/careers",
       "status": "unavailable",
       "error": "Official careers site protected by WAF (HTTP 403); cannot automate.",
-      "checkedAt": "2026-12-28T08:56:24.148347+00:00",
+      "checkedAt": "2026-12-29T08:55:09.818068+00:00",
       "lastSuccessAt": null,
       "lastAttemptStatus": "unverified",
       "stale": false,
@@ -10742,8 +10782,8 @@
       "boardUrl": "https://scout.dezerv.in/careers",
       "status": "ok",
       "error": null,
-      "checkedAt": "2026-12-28T08:56:24.148354+00:00",
-      "lastSuccessAt": "2026-12-28T08:56:24.148354+00:00",
+      "checkedAt": "2026-12-29T08:55:09.818076+00:00",
+      "lastSuccessAt": "2026-12-29T08:55:09.818076+00:00",
       "lastAttemptStatus": "ok",
       "stale": false,
       "openCount": 11,
@@ -10850,8 +10890,8 @@
       "boardUrl": "https://jobs.lever.co/zeta",
       "status": "ok",
       "error": null,
-      "checkedAt": "2026-12-28T08:56:25.602059+00:00",
-      "lastSuccessAt": "2026-12-28T08:56:25.602059+00:00",
+      "checkedAt": "2026-12-29T08:55:11.137017+00:00",
+      "lastSuccessAt": "2026-12-29T08:55:11.137017+00:00",
       "lastAttemptStatus": "ok",
       "stale": false,
       "openCount": 12,
@@ -10966,7 +11006,7 @@
       "boardUrl": "https://sprinto.com/careers/",
       "status": "unavailable",
       "error": "Official careers site protected by WAF (HTTP 403); cannot automate.",
-      "checkedAt": "2026-12-28T08:56:27.495802+00:00",
+      "checkedAt": "2026-12-29T08:55:12.474324+00:00",
       "lastSuccessAt": null,
       "lastAttemptStatus": "unverified",
       "stale": false,
@@ -10984,11 +11024,11 @@
       "careersUrl": "https://promptql.io/careers",
       "boardUrl": "https://jobs.gem.com/promptql",
       "status": "ok",
-      "error": "Refresh failed; serving last verified data (HTTP Error 503: Service Unavailable)",
-      "checkedAt": "2026-12-28T08:56:27.495860+00:00",
-      "lastSuccessAt": "2026-12-24T07:58:44.029410+00:00",
-      "lastAttemptStatus": "failed",
-      "stale": true,
+      "error": null,
+      "checkedAt": "2026-12-29T08:55:12.474381+00:00",
+      "lastSuccessAt": "2026-12-29T08:55:12.474381+00:00",
+      "lastAttemptStatus": "ok",
+      "stale": false,
       "openCount": 1,
       "jobs": [
         {
@@ -11012,11 +11052,11 @@
       "careersUrl": "https://www.browserstack.com/careers",
       "boardUrl": "https://browserstack.wd3.myworkdayjobs.com/External",
       "status": "ok",
-      "error": "Refresh failed; serving last verified data (HTTP Error 429: Too Many Requests)",
-      "checkedAt": "2026-12-28T08:56:34.087108+00:00",
-      "lastSuccessAt": "2026-12-24T07:58:44.735175+00:00",
-      "lastAttemptStatus": "failed",
-      "stale": true,
+      "error": null,
+      "checkedAt": "2026-12-29T08:55:13.191987+00:00",
+      "lastSuccessAt": "2026-12-29T08:55:13.191987+00:00",
+      "lastAttemptStatus": "ok",
+      "stale": false,
       "openCount": 0,
       "jobs": []
     },
@@ -11032,7 +11072,7 @@
       "boardUrl": "https://www.chargebee.com/company/careers/",
       "status": "unavailable",
       "error": "Official careers page links only to LinkedIn Jobs, which is excluded by policy.",
-      "checkedAt": "2026-12-28T08:56:41.474001+00:00",
+      "checkedAt": "2026-12-29T08:55:17.024367+00:00",
       "lastSuccessAt": null,
       "lastAttemptStatus": "unverified",
       "stale": false,
@@ -11051,8 +11091,8 @@
       "boardUrl": "https://careers.kula.ai/moengage",
       "status": "ok",
       "error": null,
-      "checkedAt": "2026-12-28T08:56:41.474085+00:00",
-      "lastSuccessAt": "2026-12-28T08:56:41.474085+00:00",
+      "checkedAt": "2026-12-29T08:55:17.024406+00:00",
+      "lastSuccessAt": "2026-12-29T08:55:17.024406+00:00",
       "lastAttemptStatus": "ok",
       "stale": false,
       "openCount": 23,
@@ -11255,8 +11295,8 @@
       "boardUrl": "https://whatfix101.hire.trakstar.com/",
       "status": "ok",
       "error": null,
-      "checkedAt": "2026-12-28T08:56:43.149192+00:00",
-      "lastSuccessAt": "2026-12-28T08:56:43.149192+00:00",
+      "checkedAt": "2026-12-29T08:55:18.601800+00:00",
+      "lastSuccessAt": "2026-12-29T08:55:18.601800+00:00",
       "lastAttemptStatus": "ok",
       "stale": false,
       "openCount": 18,
@@ -11419,11 +11459,11 @@
       "boardUrl": "https://amagi.mynexthire.com/employer/jobs/careers",
       "status": "ok",
       "error": null,
-      "checkedAt": "2026-12-28T08:56:43.863902+00:00",
-      "lastSuccessAt": "2026-12-28T08:56:43.863902+00:00",
+      "checkedAt": "2026-12-29T08:55:19.759354+00:00",
+      "lastSuccessAt": "2026-12-29T08:55:19.759354+00:00",
       "lastAttemptStatus": "ok",
       "stale": false,
-      "openCount": 20,
+      "openCount": 19,
       "jobs": [
         {
           "id": "545",
@@ -11514,14 +11554,6 @@
           "updatedAt": null
         },
         {
-          "id": "459",
-          "title": "Software Development Engineer II (C++)",
-          "department": "Engineering",
-          "location": "Bangalore",
-          "url": "https://amagi.jobs.mynexthire.io/careers/jd?reqId=459",
-          "updatedAt": null
-        },
-        {
           "id": "452",
           "title": "Software Development Engineer II",
           "department": "Engineering",
@@ -11599,7 +11631,7 @@
       "boardUrl": "https://www.capillarytech.com/careers/",
       "status": "unavailable",
       "error": "Official careers site protected by Cloudflare WAF (HTTP 403); cannot automate.",
-      "checkedAt": "2026-12-28T08:56:44.894664+00:00",
+      "checkedAt": "2026-12-29T08:55:20.380740+00:00",
       "lastSuccessAt": null,
       "lastAttemptStatus": "unverified",
       "stale": false,
@@ -11618,7 +11650,7 @@
       "boardUrl": "https://www.leadsquared.com/careers/",
       "status": "unavailable",
       "error": "Official careers site protected by WAF (HTTP 403); cannot automate.",
-      "checkedAt": "2026-12-28T08:56:44.894716+00:00",
+      "checkedAt": "2026-12-29T08:55:20.380771+00:00",
       "lastSuccessAt": null,
       "lastAttemptStatus": "unverified",
       "stale": false,
@@ -11637,7 +11669,7 @@
       "boardUrl": "https://locus.sh/careers/",
       "status": "unavailable",
       "error": "Darwinbox portal protected by Cloudflare / HTTP 403; cannot automate.",
-      "checkedAt": "2026-12-28T08:56:44.894729+00:00",
+      "checkedAt": "2026-12-29T08:55:20.380783+00:00",
       "lastSuccessAt": null,
       "lastAttemptStatus": "unverified",
       "stale": false,
@@ -11656,8 +11688,8 @@
       "boardUrl": "https://careers.yellow.ai/jobs/Careers",
       "status": "ok",
       "error": null,
-      "checkedAt": "2026-12-28T08:56:44.894737+00:00",
-      "lastSuccessAt": "2026-12-28T08:56:44.894737+00:00",
+      "checkedAt": "2026-12-29T08:55:20.380791+00:00",
+      "lastSuccessAt": "2026-12-29T08:55:20.380791+00:00",
       "lastAttemptStatus": "ok",
       "stale": false,
       "openCount": 0,
@@ -11675,8 +11707,8 @@
       "boardUrl": "https://exotel.hire.trakstar.com/",
       "status": "ok",
       "error": null,
-      "checkedAt": "2026-12-28T08:56:46.151594+00:00",
-      "lastSuccessAt": "2026-12-28T08:56:46.151594+00:00",
+      "checkedAt": "2026-12-29T08:55:21.565571+00:00",
+      "lastSuccessAt": "2026-12-29T08:55:21.565571+00:00",
       "lastAttemptStatus": "ok",
       "stale": false,
       "openCount": 20,
@@ -11855,7 +11887,7 @@
       "boardUrl": "https://ai-labs.olakrutrim.com/",
       "status": "unavailable",
       "error": "olakrutrim.com/careers returns 404 and ai-labs.olakrutrim.com exposes no public job feed.",
-      "checkedAt": "2026-12-28T08:56:46.811823+00:00",
+      "checkedAt": "2026-12-29T08:55:22.757372+00:00",
       "lastSuccessAt": null,
       "lastAttemptStatus": "unverified",
       "stale": false,
@@ -11874,7 +11906,7 @@
       "boardUrl": "https://www.ultrahuman.com/careers",
       "status": "unavailable",
       "error": "Returns HTTP 429 rate limiting and Zoho Recruit feed reports joblist removed.",
-      "checkedAt": "2026-12-28T08:56:46.811876+00:00",
+      "checkedAt": "2026-12-29T08:55:22.757444+00:00",
       "lastSuccessAt": null,
       "lastAttemptStatus": "unverified",
       "stale": false,
